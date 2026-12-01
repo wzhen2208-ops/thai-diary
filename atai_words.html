@@ -29,6 +29,9 @@ h2 { color: white; margin: 26px 0 12px; font-size: 1.25rem; }
 .lesson-card:has(.star:not([hidden])) .hub-card { padding-inline-end: 68px; }
 .hub-card strong { display: block; font-size: 19px; color: #3730a3; overflow-wrap: anywhere; }
 .hub-card span { display: block; margin-top: 4px; color: #475569; font-size: 14px; line-height: 1.6; }
+.hub-card.sleep-card { background: #1b2340; border: 1px solid #bfa17b; }
+.sleep-card strong { color: #f5d5a7; }
+.sleep-card span { color: #d9cfc4; }
 .atai-links { padding-block: 4px; }
 .resource-link {
   display: flex; align-items: center; min-height: 44px;
@@ -183,7 +186,7 @@ label:has(input) {
 <header>
 <a class="back" href="index.html">← 返回学习入口</a>
 <h1>阿泰的日记 · 重点词·复合词拆解·语法</h1>
-<p class="stats">157 集 · 619 个词 · 289 个复合词 · 73 个语法点</p>
+<p class="stats">163 集 · 694 个词 · 328 个复合词 · 85 个语法点</p>
 <p class="intro">只收录已整理的集；其余陆续补上</p></header>
 <div class="hub-card study-controls">
 <fieldset id="study-mode"><legend>学习模式</legend><div class="mode-options">
@@ -202,52 +205,52 @@ label:has(input) {
 <article class="grammar-point" id="grammar-lae">
 <h3>甲 และ 乙（甲和乙）</h3><p>และ 连接两个名词或句子，相当于&quot;和、并且&quot;。口语里也常用 กับ。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ข้าวและเต้าหู้</span><span class="separator" aria-hidden="true"></span><span class="zh">米饭和豆腐。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/28e9eed3ba91_s.mp3?v=52daffd6b9" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/28e9eed3ba91_n.mp3?v=1c52f07cec" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_001">日常交流 第1集 · 第1课 · 食物和饮料</a><a href="#daily1_003">日常交流 第3集 · 第3课 · 谈论国籍</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_001">日常交流 第1集 · 第1课 · 食物和饮料</a><a href="#daily1_003">日常交流 第3集 · 无课号 · 谈论国籍</a></nav>
 </article>
 <article class="grammar-point" id="grammar-num_clf">
 <h3>名词 + 数字 + 量词</h3><p>泰语数量放在名词后面：东西 + 几 + 量词。แก้ว 杯，คน 个(人)，ถุง 袋，อัน 个(东西)。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ชานมสองแก้ว</span><span class="separator" aria-hidden="true"></span><span class="zh">两杯奶茶。;; ฉันมีพี่ชายหนึ่งคน = 我有一个哥哥。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/d92f26506273_s.mp3?v=ad2b43a32a" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/d92f26506273_n.mp3?v=43513be719" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_002">日常交流 第2集 · 第2课 · 点喜欢的饮料</a><a href="#daily1_023">日常交流 第23集 · 第29课 · 家庭（ครอบครัว）</a><a href="#daily1_029">日常交流 第29集 · 第35课 · 买水果 เอา = 要</a><a href="#daily2_010">日常交流 2 第10集 · 第77课 · 饱了</a><a href="#daily2_067">日常交流 2 第67集 · 第140课 · 复印</a><a href="#daily2_071">日常交流 2 第71集 · 第144课 · 勺子</a><a href="#daily2_083">日常交流 2 第83集 · 第139课 · 酸</a><a href="#daily2_085">日常交流 2 第85集 · 第141课 · 刚好，正好，合适</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_002">日常交流 第2集 · 无课号 · 点喜欢的饮料</a><a href="#daily1_023">日常交流 第23集 · 第29课 · 家庭（ครอบครัว）</a><a href="#daily1_029">日常交流 第29集 · 第35课 · 买水果 เอา = 要</a><a href="#daily2_010">日常交流 2 第10集 · 第77课 · 饱了</a><a href="#daily2_067">日常交流 2 第67集 · 第140课 · 复印</a><a href="#daily2_071">日常交流 2 第71集 · 第144课 · 勺子</a><a href="#daily2_083">日常交流 2 第83集 · 第139课 · 酸</a><a href="#daily2_085">日常交流 2 第85集 · 第141课 · 刚好，正好，合适</a></nav>
 </article>
 <article class="grammar-point" id="grammar-ko">
 <h3>ก็ 也</h3><p>ก็ 放在主语后、动词前，表示&quot;也&quot;。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ฉันก็เอากาแฟ</span><span class="separator" aria-hidden="true"></span><span class="zh">我也要咖啡。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/715e1660246e_s.mp3?v=d88dc5ac3e" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/715e1660246e_n.mp3?v=a3723ada23" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_002">日常交流 第2集 · 第2课 · 点喜欢的饮料</a><a href="#daily2_087">日常交流 2 第87集 · 第143课 · 也好，也不错，挺好的</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_002">日常交流 第2集 · 无课号 · 点喜欢的饮料</a><a href="#daily2_087">日常交流 2 第87集 · 第143课 · 也好，也不错，挺好的</a></nav>
 </article>
 <article class="grammar-point" id="grammar-ao">
 <h3>เอา 要（点单、买东西）</h3><p>เอา + 东西 = 我要…。点菜、买东西最常用。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">เอามะม่วง 1 ถุง</span><span class="separator" aria-hidden="true"></span><span class="zh">我要一袋芒果。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c4e4cf762b2d_s.mp3?v=5c91a30d11" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c4e4cf762b2d_n.mp3?v=b19ebbb642" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_002">日常交流 第2集 · 第2课 · 点喜欢的饮料</a><a href="#daily1_029">日常交流 第29集 · 第35课 · 买水果 เอา = 要</a><a href="#daily1_041">日常交流 第41集 · 第46课 · 要不要</a><a href="#daily1_052">日常交流 第52集 · 第58课 · 不要大蒜</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_002">日常交流 第2集 · 无课号 · 点喜欢的饮料</a><a href="#daily1_029">日常交流 第29集 · 第35课 · 买水果 เอา = 要</a><a href="#daily1_041">日常交流 第41集 · 第46课 · 要不要</a><a href="#daily1_052">日常交流 第52集 · 第58课 · 不要大蒜</a></nav>
 </article>
 <article class="grammar-point" id="grammar-mai_q">
 <h3>…ไหม 吗</h3><p>句末加 ไหม 变成是非问句。回答：肯定重复动词或说 ใช่，否定说 ไม่。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">คุณชอบชานมไหม</span><span class="separator" aria-hidden="true"></span><span class="zh">你喜欢奶茶吗？</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c02fb7e924cf_s.mp3?v=818512d2df" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c02fb7e924cf_n.mp3?v=b0fb6297a7" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_002">日常交流 第2集 · 第2课 · 点喜欢的饮料</a><a href="#daily1_004">日常交流 第4集 · 第4课 · 谈论职业</a><a href="#daily1_009">日常交流 第9集 · 第9课 · 谈论运动</a><a href="#daily1_011">日常交流 第11集 · 第11课 · 使用形容词描述</a><a href="#daily1_025">日常交流 第25集 · 第31课 · 网上购物</a><a href="#daily1_026">日常交流 第26集 · 第32课 · 租房 🇹🇭 เช่าบ้าน</a><a href="#daily1_031">日常交流 第31集 · 第36课 · 明白吗？</a><a href="#daily1_035">日常交流 第35集 · 第41课 · 恋爱</a><a href="#daily1_037">日常交流 第37集 · 第42课 · 约会</a><a href="#daily1_040">日常交流 第40集 · 第45课 · 好吃不好吃</a><a href="#daily1_042">日常交流 第42集 · 第47课 · 怕不怕鬼</a><a href="#daily2_002">日常交流 2 第2集 · 第68课 · 难吗？</a><a href="#daily2_012">日常交流 2 第12集 · 第79课 · 下雨</a><a href="#daily2_016">日常交流 2 第16集 · 第83课 · 帮</a><a href="#daily2_019">日常交流 2 第19集 · 第86课 · 饿</a><a href="#daily2_031">日常交流 2 第31集 · 第100课 · 无聊</a><a href="#daily2_034">日常交流 2 第34集 · 第103课 · 睡午觉</a><a href="#daily2_035">日常交流 2 第35集 · 第104课 · 等</a><a href="#daily2_038">日常交流 2 第38集 · 第107课 · 害怕</a><a href="#daily2_041">日常交流 2 第41集 · 第111课 · 看得出来</a><a href="#daily2_051">日常交流 2 第51集 · 第121课 · 洪水很严重</a><a href="#daily2_070">日常交流 2 第70集 · 第143课 · 筷子</a><a href="#daily2_074">日常交流 2 第74集 · 第147课 · 快</a><a href="#daily2_083">日常交流 2 第83集 · 第139课 · 酸</a><a href="#daily2_088">日常交流 2 第88集 · 第144课 · 可以吗？</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_002">日常交流 第2集 · 无课号 · 点喜欢的饮料</a><a href="#daily1_004">日常交流 第4集 · 无课号 · 谈论职业</a><a href="#daily1_009">日常交流 第9集 · 第9课 · 谈论运动</a><a href="#daily1_011">日常交流 第11集 · 第11课 · 使用形容词描述</a><a href="#daily1_025">日常交流 第25集 · 第31课 · 网上购物</a><a href="#daily1_026">日常交流 第26集 · 第32课 · 租房 🇹🇭 เช่าบ้าน</a><a href="#daily1_031">日常交流 第31集 · 第36课 · 明白吗？</a><a href="#daily1_035">日常交流 第35集 · 第41课 · 恋爱</a><a href="#daily1_037">日常交流 第37集 · 第42课 · 约会</a><a href="#daily1_040">日常交流 第40集 · 第45课 · 好吃不好吃</a><a href="#daily1_042">日常交流 第42集 · 第47课 · 怕不怕鬼</a><a href="#daily2_002">日常交流 2 第2集 · 第68课 · 难吗？</a><a href="#daily2_012">日常交流 2 第12集 · 第79课 · 下雨</a><a href="#daily2_016">日常交流 2 第16集 · 第83课 · 帮</a><a href="#daily2_019">日常交流 2 第19集 · 第86课 · 饿</a><a href="#daily2_031">日常交流 2 第31集 · 第100课 · 无聊</a><a href="#daily2_034">日常交流 2 第34集 · 第103课 · 睡午觉</a><a href="#daily2_035">日常交流 2 第35集 · 第104课 · 等</a><a href="#daily2_038">日常交流 2 第38集 · 第107课 · 害怕</a><a href="#daily2_041">日常交流 2 第41集 · 第111课 · 看得出来</a><a href="#daily2_051">日常交流 2 第51集 · 第121课 · 洪水很严重</a><a href="#daily2_070">日常交流 2 第70集 · 第143课 · 筷子</a><a href="#daily2_074">日常交流 2 第74集 · 第147课 · 快</a><a href="#daily2_083">日常交流 2 第83集 · 第139课 · 酸</a><a href="#daily2_088">日常交流 2 第88集 · 第144课 · 可以吗？</a></nav>
 </article>
 <article class="grammar-point" id="grammar-chai_mai">
 <h3>…ใช่ไหม 对不对？</h3><p>先说出自己的猜测，再加 ใช่ไหม 求确认，像中文&quot;…对吧？&quot;。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">คุณเป็นหมอใช่ไหม</span><span class="separator" aria-hidden="true"></span><span class="zh">你是医生，对吧？</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/ee5accb4842c_s.mp3?v=67232a95a9" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/ee5accb4842c_n.mp3?v=38d6a0087f" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_004">日常交流 第4集 · 第4课 · 谈论职业</a><a href="#daily1_005">日常交流 第5集 · 第5课 · 谈论学习</a><a href="#daily1_006">日常交流 第6集 · 第6课 · 谈论所属关系</a><a href="#daily1_009">日常交流 第9集 · 第9课 · 谈论运动</a><a href="#daily1_010">日常交流 第10集 · 第10课 · 询问</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_004">日常交流 第4集 · 无课号 · 谈论职业</a><a href="#daily1_005">日常交流 第5集 · 无课号 · 谈论学习</a><a href="#daily1_006">日常交流 第6集 · 无课号 · 谈论所属关系</a><a href="#daily1_009">日常交流 第9集 · 第9课 · 谈论运动</a><a href="#daily1_010">日常交流 第10集 · 第10课 · 询问</a></nav>
 </article>
 <article class="grammar-point" id="grammar-pen">
 <h3>เป็น 是（身份、职业、国籍）</h3><p>说&quot;我是老师/中国人&quot;用 เป็น；介绍&quot;这是…&quot;用 คือ。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ฉันเป็นครู</span><span class="separator" aria-hidden="true"></span><span class="zh">我是老师。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/50d37285fb86_s.mp3?v=70397f0de1" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/50d37285fb86_n.mp3?v=ae58ca8c5d" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_003">日常交流 第3集 · 第3课 · 谈论国籍</a><a href="#daily1_004">日常交流 第4集 · 第4课 · 谈论职业</a><a href="#daily2_009">日常交流 2 第9集 · 第74课 · 粉丝</a><a href="#daily2_055">日常交流 2 第55集 · 第125课 · 假期</a><a href="#daily2_058">日常交流 2 第58集 · 第128课 · 补偿</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_003">日常交流 第3集 · 无课号 · 谈论国籍</a><a href="#daily1_004">日常交流 第4集 · 无课号 · 谈论职业</a><a href="#daily2_009">日常交流 2 第9集 · 第74课 · 粉丝</a><a href="#daily2_055">日常交流 2 第55集 · 第125课 · 假期</a><a href="#daily2_058">日常交流 2 第58集 · 第128课 · 补偿</a></nav>
 </article>
 <article class="grammar-point" id="grammar-khon_x">
 <h3>คน + 国名 = 某国人</h3><p>คน 人 放在国名前：คนจีน 中国人、คนไทย 泰国人。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ฉันเป็นคนจีน</span><span class="separator" aria-hidden="true"></span><span class="zh">我是中国人。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/209bb4212012_s.mp3?v=595049c655" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/209bb4212012_n.mp3?v=cb3daff96f" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_003">日常交流 第3集 · 第3课 · 谈论国籍</a><a href="#daily1_006">日常交流 第6集 · 第6课 · 谈论所属关系</a><a href="#daily2_034">日常交流 2 第34集 · 第103课 · 睡午觉</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_003">日常交流 第3集 · 无课号 · 谈论国籍</a><a href="#daily1_006">日常交流 第6集 · 无课号 · 谈论所属关系</a><a href="#daily2_034">日常交流 2 第34集 · 第103课 · 睡午觉</a></nav>
 </article>
 <article class="grammar-point" id="grammar-la_q">
 <h3>…ล่ะ 呢？</h3><p>把问题抛回给对方：คุณล่ะ 你呢？</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ฉันเป็นคนจีน คุณล่ะ</span><span class="separator" aria-hidden="true"></span><span class="zh">我是中国人，你呢？</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/2bd27cffdd2b_s.mp3?v=d702f18708" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/2bd27cffdd2b_n.mp3?v=c3976fdd3d" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_003">日常交流 第3集 · 第3课 · 谈论国籍</a><a href="#daily1_013">日常交流 第13集 · 第12课 · 使用语气助词</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_003">日常交流 第3集 · 无课号 · 谈论国籍</a><a href="#daily1_013">日常交流 第13集 · 第12课 · 使用语气助词</a></nav>
 </article>
 <article class="grammar-point" id="grammar-khong">
 <h3>ของ 的（所属）</h3><p>东西 + ของ + 人 = 某人的东西，顺序和中文相反。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">แม่ของเธอ</span><span class="separator" aria-hidden="true"></span><span class="zh">她的妈妈。;; นี่ของใคร = 这是谁的？</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/386310305af3_s.mp3?v=4c00ed404c" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/386310305af3_n.mp3?v=f163f55f9c" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_006">日常交流 第6集 · 第6课 · 谈论所属关系</a><a href="#daily1_007">日常交流 第7集 · 第7课 · 自我介绍</a><a href="#daily1_010">日常交流 第10集 · 第10课 · 询问</a><a href="#daily1_034">日常交流 第34集 · 第40课 · 手机和社交媒体</a><a href="#daily2_009">日常交流 2 第9集 · 第74课 · 粉丝</a><a href="#daily2_030">日常交流 2 第30集 · 第99课 · 我的嘴巴</a><a href="#daily2_043">日常交流 2 第43集 · 第113课 · 丈夫，妻子</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_006">日常交流 第6集 · 无课号 · 谈论所属关系</a><a href="#daily1_007">日常交流 第7集 · 无课号 · 自我介绍</a><a href="#daily1_010">日常交流 第10集 · 第10课 · 询问</a><a href="#daily1_034">日常交流 第34集 · 第40课 · 手机和社交媒体</a><a href="#daily2_009">日常交流 2 第9集 · 第74课 · 粉丝</a><a href="#daily2_030">日常交流 2 第30集 · 第99课 · 我的嘴巴</a><a href="#daily2_043">日常交流 2 第43集 · 第113课 · 丈夫，妻子</a></nav>
 </article>
 <article class="grammar-point" id="grammar-yu_thinai">
 <h3>…อยู่ที่ไหน 在哪里</h3><p>อยู่ 在，ที่ไหน 哪里。答句：…อยู่ + 地点。</p>
@@ -257,12 +260,12 @@ label:has(input) {
 <article class="grammar-point" id="grammar-chop_v">
 <h3>ชอบ + 动词 = 喜欢做…</h3><p>ชอบ 后面可以直接接名词或动词。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ฉันชอบว่ายน้ำ</span><span class="separator" aria-hidden="true"></span><span class="zh">我喜欢游泳。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/41f1e7c7121a_s.mp3?v=b1278d6996" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/41f1e7c7121a_n.mp3?v=cf828dae62" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_008">日常交流 第8集 · 第8课 · 谈论常去的地方</a><a href="#daily1_009">日常交流 第9集 · 第9课 · 谈论运动</a><a href="#daily2_065">日常交流 2 第65集 · 第136课 · 苦</a><a href="#daily2_073">日常交流 2 第73集 · 第146课 · 我喜欢秋天</a><a href="#daily2_086">日常交流 2 第86集 · 第142课 · 不太，不怎么，不常</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_008">日常交流 第8集 · 无课号 · 谈论常去的地方</a><a href="#daily1_009">日常交流 第9集 · 第9课 · 谈论运动</a><a href="#daily2_065">日常交流 2 第65集 · 第136课 · 苦</a><a href="#daily2_073">日常交流 2 第73集 · 第146课 · 我喜欢秋天</a><a href="#daily2_086">日常交流 2 第86集 · 第142课 · 不太，不怎么，不常</a></nav>
 </article>
 <article class="grammar-point" id="grammar-boi">
 <h3>บ่อย / บ่อยๆ 常常</h3><p>放在动词短语后面。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ฉันไปซูเปอร์มาร์เก็ตจีนบ่อยๆ</span><span class="separator" aria-hidden="true"></span><span class="zh">我常去中国超市。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/6f33105c5111_s.mp3?v=3c0dd9edec" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/6f33105c5111_n.mp3?v=e523acaea7" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_008">日常交流 第8集 · 第8课 · 谈论常去的地方</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_008">日常交流 第8集 · 无课号 · 谈论常去的地方</a></nav>
 </article>
 <article class="grammar-point" id="grammar-mak">
 <h3>…มาก 很、非常</h3><p>มาก 放在形容词或动词后面（中文&quot;很&quot;在前面）。</p>
@@ -272,7 +275,7 @@ label:has(input) {
 <article class="grammar-point" id="grammar-adj_after">
 <h3>形容词放在名词后面</h3><p>泰语修饰语在后：น้ำร้อน 热水（水+热）、นักเรียนใหม่ 新学生。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ครูใหม่ของฉัน</span><span class="separator" aria-hidden="true"></span><span class="zh">我的新老师。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3d4211d0aa5c_s.mp3?v=44a5711413" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3d4211d0aa5c_n.mp3?v=123e33a7ca" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_001">日常交流 第1集 · 第1课 · 食物和饮料</a><a href="#daily1_007">日常交流 第7集 · 第7课 · 自我介绍</a><a href="#daily1_011">日常交流 第11集 · 第11课 · 使用形容词描述</a><a href="#daily1_057">日常交流 第57集 · 第64课 · 美好的日子</a><a href="#daily2_014">日常交流 2 第14集 · 第81课 · 臭</a><a href="#daily2_055">日常交流 2 第55集 · 第125课 · 假期</a><a href="#daily2_062">日常交流 2 第62集 · 第132课 · 基础</a><a href="#pinyin_004">拼读 第4集 · 第139课 · 拼读  อา โอ อี อู</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_001">日常交流 第1集 · 第1课 · 食物和饮料</a><a href="#daily1_007">日常交流 第7集 · 无课号 · 自我介绍</a><a href="#daily1_011">日常交流 第11集 · 第11课 · 使用形容词描述</a><a href="#daily1_057">日常交流 第57集 · 第64课 · 美好的日子</a><a href="#daily2_014">日常交流 2 第14集 · 第81课 · 臭</a><a href="#daily2_055">日常交流 2 第55集 · 第125课 · 假期</a><a href="#daily2_062">日常交流 2 第62集 · 第132课 · 基础</a><a href="#daily2_095">日常交流 2 第95集 · 第151课 · 不要脸，厚皮脸</a><a href="#daily2_098">日常交流 2 第98集 · 第154课 · 用</a><a href="#pinyin_004">拼读 第4集 · 第139课 · 拼读  อา โอ อี อู</a></nav>
 </article>
 <article class="grammar-point" id="grammar-nii">
 <h3>名词 + นี้ = 这个…</h3><p>นี้ 跟在名词后面表示&quot;这&quot;，นั้น 那。单独说&quot;这个&quot;用 อันนี้。</p>
@@ -292,7 +295,7 @@ label:has(input) {
 <article class="grammar-point" id="grammar-ya">
 <h3>อย่า + 动词 = 别…</h3><p>禁止、劝阻。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">อย่าเล่นโทรศัพท์</span><span class="separator" aria-hidden="true"></span><span class="zh">别玩手机。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/d0e2cf195dcc_s.mp3?v=3dca858e7d" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/d0e2cf195dcc_n.mp3?v=3a209f1367" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_014">日常交流 第14集 · 第13课 · 祈使句</a><a href="#daily2_018">日常交流 2 第18集 · 第85课 · 看什么</a><a href="#daily2_021">日常交流 2 第21集 · 第90课 · 吵架</a><a href="#daily2_036">日常交流 2 第36集 · 第105课 · 熬夜</a><a href="#daily2_038">日常交流 2 第38集 · 第107课 · 害怕</a><a href="#daily2_064">日常交流 2 第64集 · 第134课 · 笨 / 愚蠢</a><a href="#daily2_069">日常交流 2 第69集 · 第142课 · 和艺人打招呼</a><a href="#daily2_080">日常交流 2 第80集 · 第154课 · 别忘</a><a href="#daily2_082">日常交流 2 第82集 · 第137课 · 淋雨</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_014">日常交流 第14集 · 第13课 · 祈使句</a><a href="#daily2_018">日常交流 2 第18集 · 第85课 · 看什么</a><a href="#daily2_021">日常交流 2 第21集 · 第90课 · 吵架</a><a href="#daily2_036">日常交流 2 第36集 · 第105课 · 熬夜</a><a href="#daily2_038">日常交流 2 第38集 · 第107课 · 害怕</a><a href="#daily2_064">日常交流 2 第64集 · 第134课 · 笨 / 愚蠢</a><a href="#daily2_069">日常交流 2 第69集 · 第142课 · 和艺人打招呼</a><a href="#daily2_080">日常交流 2 第80集 · 第154课 · 别忘</a><a href="#daily2_082">日常交流 2 第82集 · 第137课 · 淋雨</a><a href="#daily2_094">日常交流 2 第94集 · 第150课 · 请，请你，麻烦</a></nav>
 </article>
 <article class="grammar-point" id="grammar-dai">
 <h3>动词 + ได้ 会/能；ไม่ได้ 不能</h3><p>ได้ 放在动词短语后面表示能力或可以；否定是 …ไม่ได้。问&quot;会不会&quot;：…ได้ไหม。</p>
@@ -307,7 +310,7 @@ label:has(input) {
 <article class="grammar-point" id="grammar-ja">
 <h3>จะ + 动词 = 将要、会</h3><p>表示将来或打算，放在动词前。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">พรุ่งนี้ฉันจะไปทำงาน</span><span class="separator" aria-hidden="true"></span><span class="zh">我明天要去上班。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/b6aa662706d9_s.mp3?v=46aa1f79a5" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/b6aa662706d9_n.mp3?v=a886a99590" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_010">日常交流 第10集 · 第10课 · 询问</a><a href="#daily1_018">日常交流 第18集 · 第24课 · 计划活动</a><a href="#daily1_039">日常交流 第39集 · 第44课 · 情绪表达</a><a href="#daily1_046">日常交流 第46集 · 第51课 · 我想哭</a><a href="#daily2_012">日常交流 2 第12集 · 第79课 · 下雨</a><a href="#daily2_029">日常交流 2 第29集 · 第98课 · 问</a><a href="#daily2_068">日常交流 2 第68集 · 第141课 · 结婚</a><a href="#daily2_069">日常交流 2 第69集 · 第142课 · 和艺人打招呼</a><a href="#daily2_090">日常交流 2 第90集 · 第146课 · 叫</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_010">日常交流 第10集 · 第10课 · 询问</a><a href="#daily1_018">日常交流 第18集 · 第24课 · 计划活动</a><a href="#daily1_039">日常交流 第39集 · 第44课 · 情绪表达</a><a href="#daily1_046">日常交流 第46集 · 第51课 · 我想哭</a><a href="#daily2_012">日常交流 2 第12集 · 第79课 · 下雨</a><a href="#daily2_029">日常交流 2 第29集 · 第98课 · 问</a><a href="#daily2_068">日常交流 2 第68集 · 第141课 · 结婚</a><a href="#daily2_069">日常交流 2 第69集 · 第142课 · 和艺人打招呼</a><a href="#daily2_090">日常交流 2 第90集 · 第146课 · 叫</a><a href="#daily2_097">日常交流 2 第97集 · 第153课 · 加油</a></nav>
 </article>
 <article class="grammar-point" id="grammar-ki">
 <h3>กี่ + 量词 = 几…</h3><p>问数量：กี่โมง 几点、กี่คน 几个人、กี่นาที 几分钟、กี่วัน 几天。</p>
@@ -382,12 +385,12 @@ label:has(input) {
 <article class="grammar-point" id="grammar-nak">
 <h3>นัก + 动词 = 做…的人</h3><p>นัก 表示&quot;…者/家&quot;：นักเรียน 学生、นักร้อง 歌手。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ฉันเป็นนักร้อง</span><span class="separator" aria-hidden="true"></span><span class="zh">我是歌手。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/960d19352111_s.mp3?v=9a9df935fb" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/960d19352111_n.mp3?v=c54d12c8be" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_004">日常交流 第4集 · 第4课 · 谈论职业</a><a href="#daily1_005">日常交流 第5集 · 第5课 · 谈论学习</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_004">日常交流 第4集 · 无课号 · 谈论职业</a><a href="#daily1_005">日常交流 第5集 · 无课号 · 谈论学习</a></nav>
 </article>
 <article class="grammar-point" id="grammar-question_words">
 <h3>疑问词放句末</h3><p>泰语疑问词不提前：อะไร 什么、ที่ไหน/ไหน 哪里、ใคร 谁、เท่าไหร่ 多少。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">คุณชื่ออะไร</span><span class="separator" aria-hidden="true"></span><span class="zh">你叫什么名字？;; คุณจะไปไหน = 你要去哪？</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/67a90461c874_s.mp3?v=642d955675" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/67a90461c874_n.mp3?v=41dbc9520e" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_007">日常交流 第7集 · 第7课 · 自我介绍</a><a href="#daily1_008">日常交流 第8集 · 第8课 · 谈论常去的地方</a><a href="#daily1_010">日常交流 第10集 · 第10课 · 询问</a><a href="#daily1_022">日常交流 第22集 · 第28课 · 表达感受 พูดถึงความรู้สึก</a><a href="#daily1_026">日常交流 第26集 · 第32课 · 租房 🇹🇭 เช่าบ้าน</a><a href="#daily1_028">日常交流 第28集 · 第34课 · 问路</a><a href="#daily1_038">日常交流 第38集 · 第43课 · 你喜欢什么宠物</a><a href="#daily1_043">日常交流 第43集 · 第48课 · 喜欢什么颜色</a><a href="#daily1_048">日常交流 第48集 · 第54课 · 我想吃零食</a><a href="#daily1_051">日常交流 第51集 · 第57课 · 去机场</a><a href="#daily1_056">日常交流 第56集 · 第63课 · 这里</a><a href="#daily1_058">日常交流 第58集 · 第65课 · 疼</a><a href="#daily2_003">日常交流 2 第3集 · 第69课 · 想什么</a><a href="#daily2_018">日常交流 2 第18集 · 第85课 · 看什么</a><a href="#daily2_026">日常交流 2 第26集 · 第96课 · 做</a><a href="#daily2_027">日常交流 2 第27集 · 第96课 · 教</a><a href="#daily2_033">日常交流 2 第33集 · 第102课 · 旅游</a><a href="#daily2_035">日常交流 2 第35集 · 第104课 · 等</a><a href="#daily2_037">日常交流 2 第37集 · 第106课 · 放屁</a><a href="#daily2_040">日常交流 2 第40集 · 第109课 · 疯</a><a href="#daily2_045">日常交流 2 第45集 · 第114课 · 冷，凉</a><a href="#daily2_076">日常交流 2 第76集 · 第149课 · 什么</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_007">日常交流 第7集 · 无课号 · 自我介绍</a><a href="#daily1_008">日常交流 第8集 · 无课号 · 谈论常去的地方</a><a href="#daily1_010">日常交流 第10集 · 第10课 · 询问</a><a href="#daily1_022">日常交流 第22集 · 第28课 · 表达感受 พูดถึงความรู้สึก</a><a href="#daily1_026">日常交流 第26集 · 第32课 · 租房 🇹🇭 เช่าบ้าน</a><a href="#daily1_028">日常交流 第28集 · 第34课 · 问路</a><a href="#daily1_038">日常交流 第38集 · 第43课 · 你喜欢什么宠物</a><a href="#daily1_043">日常交流 第43集 · 第48课 · 喜欢什么颜色</a><a href="#daily1_048">日常交流 第48集 · 第54课 · 我想吃零食</a><a href="#daily1_051">日常交流 第51集 · 第57课 · 去机场</a><a href="#daily1_056">日常交流 第56集 · 第63课 · 这里</a><a href="#daily1_058">日常交流 第58集 · 第65课 · 疼</a><a href="#daily2_003">日常交流 2 第3集 · 第69课 · 想什么</a><a href="#daily2_018">日常交流 2 第18集 · 第85课 · 看什么</a><a href="#daily2_026">日常交流 2 第26集 · 第96课 · 做</a><a href="#daily2_027">日常交流 2 第27集 · 第96课 · 教</a><a href="#daily2_033">日常交流 2 第33集 · 第102课 · 旅游</a><a href="#daily2_035">日常交流 2 第35集 · 第104课 · 等</a><a href="#daily2_037">日常交流 2 第37集 · 第106课 · 放屁</a><a href="#daily2_040">日常交流 2 第40集 · 第109课 · 疯</a><a href="#daily2_045">日常交流 2 第45集 · 第114课 · 冷，凉</a><a href="#daily2_076">日常交流 2 第76集 · 第149课 · 什么</a></nav>
 </article>
 <article class="grammar-point" id="grammar-pen_phiset">
 <h3>…เป็นพิเศษ 特别…</h3><p>放在形容词后面，表示&quot;格外、特别&quot;。</p>
@@ -447,7 +450,7 @@ label:has(input) {
 <article class="grammar-point" id="grammar-thi_rel">
 <h3>名词 + ที่ + 描述 = &quot;…的（名词）&quot;</h3><p>ที่ 在这里是关系词，把后面的描述挂到名词上（顺序和中文相反）。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">คนที่ชอบ</span><span class="separator" aria-hidden="true"></span><span class="zh">喜欢的人。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/86838d2b61e3_s.mp3?v=d7433637b2" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/86838d2b61e3_n.mp3?v=d1e06a765d" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_008">日常交流 2 第8集 · 第74课 · 最喜欢你</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_008">日常交流 2 第8集 · 第74课 · 最喜欢你</a><a href="#daily2_099">日常交流 2 第99集 · 第155课 · 很长时间</a></nav>
 </article>
 <article class="grammar-point" id="grammar-khoei">
 <h3>เคย + 动词 = 曾经…过</h3><p>表示有过的经历；否定 ไม่เคย = 从来没…过。</p>
@@ -482,7 +485,7 @@ label:has(input) {
 <article class="grammar-point" id="grammar-kan_mutual">
 <h3>动词 + กัน = 互相/一起…</h3><p>กัน 表示双方一起做或互相做。和谁：กับ + 人。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">เราทะเลาะกัน</span><span class="separator" aria-hidden="true"></span><span class="zh">我们吵架。;; ทะเลาะกับแฟน = 和男/女朋友吵架。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/19e761182e86_s.mp3?v=86a04ddf3c" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/19e761182e86_n.mp3?v=bddfeff907" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_021">日常交流 2 第21集 · 第90课 · 吵架</a><a href="#daily2_023">日常交流 2 第23集 · 第91课 · 分手</a><a href="#daily2_068">日常交流 2 第68集 · 第141课 · 结婚</a><a href="#daily2_079">日常交流 2 第79集 · 第153课 · 首先</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_021">日常交流 2 第21集 · 第90课 · 吵架</a><a href="#daily2_023">日常交流 2 第23集 · 第91课 · 分手</a><a href="#daily2_068">日常交流 2 第68集 · 第141课 · 结婚</a><a href="#daily2_079">日常交流 2 第79集 · 第153课 · 首先</a><a href="#daily2_099">日常交流 2 第99集 · 第155课 · 很长时间</a></nav>
 </article>
 <article class="grammar-point" id="grammar-mai_neg">
 <h3>ไม่ + 动词/形容词 = 不…</h3><p>ไม่ 放在要否定的词前面。注意固定说法：ไม่เป็นไร 没关系、ไม่ใช่ 不是（否定名词判断用 ไม่ใช่，不说 ไม่เป็น）。</p>
@@ -517,7 +520,7 @@ label:has(input) {
 <article class="grammar-point" id="grammar-khwam">
 <h3>ความ + 动词/形容词 = 抽象名词</h3><p>ความ 把动作或性质变成名词：&quot;…的事/…性&quot;：ความรัก 爱情、ความคิด 想法。（具体活动常用 การ：การบ้าน 作业。）</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">แต่ละคนมีความคิดเห็นไม่เหมือนกัน</span><span class="separator" aria-hidden="true"></span><span class="zh">每个人的看法都不一样。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7a98dcbb46fa_s.mp3?v=b6e5917ec6" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7a98dcbb46fa_n.mp3?v=115fb5ebf0" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_047">日常交流 2 第47集 · 第117课</a><a href="#daily2_069">日常交流 2 第69集 · 第142课 · 和艺人打招呼</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_047">日常交流 2 第47集 · 第117课</a><a href="#daily2_069">日常交流 2 第69集 · 第142课 · 和艺人打招呼</a><a href="#daily2_099">日常交流 2 第99集 · 第155课 · 很长时间</a></nav>
 </article>
 <article class="grammar-point" id="grammar-date">
 <h3>วันที่ + 日期 + 月份 = …月…号</h3><p>วันที่ 表示日期，先说几号再说月份（与中文顺序相反）。</p>
@@ -542,7 +545,7 @@ label:has(input) {
 <article class="grammar-point" id="grammar-duai_kan">
 <h3>动词 + ด้วยกัน = 一起做…</h3><p>放在动词短语后面。和 …กัน 相比更明确是&quot;一同&quot;。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">ไปด้วยกัน</span><span class="separator" aria-hidden="true"></span><span class="zh">一起去。;; ไปกินข้าวด้วยกันไหม = 一起去吃饭吗？</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/cff4d48d47b8_s.mp3?v=489a0ca1f2" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/cff4d48d47b8_n.mp3?v=d9b86d3f2a" aria-pressed="false">稍慢</button></div></div>
-<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_037">日常交流 第37集 · 第42课 · 约会</a><a href="#daily2_063">日常交流 2 第63集 · 第133课 · 一起</a></nav>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily1_037">日常交流 第37集 · 第42课 · 约会</a><a href="#daily2_063">日常交流 2 第63集 · 第133课 · 一起</a><a href="#daily2_096">日常交流 2 第96集 · 第152课 · ด้วย</a></nav>
 </article>
 <article class="grammar-point" id="grammar-pen_skill">
 <h3>动词 + เป็น = 会（学会的技能）</h3><p>เป็น 放在动词后表示&quot;会做&quot;（学过的技能）；不会：…ไม่เป็น。ได้ 更偏&quot;能/可以&quot;。</p>
@@ -558,6 +561,66 @@ label:has(input) {
 <h3>动词 + หรือยัง = …了吗？</h3><p>หรือยัง 放在句尾，问&quot;已经…了没有&quot;。回答：…แล้ว（…了）／ยัง（还没）。</p>
 <div class="example"><p class="phrase"><span class="thai" lang="th">กินข้าวหรือยัง</span><span class="separator" aria-hidden="true"></span><span class="zh">吃饭了吗？;; นอนหรือยัง = 睡了吗？</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/057458988ab8_s.mp3?v=0b8a613659" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/057458988ab8_n.mp3?v=b377fb37a4" aria-pressed="false">稍慢</button></div></div>
 <nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_093">日常交流 2 第93集 · 第149课 · 了吗？</a></nav>
+</article>
+<article class="grammar-point" id="grammar-kruna">
+<h3>กรุณา + 动词 = 请…</h3><p>กรุณา 是很礼貌的&quot;请&quot;，多见于告示、公共场合、服务用语，后面直接接动作。口语里请别人做事常用 ช่วย…หน่อย。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">กรุณารอสักครู่</span><span class="separator" aria-hidden="true"></span><span class="zh">请稍等一下。;; กรุณาปิดประตู = 请关门。;; กรุณาอย่าสูบบุหรี่ = 请不要吸烟。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c85930adfddb_s.mp3?v=59ba935326" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c85930adfddb_n.mp3?v=43749c3c68" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_094">日常交流 2 第94集 · 第150课 · 请，请你，麻烦</a></nav>
+</article>
+<article class="grammar-point" id="grammar-na_ni">
+<h3>名词 + นี่ + 评价 = …这个人真…</h3><p>人称或名词后加 นี่，带出&quot;你这家伙／这件事&quot;的埋怨、吐槽或感叹，后面接评价。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">คุณนี่หน้าไม่อายจริง ๆ</span><span class="separator" aria-hidden="true"></span><span class="zh">你这人真不要脸。;; เธอนี่ตลกจริงๆ = 你这个人真好笑。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/4039a4301448_s.mp3?v=8fbdccdf9d" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/4039a4301448_n.mp3?v=3f9da9367b" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_095">日常交流 2 第95集 · 第151课 · 不要脸，厚皮脸</a></nav>
+</article>
+<article class="grammar-point" id="grammar-dai_yangngai">
+<h3>…ได้ยังไง = 怎么能…／怎么好意思…</h3><p>ได้ยังไง 放在句末，不是真问方法，而是反问、责备：&quot;怎么可以这样？&quot;。前面常加 กล้า（敢）。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">กล้าพูดแบบนี้ได้ยังไง</span><span class="separator" aria-hidden="true"></span><span class="zh">怎么好意思说这种话？;; ทำแบบนี้ได้ยังไง = 怎么能这样做？</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3564246ebd7d_s.mp3?v=cd671aa981" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3564246ebd7d_n.mp3?v=22d1e4f423" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_095">日常交流 2 第95集 · 第151课 · 不要脸，厚皮脸</a></nav>
+</article>
+<article class="grammar-point" id="grammar-duai_also">
+<h3>动词/名词 + ด้วย = 也、同时（也）</h3><p>ด้วย 放在句末或短语末尾，表示&quot;也、一起、同时也&quot;，让对方把自己算进来。ซื้อ…ด้วย ซื้อ…ด้วย 连说表示&quot;又…又…&quot;。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ฉันไปด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">我也去。;; ฉันซื้อเสื้อด้วย ซื้อกางเกงด้วย = 我买了上衣，同时也买了裤子。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3526d75c81f8_s.mp3?v=f3883634df" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3526d75c81f8_n.mp3?v=29e5beaa77" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_096">日常交流 2 第96集 · 第152课 · ด้วย</a></nav>
+</article>
+<article class="grammar-point" id="grammar-duai_by">
+<h3>ด้วย + 工具/方式 = 用…、通过…</h3><p>ด้วย 放在动词后，引出所用的工具或方式（相当于 &quot;用&quot;），多见于较正式的说法；日常口语常直接用 ใช้。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">จ่ายด้วยเงินสด</span><span class="separator" aria-hidden="true"></span><span class="zh">用现金支付。;; เขียนด้วยปากกา = 用笔写。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/925b81b9b3b7_s.mp3?v=ac5a447254" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/925b81b9b3b7_n.mp3?v=59fc8d9fb1" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_096">日常交流 2 第96集 · 第152课 · ด้วย</a></nav>
+</article>
+<article class="grammar-point" id="grammar-duai_cause">
+<h3>ด้วย + 原因 = 因为、由于</h3><p>ด้วย 放在原因名词前，表示&quot;因为、由于&quot;，偏书面。常见搭配：ด้วยเหตุนี้、ด้วยเหตุผลนี้ 因此。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ด้วยเหตุผลนี้</span><span class="separator" aria-hidden="true"></span><span class="zh">由于这个原因。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/e5d190495dcc_s.mp3?v=fea3d406fc" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/e5d190495dcc_n.mp3?v=c853752599" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_096">日常交流 2 第96集 · 第152课 · ด้วย</a></nav>
+</article>
+<article class="grammar-point" id="grammar-kho_duai">
+<h3>ขอ…ด้วย = 我也要…／请给我…</h3><p>点单、请求时 ขอ + 东西 + ด้วย，意思是&quot;也给我一份／请再加上…&quot;，比单说 ขอ 更口语亲切。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ขอด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">我也要；请给我一份。;; ขอน้ำด้วย = 也请给我水。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7ec98c5c136e_s.mp3?v=2c38cf17fb" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7ec98c5c136e_n.mp3?v=2d39d1e623" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_096">日常交流 2 第96集 · 第152课 · ด้วย</a></nav>
+</article>
+<article class="grammar-point" id="grammar-su_su">
+<h3>สู้ ๆ นะ = 加油哦</h3><p>สู้ 原意&quot;战斗、抗争&quot;，引申为&quot;加油、坚持&quot;。叠成 สู้ๆ 加 นะ 是最常用的打气话，也可以说 เป็นกำลังใจให้นะ（给你加油）。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">สู้ๆ นะ</span><span class="separator" aria-hidden="true"></span><span class="zh">加油哦！</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7142df3d9bdc_s.mp3?v=32f9657ce9" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7142df3d9bdc_n.mp3?v=5a7e74b825" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_097">日常交流 2 第97集 · 第153课 · 加油</a></nav>
+</article>
+<article class="grammar-point" id="grammar-su_kap">
+<h3>สู้กับ + 困难 = 面对、对抗…</h3><p>สู้ + กับ + 问题／困难／疾病，表示&quot;和…对抗、勇敢面对&quot;。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">สู้กับปัญหา</span><span class="separator" aria-hidden="true"></span><span class="zh">面对困难。;; ฉันจะสู้ = 我要努力。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/994070a3bd92_s.mp3?v=1c4cfb9aa2" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/994070a3bd92_n.mp3?v=efa370f13c" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_097">日常交流 2 第97集 · 第153课 · 加油</a></nav>
+</article>
+<article class="grammar-point" id="grammar-chai_use">
+<h3>ใช้ + 东西 = 用；ใช้ + 钱／时间 = 花</h3><p>ใช้ 后接工具是&quot;用&quot;，后接钱或时间是&quot;花&quot;（花钱 ใช้เงิน，花时间 ใช้เวลา）。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ฉันใช้โทรศัพท์</span><span class="separator" aria-hidden="true"></span><span class="zh">我用手机。;; ใช้เงินเยอะ = 花很多钱。;; ใช้เวลานาน = 花很长时间。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/bd22f2a52145_s.mp3?v=d7743341ac" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/bd22f2a52145_n.mp3?v=98bd98a609" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_098">日常交流 2 第98集 · 第154课 · 用</a></nav>
+</article>
+<article class="grammar-point" id="grammar-chai_mai_dai">
+<h3>ใช้ไม่ได้ = 不能用、用不了</h3><p>动词 + ไม่ได้ 表示&quot;做不到、不行&quot;（和 ไม่ได้ + 动词 的&quot;没有做&quot;不同，位置在动词后）。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ใช้ไม่ได้</span><span class="separator" aria-hidden="true"></span><span class="zh">不能用。;; กินไม่ได้ = 不能吃。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/8c4ca4fc2fea_s.mp3?v=0124e1a130" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/8c4ca4fc2fea_n.mp3?v=8f7c1f93bd" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_098">日常交流 2 第98集 · 第154课 · 用</a></nav>
+</article>
+<article class="grammar-point" id="grammar-ma_dur">
+<h3>动词 + กันมา + 时长 = …了很久（一直）</h3><p>มา 放在动词后表示&quot;从过去一直到现在&quot;，后面接 นาน／ยาวนาน／多少年。常和 กัน 合用说&quot;我们认识／在一起很久了&quot;。</p>
+<div class="example"><p class="phrase"><span class="thai" lang="th">เรารู้จักกันมายาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">我们认识很久了。;; เป็นเพื่อนกันมาสิบปี = 做了十年的朋友。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/1b89df45ab6e_s.mp3?v=a53f1e9778" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/1b89df45ab6e_n.mp3?v=1bcb15fe76" aria-pressed="false">稍慢</button></div></div>
+<nav class="grammar-episodes" aria-label="使用本语法点的集"><a href="#daily2_099">日常交流 2 第99集 · 第155课 · 很长时间</a></nav>
 </article>
 </details>
 <section id="listening" class="hub-card"><h2>听力串播</h2>
@@ -580,13 +643,13 @@ label:has(input) {
 </select>
 <label for="jump">跳到某集</label><select id="jump"><option value="">选择分集</option>
 <option id="jump-daily1_001" value="daily1_001">日常交流 第1集 · 第1课 · 食物和饮料</option>
-<option id="jump-daily1_002" value="daily1_002">日常交流 第2集 · 第2课 · 点喜欢的饮料</option>
-<option id="jump-daily1_003" value="daily1_003">日常交流 第3集 · 第3课 · 谈论国籍</option>
-<option id="jump-daily1_004" value="daily1_004">日常交流 第4集 · 第4课 · 谈论职业</option>
-<option id="jump-daily1_005" value="daily1_005">日常交流 第5集 · 第5课 · 谈论学习</option>
-<option id="jump-daily1_006" value="daily1_006">日常交流 第6集 · 第6课 · 谈论所属关系</option>
-<option id="jump-daily1_007" value="daily1_007">日常交流 第7集 · 第7课 · 自我介绍</option>
-<option id="jump-daily1_008" value="daily1_008">日常交流 第8集 · 第8课 · 谈论常去的地方</option>
+<option id="jump-daily1_002" value="daily1_002">日常交流 第2集 · 无课号 · 点喜欢的饮料</option>
+<option id="jump-daily1_003" value="daily1_003">日常交流 第3集 · 无课号 · 谈论国籍</option>
+<option id="jump-daily1_004" value="daily1_004">日常交流 第4集 · 无课号 · 谈论职业</option>
+<option id="jump-daily1_005" value="daily1_005">日常交流 第5集 · 无课号 · 谈论学习</option>
+<option id="jump-daily1_006" value="daily1_006">日常交流 第6集 · 无课号 · 谈论所属关系</option>
+<option id="jump-daily1_007" value="daily1_007">日常交流 第7集 · 无课号 · 自我介绍</option>
+<option id="jump-daily1_008" value="daily1_008">日常交流 第8集 · 无课号 · 谈论常去的地方</option>
 <option id="jump-daily1_009" value="daily1_009">日常交流 第9集 · 第9课 · 谈论运动</option>
 <option id="jump-daily1_010" value="daily1_010">日常交流 第10集 · 第10课 · 询问</option>
 <option id="jump-daily1_011" value="daily1_011">日常交流 第11集 · 第11课 · 使用形容词描述</option>
@@ -731,6 +794,12 @@ label:has(input) {
 <option id="jump-daily2_091" value="daily2_091">日常交流 2 第91集 · 第147课 · 新，重新</option>
 <option id="jump-daily2_092" value="daily2_092">日常交流 2 第92集 · 第148课 · 因为，由于</option>
 <option id="jump-daily2_093" value="daily2_093">日常交流 2 第93集 · 第149课 · 了吗？</option>
+<option id="jump-daily2_094" value="daily2_094">日常交流 2 第94集 · 第150课 · 请，请你，麻烦</option>
+<option id="jump-daily2_095" value="daily2_095">日常交流 2 第95集 · 第151课 · 不要脸，厚皮脸</option>
+<option id="jump-daily2_096" value="daily2_096">日常交流 2 第96集 · 第152课 · ด้วย</option>
+<option id="jump-daily2_097" value="daily2_097">日常交流 2 第97集 · 第153课 · 加油</option>
+<option id="jump-daily2_098" value="daily2_098">日常交流 2 第98集 · 第154课 · 用</option>
+<option id="jump-daily2_099" value="daily2_099">日常交流 2 第99集 · 第155课 · 很长时间</option>
 <option id="jump-pinyin_001" value="pinyin_001">拼读 第1集 · 第110课 · 拼读 า</option>
 <option id="jump-pinyin_002" value="pinyin_002">拼读 第2集 · 第135课 · 📚 长元音（ู）</option>
 <option id="jump-pinyin_003" value="pinyin_003">拼读 第3集 · 第138课 · 元音 โ-</option>
@@ -847,7 +916,7 @@ label:has(input) {
 </section>
 <section class="episode hub-card" id="daily1_002" data-collection="daily1">
 <header class="episode-header">
-<h2>日常交流 第2集 · 第2课 · 点喜欢的饮料</h2>
+<h2>日常交流 第2集 · 无课号 · 点喜欢的饮料</h2>
 <div class="actions episode-actions">
 <a class="resource-link" href="https://www.douyin.com/video/7647029402656693092" target="_blank" rel="noopener">看原视频</a>
 <button type="button" data-play-episode>串播本集</button></div></header>
@@ -946,7 +1015,7 @@ label:has(input) {
 </section>
 <section class="episode hub-card" id="daily1_003" data-collection="daily1">
 <header class="episode-header">
-<h2>日常交流 第3集 · 第3课 · 谈论国籍</h2>
+<h2>日常交流 第3集 · 无课号 · 谈论国籍</h2>
 <div class="actions episode-actions">
 <a class="resource-link" href="https://www.douyin.com/video/7647442410612373942" target="_blank" rel="noopener">看原视频</a>
 <button type="button" data-play-episode>串播本集</button></div></header>
@@ -1050,7 +1119,7 @@ label:has(input) {
 </section>
 <section class="episode hub-card" id="daily1_004" data-collection="daily1">
 <header class="episode-header">
-<h2>日常交流 第4集 · 第4课 · 谈论职业</h2>
+<h2>日常交流 第4集 · 无课号 · 谈论职业</h2>
 <div class="actions episode-actions">
 <a class="resource-link" href="https://www.douyin.com/video/7647738044358926058" target="_blank" rel="noopener">看原视频</a>
 <button type="button" data-play-episode>串播本集</button></div></header>
@@ -1145,7 +1214,7 @@ label:has(input) {
 </section>
 <section class="episode hub-card" id="daily1_005" data-collection="daily1">
 <header class="episode-header">
-<h2>日常交流 第5集 · 第5课 · 谈论学习</h2>
+<h2>日常交流 第5集 · 无课号 · 谈论学习</h2>
 <div class="actions episode-actions">
 <a class="resource-link" href="https://www.douyin.com/video/7648098286243849835" target="_blank" rel="noopener">看原视频</a>
 <button type="button" data-play-episode>串播本集</button></div></header>
@@ -1264,7 +1333,7 @@ label:has(input) {
 </section>
 <section class="episode hub-card" id="daily1_006" data-collection="daily1">
 <header class="episode-header">
-<h2>日常交流 第6集 · 第6课 · 谈论所属关系</h2>
+<h2>日常交流 第6集 · 无课号 · 谈论所属关系</h2>
 <div class="actions episode-actions">
 <a class="resource-link" href="https://www.douyin.com/video/7648420318374464070" target="_blank" rel="noopener">看原视频</a>
 <button type="button" data-play-episode>串播本集</button></div></header>
@@ -1347,7 +1416,7 @@ label:has(input) {
 </section>
 <section class="episode hub-card" id="daily1_007" data-collection="daily1">
 <header class="episode-header">
-<h2>日常交流 第7集 · 第7课 · 自我介绍</h2>
+<h2>日常交流 第7集 · 无课号 · 自我介绍</h2>
 <div class="actions episode-actions">
 <a class="resource-link" href="https://www.douyin.com/video/7648885687386912427" target="_blank" rel="noopener">看原视频</a>
 <button type="button" data-play-episode>串播本集</button></div></header>
@@ -1463,7 +1532,7 @@ label:has(input) {
 </section>
 <section class="episode hub-card" id="daily1_008" data-collection="daily1">
 <header class="episode-header">
-<h2>日常交流 第8集 · 第8课 · 谈论常去的地方</h2>
+<h2>日常交流 第8集 · 无课号 · 谈论常去的地方</h2>
 <div class="actions episode-actions">
 <a class="resource-link" href="https://www.douyin.com/video/7649190178054135167" target="_blank" rel="noopener">看原视频</a>
 <button type="button" data-play-episode>串播本集</button></div></header>
@@ -10770,6 +10839,1064 @@ label:has(input) {
 <section class="episode-grammar"><h3>语法点</h3>
 <p><a href="#grammar-rue_yang">动词 + หรือยัง = …了吗？</a><br>หรือยัง 放在句尾，问&quot;已经…了没有&quot;。回答：…แล้ว（…了）／ยัง（还没）。</p>
 <p><a href="#grammar-yang_mai">ยังไม่ + 动词/形容词 = 还没…</a><br>ยัง 还、仍然。</p>
+</section>
+</section>
+<section class="episode hub-card" id="daily2_094" data-collection="daily2">
+<header class="episode-header">
+<h2>日常交流 2 第94集 · 第150课 · 请，请你，麻烦</h2>
+<div class="actions episode-actions">
+<a class="resource-link" href="https://www.douyin.com/video/7711687273133458084" target="_blank" rel="noopener">看原视频</a>
+<button type="button" data-play-episode>串播本集</button></div></header>
+<section class="sentences"><h3>例句</h3>
+<div class="example"><p class="phrase"><span class="thai" lang="th">กรุณา</span><span class="separator" aria-hidden="true"></span><span class="zh">请 / 请您 / 麻烦</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/4a2f47b2cf00_s.mp3?v=fbf0f719b7" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/4a2f47b2cf00_n.mp3?v=385c9eaa96" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">กรุณารอสักครู่</span><span class="separator" aria-hidden="true"></span><span class="zh">请稍等一下</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c85930adfddb_s.mp3?v=59ba935326" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c85930adfddb_n.mp3?v=43749c3c68" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">กรุณาปิดประตู</span><span class="separator" aria-hidden="true"></span><span class="zh">请关门</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/286652f6911b_s.mp3?v=673b8e7222" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/286652f6911b_n.mp3?v=e0d31f934f" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">กรุณาอย่าสูบบุหรี่</span><span class="separator" aria-hidden="true"></span><span class="zh">请不要吸烟。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/86ba8d116a46_s.mp3?v=8e56d444f4" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/86ba8d116a46_n.mp3?v=e484912f5d" aria-pressed="false">稍慢</button></div></div>
+</section>
+<section class="words"><h3>重点词</h3>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">กรุณา</span><span class="separator" aria-hidden="true"></span><span class="zh">请；麻烦（礼貌请求）</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/4a2f47b2cf00_s.mp3?v=fbf0f719b7" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/4a2f47b2cf00_n.mp3?v=385c9eaa96" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">กรุณารอสักครู่</span><span class="separator" aria-hidden="true"></span><span class="zh">请稍等一下</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c85930adfddb_s.mp3?v=59ba935326" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c85930adfddb_n.mp3?v=43749c3c68" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">กรุณา</span> · 请 · <small>礼貌</small></li>
+<li><span class="part-thai" lang="th">รอ</span> · 等 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">สักครู่</span> · 一会儿 · <small>时长</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">กรุณา</span> 请 + <span class="part-thai" lang="th">รอ</span> 等 + <span class="part-thai" lang="th">สักครู่</span> 一会儿</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">รอ</span><span class="separator" aria-hidden="true"></span><span class="zh">等</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/971fe1e1b414_s.mp3?v=49672f3ad7" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/971fe1e1b414_n.mp3?v=93957cad85" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">สักครู่</span><span class="separator" aria-hidden="true"></span><span class="zh">一会儿；片刻</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3bc84c7eb6d7_s.mp3?v=8f90fead2f" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3bc84c7eb6d7_n.mp3?v=b080ccdee4" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">สัก</span> · 大约、一… · <small>量词前缀</small></li>
+<li><span class="part-thai" lang="th">ครู่</span> · 片刻 · <small>中心</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">สัก</span> 大约、一… + <span class="part-thai" lang="th">ครู่</span> 片刻</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">กรุณาปิดประตู</span><span class="separator" aria-hidden="true"></span><span class="zh">请关门</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/286652f6911b_s.mp3?v=673b8e7222" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/286652f6911b_n.mp3?v=e0d31f934f" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">กรุณา</span> · 请 · <small>礼貌</small></li>
+<li><span class="part-thai" lang="th">ปิด</span> · 关 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">ประตู</span> · 门 · <small>宾语</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">กรุณา</span> 请 + <span class="part-thai" lang="th">ปิด</span> 关 + <span class="part-thai" lang="th">ประตู</span> 门</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ปิดประตู</span><span class="separator" aria-hidden="true"></span><span class="zh">关门</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/dc2ae2c07e50_s.mp3?v=a7abab0a75" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/dc2ae2c07e50_n.mp3?v=734c9a86e0" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ปิด</span> · 关 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">ประตู</span> · 门 · <small>宾语</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ปิด</span> 关 + <span class="part-thai" lang="th">ประตู</span> 门</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ปิด</span><span class="separator" aria-hidden="true"></span><span class="zh">关</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/96d79d763f12_s.mp3?v=498f3119a2" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/96d79d763f12_n.mp3?v=67aa365985" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">ประตู</span><span class="separator" aria-hidden="true"></span><span class="zh">门</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/45b6d457cd72_s.mp3?v=e7dc7456f6" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/45b6d457cd72_n.mp3?v=334ec720dd" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">กรุณาอย่าสูบบุหรี่</span><span class="separator" aria-hidden="true"></span><span class="zh">请不要吸烟</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/86ba8d116a46_s.mp3?v=8e56d444f4" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/86ba8d116a46_n.mp3?v=e484912f5d" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">กรุณา</span> · 请 · <small>礼貌</small></li>
+<li><span class="part-thai" lang="th">อย่า</span> · 别 · <small>禁止</small></li>
+<li><span class="part-thai" lang="th">สูบ</span> · 吸 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">บุหรี่</span> · 香烟 · <small>宾语</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">กรุณา</span> 请 + <span class="part-thai" lang="th">อย่า</span> 别 + <span class="part-thai" lang="th">สูบ</span> 吸 + <span class="part-thai" lang="th">บุหรี่</span> 香烟</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">สูบบุหรี่</span><span class="separator" aria-hidden="true"></span><span class="zh">吸烟</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/95e2aba5677b_s.mp3?v=67451c334f" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/95e2aba5677b_n.mp3?v=b9c4f75a42" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">สูบ</span> · 吸、抽 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">บุหรี่</span> · 香烟 · <small>宾语</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">สูบ</span> 吸、抽 + <span class="part-thai" lang="th">บุหรี่</span> 香烟</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">สูบ</span><span class="separator" aria-hidden="true"></span><span class="zh">吸；抽</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/9df243efc633_s.mp3?v=ad4c23fbc0" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/9df243efc633_n.mp3?v=9992d8d135" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">บุหรี่</span><span class="separator" aria-hidden="true"></span><span class="zh">香烟</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/65ae8417cfe0_s.mp3?v=9a988f117b" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/65ae8417cfe0_n.mp3?v=eabcd85340" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">อย่า</span><span class="separator" aria-hidden="true"></span><span class="zh">别；不要</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c74ca1276efe_s.mp3?v=d14899c175" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c74ca1276efe_n.mp3?v=5fabfd2586" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+</section>
+<section class="episode-grammar"><h3>语法点</h3>
+<p><a href="#grammar-kruna">กรุณา + 动词 = 请…</a><br>กรุณา 是很礼貌的&quot;请&quot;，多见于告示、公共场合、服务用语，后面直接接动作。口语里请别人做事常用 ช่วย…หน่อย。</p>
+<p><a href="#grammar-ya">อย่า + 动词 = 别…</a><br>禁止、劝阻。</p>
+</section>
+</section>
+<section class="episode hub-card" id="daily2_095" data-collection="daily2">
+<header class="episode-header">
+<h2>日常交流 2 第95集 · 第151课 · 不要脸，厚皮脸</h2>
+<div class="actions episode-actions">
+<a class="resource-link" href="https://www.douyin.com/video/7712014124327511999" target="_blank" rel="noopener">看原视频</a>
+<button type="button" data-play-episode>串播本集</button></div></header>
+<section class="sentences"><h3>例句</h3>
+<div class="example"><p class="phrase"><span class="thai" lang="th">หน้าไม่อาย</span><span class="separator" aria-hidden="true"></span><span class="zh">不要脸 / 不知羞耻 / 真不害臊</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/08b9dc6d8357_s.mp3?v=fe6958b60e" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/08b9dc6d8357_n.mp3?v=927c7c13a2" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">คุณนี่หน้าไม่อายจริง ๆ</span><span class="separator" aria-hidden="true"></span><span class="zh">你真不要脸。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/4039a4301448_s.mp3?v=8fbdccdf9d" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/4039a4301448_n.mp3?v=3f9da9367b" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">หน้าด้าน</span><span class="separator" aria-hidden="true"></span><span class="zh">厚脸皮 / 不要脸 / 不知羞耻</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/22fe1d2b12d5_s.mp3?v=5e88c955b3" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/22fe1d2b12d5_n.mp3?v=395bfc4466" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">เขาหน้าด้านมาก</span><span class="separator" aria-hidden="true"></span><span class="zh">他脸皮真厚。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3baf82d85846_s.mp3?v=b5ef7cb333" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3baf82d85846_n.mp3?v=c9f9ac7cef" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">กล้าพูดแบบนี้ได้ยังไง หน้าไม่อาย</span><span class="separator" aria-hidden="true"></span><span class="zh">怎么好意思说这种话，真不要脸。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/eb9eabd7e9f6_s.mp3?v=4552380104" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/eb9eabd7e9f6_n.mp3?v=0ae8ded887" aria-pressed="false">稍慢</button></div></div>
+</section>
+<section class="words"><h3>重点词</h3>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">หน้าไม่อาย</span><span class="separator" aria-hidden="true"></span><span class="zh">不要脸；不知羞耻</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/08b9dc6d8357_s.mp3?v=fe6958b60e" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/08b9dc6d8357_n.mp3?v=927c7c13a2" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">หน้า</span> · 脸 · <small>中心</small></li>
+<li><span class="part-thai" lang="th">ไม่</span> · 不 · <small>否定</small></li>
+<li><span class="part-thai" lang="th">อาย</span> · 害羞 · <small>形容词（“脸上不知羞”）</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">หน้า</span> 脸 + <span class="part-thai" lang="th">ไม่</span> 不 + <span class="part-thai" lang="th">อาย</span> 害羞</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">หน้า</span><span class="separator" aria-hidden="true"></span><span class="zh">脸；前面</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c6d432aa6bf2_s.mp3?v=8f91a87fd8" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c6d432aa6bf2_n.mp3?v=6b84c37718" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">อาย</span><span class="separator" aria-hidden="true"></span><span class="zh">害羞；丢脸</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/d01293fdface_s.mp3?v=1611f8405e" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/d01293fdface_n.mp3?v=78491235b7" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">หน้าด้าน</span><span class="separator" aria-hidden="true"></span><span class="zh">厚脸皮</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/22fe1d2b12d5_s.mp3?v=5e88c955b3" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/22fe1d2b12d5_n.mp3?v=395bfc4466" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">หน้า</span> · 脸 · <small>中心</small></li>
+<li><span class="part-thai" lang="th">ด้าน</span> · 厚、硬 · <small>形容词（“脸皮厚硬”）</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">หน้า</span> 脸 + <span class="part-thai" lang="th">ด้าน</span> 厚、硬</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ด้าน</span><span class="separator" aria-hidden="true"></span><span class="zh">厚；硬；（这）边</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7bba451a1f01_s.mp3?v=c9dae4d090" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7bba451a1f01_n.mp3?v=c8916112e2" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">คุณนี่</span><span class="separator" aria-hidden="true"></span><span class="zh">你这个人</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/0ddc5aa66669_s.mp3?v=2ca104182e" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/0ddc5aa66669_n.mp3?v=7dca5fdb3c" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">คุณ</span> · 你 · <small>主语</small></li>
+<li><span class="part-thai" lang="th">นี่</span> · 这 · <small>强调（“你这家伙”）</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">คุณ</span> 你 + <span class="part-thai" lang="th">นี่</span> 这</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">จริง ๆ</span><span class="separator" aria-hidden="true"></span><span class="zh">真的；真是</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/9cdcd2fd9572_s.mp3?v=765fe60c31" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/9cdcd2fd9572_n.mp3?v=7932e8eca9" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">จริง</span> · 真 · <small>形容词</small></li>
+<li><span class="part-thai" lang="th">ๆ</span> · 叠词 · <small>加强</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">จริง</span> 真 + <span class="part-thai" lang="th">ๆ</span> 叠词</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">จริง</span><span class="separator" aria-hidden="true"></span><span class="zh">真</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/4b387c55d5e3_s.mp3?v=2a7d91b18b" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/4b387c55d5e3_n.mp3?v=4b908c3d40" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">เขาหน้าด้านมาก</span><span class="separator" aria-hidden="true"></span><span class="zh">他脸皮真厚</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3baf82d85846_s.mp3?v=b5ef7cb333" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3baf82d85846_n.mp3?v=c9f9ac7cef" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">เขา</span> · 他 · <small>主语</small></li>
+<li><span class="part-thai" lang="th">หน้าด้าน</span> · 厚脸皮 · <small>形容词</small></li>
+<li><span class="part-thai" lang="th">มาก</span> · 很 · <small>程度</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">เขา</span> 他 + <span class="part-thai" lang="th">หน้าด้าน</span> 厚脸皮 + <span class="part-thai" lang="th">มาก</span> 很</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">เขา</span><span class="separator" aria-hidden="true"></span><span class="zh">他；她</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/8f1e1a4e42e2_s.mp3?v=e24cd18c77" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/8f1e1a4e42e2_n.mp3?v=4f75313f5b" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">มาก</span><span class="separator" aria-hidden="true"></span><span class="zh">很；非常</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/8d2b538d3c4a_s.mp3?v=14625acf7c" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/8d2b538d3c4a_n.mp3?v=aebc7ca373" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">กล้า</span><span class="separator" aria-hidden="true"></span><span class="zh">敢</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7537db132177_s.mp3?v=05bca8219d" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7537db132177_n.mp3?v=32a50d1c0e" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">กล้าพูด</span><span class="separator" aria-hidden="true"></span><span class="zh">敢说；好意思说</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/ac8c2446289c_s.mp3?v=23990cee8a" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/ac8c2446289c_n.mp3?v=5862663bcc" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">กล้า</span> · 敢 · <small>助动词</small></li>
+<li><span class="part-thai" lang="th">พูด</span> · 说 · <small>动作</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">กล้า</span> 敢 + <span class="part-thai" lang="th">พูด</span> 说</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">พูด</span><span class="separator" aria-hidden="true"></span><span class="zh">说</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/5bc9b7819e8b_s.mp3?v=015e7027c4" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/5bc9b7819e8b_n.mp3?v=76ad9cd58a" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">แบบนี้</span><span class="separator" aria-hidden="true"></span><span class="zh">这样；这种</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/b9a71b7155bc_s.mp3?v=c4b1c9879c" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/b9a71b7155bc_n.mp3?v=a490189bf2" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">แบบ</span> · 样式 · <small>中心</small></li>
+<li><span class="part-thai" lang="th">นี้</span> · 这 · <small>指示</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">แบบ</span> 样式 + <span class="part-thai" lang="th">นี้</span> 这</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ได้ยังไง</span><span class="separator" aria-hidden="true"></span><span class="zh">怎么能；怎么好意思（反问）</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/eb74b35b1f62_s.mp3?v=0050dedcd1" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/eb74b35b1f62_n.mp3?v=9451f5c3bd" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ได้</span> · 能 · <small>助动词</small></li>
+<li><span class="part-thai" lang="th">ยังไง</span> · 怎么 · <small>疑问</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ได้</span> 能 + <span class="part-thai" lang="th">ยังไง</span> 怎么</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">กล้าพูดแบบนี้ได้ยังไง</span><span class="separator" aria-hidden="true"></span><span class="zh">怎么好意思说这种话</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3564246ebd7d_s.mp3?v=cd671aa981" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3564246ebd7d_n.mp3?v=22d1e4f423" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">กล้า</span> · 敢 · <small>助动词</small></li>
+<li><span class="part-thai" lang="th">พูด</span> · 说 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">แบบนี้</span> · 这种 · <small>宾语</small></li>
+<li><span class="part-thai" lang="th">ได้ยังไง</span> · 怎么能 · <small>反问</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">กล้า</span> 敢 + <span class="part-thai" lang="th">พูด</span> 说 + <span class="part-thai" lang="th">แบบนี้</span> 这种 + <span class="part-thai" lang="th">ได้ยังไง</span> 怎么能</p>
+</article>
+</section>
+<section class="episode-grammar"><h3>语法点</h3>
+<p><a href="#grammar-na_ni">名词 + นี่ + 评价 = …这个人真…</a><br>人称或名词后加 นี่，带出&quot;你这家伙／这件事&quot;的埋怨、吐槽或感叹，后面接评价。</p>
+<p><a href="#grammar-dai_yangngai">…ได้ยังไง = 怎么能…／怎么好意思…</a><br>ได้ยังไง 放在句末，不是真问方法，而是反问、责备：&quot;怎么可以这样？&quot;。前面常加 กล้า（敢）。</p>
+<p><a href="#grammar-adj_after">形容词放在名词后面</a><br>泰语修饰语在后：น้ำร้อน 热水（水+热）、นักเรียนใหม่ 新学生。</p>
+</section>
+</section>
+<section class="episode hub-card" id="daily2_096" data-collection="daily2">
+<header class="episode-header">
+<h2>日常交流 2 第96集 · 第152课 · ด้วย</h2>
+<div class="actions episode-actions">
+<a class="resource-link" href="https://www.douyin.com/video/7712401742261339830" target="_blank" rel="noopener">看原视频</a>
+<button type="button" data-play-episode>串播本集</button></div></header>
+<section class="sentences"><h3>例句</h3>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">也 / 一起 / 用 / 通过 / 因为 / 由于 / 请 / 同时 / 还</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/ec3c1d66d693_s.mp3?v=6e557c460c" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/ec3c1d66d693_n.mp3?v=e9052dde33" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ฉันไปด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">我也去 / 我一起去</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3526d75c81f8_s.mp3?v=f3883634df" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3526d75c81f8_n.mp3?v=29e5beaa77" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">จ่ายด้วยเงินสด</span><span class="separator" aria-hidden="true"></span><span class="zh">用现金支付 / 通过现金支付</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/925b81b9b3b7_s.mp3?v=ac5a447254" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/925b81b9b3b7_n.mp3?v=59fc8d9fb1" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ด้วยเหตุผลนี้</span><span class="separator" aria-hidden="true"></span><span class="zh">由于这个原因 / 因为这个原因</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/e5d190495dcc_s.mp3?v=fea3d406fc" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/e5d190495dcc_n.mp3?v=c853752599" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ขอด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">我也要 / 请给我一份</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7ec98c5c136e_s.mp3?v=2c38cf17fb" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7ec98c5c136e_n.mp3?v=2d39d1e623" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ฉันซื้อเสื้อด้วย ซื้อกางเกงด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">我买了上衣，同时也买了裤子。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/463e7616e2ee_s.mp3?v=b75ab7f5fb" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/463e7616e2ee_n.mp3?v=75c0bd56cb" aria-pressed="false">稍慢</button></div></div>
+</section>
+<section class="words"><h3>重点词</h3>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">ด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">也；一起；用；因为；同时</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/ec3c1d66d693_s.mp3?v=6e557c460c" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/ec3c1d66d693_n.mp3?v=e9052dde33" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ฉันไปด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">我也去；我一起去</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3526d75c81f8_s.mp3?v=f3883634df" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3526d75c81f8_n.mp3?v=29e5beaa77" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ฉัน</span> · 我 · <small>主语</small></li>
+<li><span class="part-thai" lang="th">ไป</span> · 去 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">ด้วย</span> · 也、一起 · <small>句末副词</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ฉัน</span> 我 + <span class="part-thai" lang="th">ไป</span> 去 + <span class="part-thai" lang="th">ด้วย</span> 也、一起</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">จ่าย</span><span class="separator" aria-hidden="true"></span><span class="zh">付（钱）</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/88a767d659e0_s.mp3?v=d24c2a18b3" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/88a767d659e0_n.mp3?v=490abb7443" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">เงินสด</span><span class="separator" aria-hidden="true"></span><span class="zh">现金</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/20352ccd5837_s.mp3?v=7fdc11940f" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/20352ccd5837_n.mp3?v=9f03500170" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">เงิน</span> · 钱 · <small>中心</small></li>
+<li><span class="part-thai" lang="th">สด</span> · 现、鲜 · <small>修饰</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">เงิน</span> 钱 + <span class="part-thai" lang="th">สด</span> 现、鲜</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">จ่ายด้วยเงินสด</span><span class="separator" aria-hidden="true"></span><span class="zh">用现金支付</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/925b81b9b3b7_s.mp3?v=ac5a447254" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/925b81b9b3b7_n.mp3?v=59fc8d9fb1" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">จ่าย</span> · 付 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">ด้วย</span> · 用 · <small>方式</small></li>
+<li><span class="part-thai" lang="th">เงินสด</span> · 现金 · <small>工具</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">จ่าย</span> 付 + <span class="part-thai" lang="th">ด้วย</span> 用 + <span class="part-thai" lang="th">เงินสด</span> 现金</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">เหตุผล</span><span class="separator" aria-hidden="true"></span><span class="zh">原因；理由</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/0419d57013ed_s.mp3?v=d1c942f7af" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/0419d57013ed_n.mp3?v=3565808a5c" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">เหตุ</span> · 起因 · <small>中心</small></li>
+<li><span class="part-thai" lang="th">ผล</span> · 结果 · <small>并列</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">เหตุ</span> 起因 + <span class="part-thai" lang="th">ผล</span> 结果</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ด้วยเหตุผลนี้</span><span class="separator" aria-hidden="true"></span><span class="zh">由于这个原因</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/e5d190495dcc_s.mp3?v=fea3d406fc" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/e5d190495dcc_n.mp3?v=c853752599" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ด้วย</span> · 由于 · <small>介词</small></li>
+<li><span class="part-thai" lang="th">เหตุผล</span> · 原因 · <small>中心</small></li>
+<li><span class="part-thai" lang="th">นี้</span> · 这 · <small>指示</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ด้วย</span> 由于 + <span class="part-thai" lang="th">เหตุผล</span> 原因 + <span class="part-thai" lang="th">นี้</span> 这</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ขอด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">我也要；请给我一份</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7ec98c5c136e_s.mp3?v=2c38cf17fb" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7ec98c5c136e_n.mp3?v=2d39d1e623" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ขอ</span> · 要、请求 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">ด้วย</span> · 也、请 · <small>句末</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ขอ</span> 要、请求 + <span class="part-thai" lang="th">ด้วย</span> 也、请</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">ขอ</span><span class="separator" aria-hidden="true"></span><span class="zh">要；请求（礼貌）</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7306e1707ee6_s.mp3?v=67ede3e56c" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7306e1707ee6_n.mp3?v=5f5d969531" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ซื้อเสื้อด้วย</span><span class="separator" aria-hidden="true"></span><span class="zh">也买上衣</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/294080b3e219_s.mp3?v=c633376c53" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/294080b3e219_n.mp3?v=0e9d515061" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ซื้อ</span> · 买 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">เสื้อ</span> · 上衣 · <small>宾语</small></li>
+<li><span class="part-thai" lang="th">ด้วย</span> · 也、同时 · <small>并列</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ซื้อ</span> 买 + <span class="part-thai" lang="th">เสื้อ</span> 上衣 + <span class="part-thai" lang="th">ด้วย</span> 也、同时</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">เสื้อ</span><span class="separator" aria-hidden="true"></span><span class="zh">上衣；衣服</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/5352118bf3ce_s.mp3?v=60c85161c5" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/5352118bf3ce_n.mp3?v=95a9294f58" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">กางเกง</span><span class="separator" aria-hidden="true"></span><span class="zh">裤子</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/01b411118f8e_s.mp3?v=498fa74c94" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/01b411118f8e_n.mp3?v=8c01337651" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ซื้อ</span><span class="separator" aria-hidden="true"></span><span class="zh">买</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/bd821deefa34_s.mp3?v=b5fed8bff3" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/bd821deefa34_n.mp3?v=340e73dd3a" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+</section>
+<section class="episode-grammar"><h3>语法点</h3>
+<p><a href="#grammar-duai_also">动词/名词 + ด้วย = 也、同时（也）</a><br>ด้วย 放在句末或短语末尾，表示&quot;也、一起、同时也&quot;，让对方把自己算进来。ซื้อ…ด้วย ซื้อ…ด้วย 连说表示&quot;又…又…&quot;。</p>
+<p><a href="#grammar-duai_by">ด้วย + 工具/方式 = 用…、通过…</a><br>ด้วย 放在动词后，引出所用的工具或方式（相当于 &quot;用&quot;），多见于较正式的说法；日常口语常直接用 ใช้。</p>
+<p><a href="#grammar-duai_cause">ด้วย + 原因 = 因为、由于</a><br>ด้วย 放在原因名词前，表示&quot;因为、由于&quot;，偏书面。常见搭配：ด้วยเหตุนี้、ด้วยเหตุผลนี้ 因此。</p>
+<p><a href="#grammar-kho_duai">ขอ…ด้วย = 我也要…／请给我…</a><br>点单、请求时 ขอ + 东西 + ด้วย，意思是&quot;也给我一份／请再加上…&quot;，比单说 ขอ 更口语亲切。</p>
+<p><a href="#grammar-duai_kan">动词 + ด้วยกัน = 一起做…</a><br>放在动词短语后面。和 …กัน 相比更明确是&quot;一同&quot;。</p>
+</section>
+</section>
+<section class="episode hub-card" id="daily2_097" data-collection="daily2">
+<header class="episode-header">
+<h2>日常交流 2 第97集 · 第153课 · 加油</h2>
+<div class="actions episode-actions">
+<a class="resource-link" href="https://www.douyin.com/video/7713133344573867115" target="_blank" rel="noopener">看原视频</a>
+<button type="button" data-play-episode>串播本集</button></div></header>
+<section class="sentences"><h3>例句</h3>
+<div class="example"><p class="phrase"><span class="thai" lang="th">สู้</span><span class="separator" aria-hidden="true"></span><span class="zh">加油 / 奋斗 / 坚持</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/b6e68c20831c_s.mp3?v=e637ea5a76" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/b6e68c20831c_n.mp3?v=e00c68f5e0" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">สู้ๆ นะ</span><span class="separator" aria-hidden="true"></span><span class="zh">加油哦！</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7142df3d9bdc_s.mp3?v=32f9657ce9" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7142df3d9bdc_n.mp3?v=5a7e74b825" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ฉันจะสู้</span><span class="separator" aria-hidden="true"></span><span class="zh">我要努力 / 我要坚持。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/46e9d1037ca3_s.mp3?v=61421937f5" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/46e9d1037ca3_n.mp3?v=42b82dcf8d" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">สู้กับปัญหา</span><span class="separator" aria-hidden="true"></span><span class="zh">面对困难</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/994070a3bd92_s.mp3?v=1c4cfb9aa2" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/994070a3bd92_n.mp3?v=efa370f13c" aria-pressed="false">稍慢</button></div></div>
+</section>
+<section class="words"><h3>重点词</h3>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">สู้</span><span class="separator" aria-hidden="true"></span><span class="zh">加油；奋斗；坚持</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/b6e68c20831c_s.mp3?v=e637ea5a76" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/b6e68c20831c_n.mp3?v=e00c68f5e0" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">สู้ๆ นะ</span><span class="separator" aria-hidden="true"></span><span class="zh">加油哦！</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7142df3d9bdc_s.mp3?v=32f9657ce9" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7142df3d9bdc_n.mp3?v=5a7e74b825" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">สู้</span> · 加油 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">ๆ</span> · 叠词 · <small>加强鼓励</small></li>
+<li><span class="part-thai" lang="th">นะ</span> · 哦 · <small>软化</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">สู้</span> 加油 + <span class="part-thai" lang="th">ๆ</span> 叠词 + <span class="part-thai" lang="th">นะ</span> 哦</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ฉันจะสู้</span><span class="separator" aria-hidden="true"></span><span class="zh">我要努力；我要坚持</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/46e9d1037ca3_s.mp3?v=61421937f5" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/46e9d1037ca3_n.mp3?v=42b82dcf8d" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ฉัน</span> · 我 · <small>主语</small></li>
+<li><span class="part-thai" lang="th">จะ</span> · 要、将 · <small>打算</small></li>
+<li><span class="part-thai" lang="th">สู้</span> · 努力 · <small>动作</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ฉัน</span> 我 + <span class="part-thai" lang="th">จะ</span> 要、将 + <span class="part-thai" lang="th">สู้</span> 努力</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">จะ</span><span class="separator" aria-hidden="true"></span><span class="zh">将要；会</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/cc634c1a7cea_s.mp3?v=3a1b04d1c5" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/cc634c1a7cea_n.mp3?v=6312271f7d" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">สู้กับปัญหา</span><span class="separator" aria-hidden="true"></span><span class="zh">面对困难</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/994070a3bd92_s.mp3?v=1c4cfb9aa2" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/994070a3bd92_n.mp3?v=efa370f13c" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">สู้</span> · 对抗 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">กับ</span> · 和 · <small>介词</small></li>
+<li><span class="part-thai" lang="th">ปัญหา</span> · 问题、困难 · <small>对象</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">สู้</span> 对抗 + <span class="part-thai" lang="th">กับ</span> 和 + <span class="part-thai" lang="th">ปัญหา</span> 问题、困难</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">กับ</span><span class="separator" aria-hidden="true"></span><span class="zh">和；跟</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/9a18880dbd2f_s.mp3?v=acbd701f96" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/9a18880dbd2f_n.mp3?v=9cd1ab208b" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ปัญหา</span><span class="separator" aria-hidden="true"></span><span class="zh">问题；困难</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/4a47779a754c_s.mp3?v=c734e984f4" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/4a47779a754c_n.mp3?v=c5294fd01f" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+</section>
+<section class="episode-grammar"><h3>语法点</h3>
+<p><a href="#grammar-su_su">สู้ ๆ นะ = 加油哦</a><br>สู้ 原意&quot;战斗、抗争&quot;，引申为&quot;加油、坚持&quot;。叠成 สู้ๆ 加 นะ 是最常用的打气话，也可以说 เป็นกำลังใจให้นะ（给你加油）。</p>
+<p><a href="#grammar-ja">จะ + 动词 = 将要、会</a><br>表示将来或打算，放在动词前。</p>
+<p><a href="#grammar-su_kap">สู้กับ + 困难 = 面对、对抗…</a><br>สู้ + กับ + 问题／困难／疾病，表示&quot;和…对抗、勇敢面对&quot;。</p>
+</section>
+</section>
+<section class="episode hub-card" id="daily2_098" data-collection="daily2">
+<header class="episode-header">
+<h2>日常交流 2 第98集 · 第154课 · 用</h2>
+<div class="actions episode-actions">
+<a class="resource-link" href="https://www.douyin.com/video/7713412952456321513" target="_blank" rel="noopener">看原视频</a>
+<button type="button" data-play-episode>串播本集</button></div></header>
+<section class="sentences"><h3>例句</h3>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ใช้</span><span class="separator" aria-hidden="true"></span><span class="zh">用 / 使用</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/71454d49daf0_s.mp3?v=2cb1214390" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/71454d49daf0_n.mp3?v=312e3e0569" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ฉันใช้โทรศัพท์</span><span class="separator" aria-hidden="true"></span><span class="zh">我用手机。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/bd22f2a52145_s.mp3?v=d7743341ac" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/bd22f2a52145_n.mp3?v=98bd98a609" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ใช้เงินเยอะ</span><span class="separator" aria-hidden="true"></span><span class="zh">花很多钱。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/42ed466b06fb_s.mp3?v=504aff4c60" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/42ed466b06fb_n.mp3?v=5caedcb4af" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ใช้เวลานาน</span><span class="separator" aria-hidden="true"></span><span class="zh">花很长时间。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3e51d2fc8fb0_s.mp3?v=b1ad646727" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3e51d2fc8fb0_n.mp3?v=0816ca569b" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ใช้อันนี้</span><span class="separator" aria-hidden="true"></span><span class="zh">用这个。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/841cadf9f44e_s.mp3?v=b9833cf3be" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/841cadf9f44e_n.mp3?v=b27d89cf56" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ใช้ไม่ได้</span><span class="separator" aria-hidden="true"></span><span class="zh">不能用 / 用不了。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/8c4ca4fc2fea_s.mp3?v=0124e1a130" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/8c4ca4fc2fea_n.mp3?v=8f7c1f93bd" aria-pressed="false">稍慢</button></div></div>
+</section>
+<section class="words"><h3>重点词</h3>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">ใช้</span><span class="separator" aria-hidden="true"></span><span class="zh">用；使用；花（钱、时间）</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/71454d49daf0_s.mp3?v=2cb1214390" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/71454d49daf0_n.mp3?v=312e3e0569" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ใช้โทรศัพท์</span><span class="separator" aria-hidden="true"></span><span class="zh">用手机</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/6eaa5636ebd6_s.mp3?v=761a935f9d" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/6eaa5636ebd6_n.mp3?v=c65e32cb6c" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ใช้</span> · 用 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">โทรศัพท์</span> · 手机 · <small>宾语</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ใช้</span> 用 + <span class="part-thai" lang="th">โทรศัพท์</span> 手机</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">โทรศัพท์</span><span class="separator" aria-hidden="true"></span><span class="zh">电话；手机</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/35b4d30553e1_s.mp3?v=6c29b1ea95" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/35b4d30553e1_n.mp3?v=0d6d5dea12" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">โทร</span> · 远 · <small>前缀（复合词里读 โท-ระ）</small></li>
+<li><span class="part-thai" lang="th">ศัพท์</span> · 声音、词 · <small>中心（&quot;远方的声音&quot;）</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">โทร</span> 远 + <span class="part-thai" lang="th">ศัพท์</span> 声音、词</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ใช้เงินเยอะ</span><span class="separator" aria-hidden="true"></span><span class="zh">花很多钱</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/42ed466b06fb_s.mp3?v=504aff4c60" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/42ed466b06fb_n.mp3?v=5caedcb4af" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ใช้</span> · 花 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">เงิน</span> · 钱 · <small>宾语</small></li>
+<li><span class="part-thai" lang="th">เยอะ</span> · 多 · <small>形容词</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ใช้</span> 花 + <span class="part-thai" lang="th">เงิน</span> 钱 + <span class="part-thai" lang="th">เยอะ</span> 多</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">เงิน</span><span class="separator" aria-hidden="true"></span><span class="zh">钱</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/27c7e48b235a_s.mp3?v=7128445808" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/27c7e48b235a_n.mp3?v=ece8f2b6d4" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">เยอะ</span><span class="separator" aria-hidden="true"></span><span class="zh">多</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/dffc0a0079b8_s.mp3?v=8d7fa07293" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/dffc0a0079b8_n.mp3?v=363f9454c1" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ใช้เวลานาน</span><span class="separator" aria-hidden="true"></span><span class="zh">花很长时间</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/3e51d2fc8fb0_s.mp3?v=b1ad646727" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/3e51d2fc8fb0_n.mp3?v=0816ca569b" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ใช้</span> · 花 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">เวลา</span> · 时间 · <small>宾语</small></li>
+<li><span class="part-thai" lang="th">นาน</span> · 久 · <small>形容词</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ใช้</span> 花 + <span class="part-thai" lang="th">เวลา</span> 时间 + <span class="part-thai" lang="th">นาน</span> 久</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">เวลา</span><span class="separator" aria-hidden="true"></span><span class="zh">时间</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/7a2292c5b331_s.mp3?v=9271390a15" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/7a2292c5b331_n.mp3?v=c4a56fc462" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">นาน</span><span class="separator" aria-hidden="true"></span><span class="zh">久；长（时间）</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/b35a429e9e18_s.mp3?v=9915c11a4b" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/b35a429e9e18_n.mp3?v=b6775c6fb1" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ใช้อันนี้</span><span class="separator" aria-hidden="true"></span><span class="zh">用这个</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/841cadf9f44e_s.mp3?v=b9833cf3be" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/841cadf9f44e_n.mp3?v=b27d89cf56" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ใช้</span> · 用 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">อันนี้</span> · 这个 · <small>宾语</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ใช้</span> 用 + <span class="part-thai" lang="th">อันนี้</span> 这个</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">อันนี้</span><span class="separator" aria-hidden="true"></span><span class="zh">这个</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c1d4a4751171_s.mp3?v=ec79d6954a" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c1d4a4751171_n.mp3?v=17fb87887c" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">อัน</span> · 个（东西） · <small>量词</small></li>
+<li><span class="part-thai" lang="th">นี้</span> · 这 · <small>指示</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">อัน</span> 个（东西） + <span class="part-thai" lang="th">นี้</span> 这</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ใช้ไม่ได้</span><span class="separator" aria-hidden="true"></span><span class="zh">不能用；用不了</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/8c4ca4fc2fea_s.mp3?v=0124e1a130" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/8c4ca4fc2fea_n.mp3?v=8f7c1f93bd" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ใช้</span> · 用 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">ไม่ได้</span> · 不行 · <small>否定</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ใช้</span> 用 + <span class="part-thai" lang="th">ไม่ได้</span> 不行</p>
+</article>
+</section>
+<section class="episode-grammar"><h3>语法点</h3>
+<p><a href="#grammar-chai_use">ใช้ + 东西 = 用；ใช้ + 钱／时间 = 花</a><br>ใช้ 后接工具是&quot;用&quot;，后接钱或时间是&quot;花&quot;（花钱 ใช้เงิน，花时间 ใช้เวลา）。</p>
+<p><a href="#grammar-chai_mai_dai">ใช้ไม่ได้ = 不能用、用不了</a><br>动词 + ไม่ได้ 表示&quot;做不到、不行&quot;（和 ไม่ได้ + 动词 的&quot;没有做&quot;不同，位置在动词后）。</p>
+<p><a href="#grammar-adj_after">形容词放在名词后面</a><br>泰语修饰语在后：น้ำร้อน 热水（水+热）、นักเรียนใหม่ 新学生。</p>
+</section>
+</section>
+<section class="episode hub-card" id="daily2_099" data-collection="daily2">
+<header class="episode-header">
+<h2>日常交流 2 第99集 · 第155课 · 很长时间</h2>
+<div class="actions episode-actions">
+<a class="resource-link" href="https://www.douyin.com/video/7714260622674259818" target="_blank" rel="noopener">看原视频</a>
+<button type="button" data-play-episode>串播本集</button></div></header>
+<section class="sentences"><h3>例句</h3>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ยาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">很长时间 / 长久 / 持续很久</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/82ee04f11ed0_s.mp3?v=ee172efc26" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/82ee04f11ed0_n.mp3?v=b80b8573d2" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">ความรักที่ยาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">长久的爱情。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/d2de3441b339_s.mp3?v=423fb3aa0a" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/d2de3441b339_n.mp3?v=6176b8e948" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">เป็นเพื่อนกันมายาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">做了很久的朋友。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/29c59d4a630f_s.mp3?v=d7761af5dd" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/29c59d4a630f_n.mp3?v=a9d0dde114" aria-pressed="false">稍慢</button></div></div>
+<div class="example"><p class="phrase"><span class="thai" lang="th">เรารู้จักกันมายาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">我们认识很久了。</span></p><div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/1b89df45ab6e_s.mp3?v=a53f1e9778" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/1b89df45ab6e_n.mp3?v=1bcb15fe76" aria-pressed="false">稍慢</button></div></div>
+</section>
+<section class="words"><h3>重点词</h3>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ยาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">很长时间；长久</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/82ee04f11ed0_s.mp3?v=ee172efc26" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/82ee04f11ed0_n.mp3?v=b80b8573d2" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ยาว</span> · 长 · <small>形容词</small></li>
+<li><span class="part-thai" lang="th">นาน</span> · 久 · <small>形容词（两个近义词叠加，强调“长久”）</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ยาว</span> 长 + <span class="part-thai" lang="th">นาน</span> 久</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ยาว</span><span class="separator" aria-hidden="true"></span><span class="zh">长</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/39442275a123_s.mp3?v=592bc3b74a" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/39442275a123_n.mp3?v=3aa7e92883" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ความรัก</span><span class="separator" aria-hidden="true"></span><span class="zh">爱情</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/18b92ed85602_s.mp3?v=97fdfeeeb9" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/18b92ed85602_n.mp3?v=f3b4340da4" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ความ</span> · 名词化前缀 · <small>构词</small></li>
+<li><span class="part-thai" lang="th">รัก</span> · 爱 · <small>动词</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ความ</span> 名词化前缀 + <span class="part-thai" lang="th">รัก</span> 爱</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">รัก</span><span class="separator" aria-hidden="true"></span><span class="zh">爱</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/f21ddef41523_s.mp3?v=c60794bb33" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/f21ddef41523_n.mp3?v=a0935de36b" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">ความรักที่ยาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">长久的爱情</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/d2de3441b339_s.mp3?v=423fb3aa0a" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/d2de3441b339_n.mp3?v=6176b8e948" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">ความรัก</span> · 爱情 · <small>中心词</small></li>
+<li><span class="part-thai" lang="th">ที่</span> · 的 · <small>关系词</small></li>
+<li><span class="part-thai" lang="th">ยาวนาน</span> · 长久 · <small>修饰</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">ความรัก</span> 爱情 + <span class="part-thai" lang="th">ที่</span> 的 + <span class="part-thai" lang="th">ยาวนาน</span> 长久</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">เป็นเพื่อน</span><span class="separator" aria-hidden="true"></span><span class="zh">做朋友；是朋友</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/c212938d8f94_s.mp3?v=38d668ef7f" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/c212938d8f94_n.mp3?v=9ee666b825" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">เป็น</span> · 是、做 · <small>动词</small></li>
+<li><span class="part-thai" lang="th">เพื่อน</span> · 朋友 · <small>宾语</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">เป็น</span> 是、做 + <span class="part-thai" lang="th">เพื่อน</span> 朋友</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">เพื่อน</span><span class="separator" aria-hidden="true"></span><span class="zh">朋友</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/50f037b5d9d1_s.mp3?v=ea90ddb36d" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/50f037b5d9d1_n.mp3?v=ce33d79254" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">เป็นเพื่อนกันมายาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">做了很久的朋友</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/29c59d4a630f_s.mp3?v=d7761af5dd" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/29c59d4a630f_n.mp3?v=a9d0dde114" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">เป็นเพื่อน</span> · 做朋友 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">กัน</span> · 互相 · <small>共同</small></li>
+<li><span class="part-thai" lang="th">มา</span> · …以来 · <small>延续</small></li>
+<li><span class="part-thai" lang="th">ยาวนาน</span> · 很久 · <small>时长</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">เป็นเพื่อน</span> 做朋友 + <span class="part-thai" lang="th">กัน</span> 互相 + <span class="part-thai" lang="th">มา</span> …以来 + <span class="part-thai" lang="th">ยาวนาน</span> 很久</p>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">รู้จักกัน</span><span class="separator" aria-hidden="true"></span><span class="zh">互相认识</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/d0fb65b7e4bd_s.mp3?v=07e15c9601" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/d0fb65b7e4bd_n.mp3?v=0a8e1f0572" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">รู้จัก</span> · 认识 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">กัน</span> · 互相 · <small>共同</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">รู้จัก</span> 认识 + <span class="part-thai" lang="th">กัน</span> 互相</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">รู้จัก</span><span class="separator" aria-hidden="true"></span><span class="zh">认识</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/0f02bea766b4_s.mp3?v=9ccdc9671c" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/0f02bea766b4_n.mp3?v=9334be8b08" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word">
+<p class="phrase"><span class="thai" lang="th">เรารู้จักกันมายาวนาน</span><span class="separator" aria-hidden="true"></span><span class="zh">我们认识很久了</span></p>
+
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/1b89df45ab6e_s.mp3?v=a53f1e9778" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/1b89df45ab6e_n.mp3?v=1bcb15fe76" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+<details class="parts" open><summary>复合词拆解</summary>
+<ul>
+<li><span class="part-thai" lang="th">เรา</span> · 我们 · <small>主语</small></li>
+<li><span class="part-thai" lang="th">รู้จักกัน</span> · 互相认识 · <small>动作</small></li>
+<li><span class="part-thai" lang="th">มา</span> · …以来 · <small>延续</small></li>
+<li><span class="part-thai" lang="th">ยาวนาน</span> · 很久 · <small>时长</small></li>
+</ul></details>
+<p class="print-parts"><span class="part-thai" lang="th">เรา</span> 我们 + <span class="part-thai" lang="th">รู้จักกัน</span> 互相认识 + <span class="part-thai" lang="th">มา</span> …以来 + <span class="part-thai" lang="th">ยาวนาน</span> 很久</p>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">เรา</span><span class="separator" aria-hidden="true"></span><span class="zh">我们</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/f82494e8cdb2_s.mp3?v=25a3513795" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/f82494e8cdb2_n.mp3?v=b64d84ed30" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+<article class="word" data-seen>
+<p class="phrase"><span class="thai" lang="th">มา</span><span class="separator" aria-hidden="true"></span><span class="zh">来；（…以来）</span></p>
+<span class="seen-tag">已见过</span>
+<div class="actions"><button type="button" data-speed="slow" data-audio="atai_words/audio/648cd43a0584_s.mp3?v=6964a0a3cb" aria-pressed="false">🐢很慢</button><button type="button" data-speed="normal" data-audio="atai_words/audio/648cd43a0584_n.mp3?v=fdcf8324a1" aria-pressed="false">稍慢</button></div>
+<div class="actions progress">
+<button type="button" data-progress="known" aria-pressed="false">认识</button>
+<button type="button" data-progress="unfamiliar" aria-pressed="false">没印象</button>
+</div>
+</article>
+</section>
+<section class="episode-grammar"><h3>语法点</h3>
+<p><a href="#grammar-ma_dur">动词 + กันมา + 时长 = …了很久（一直）</a><br>มา 放在动词后表示&quot;从过去一直到现在&quot;，后面接 นาน／ยาวนาน／多少年。常和 กัน 合用说&quot;我们认识／在一起很久了&quot;。</p>
+<p><a href="#grammar-thi_rel">名词 + ที่ + 描述 = &quot;…的（名词）&quot;</a><br>ที่ 在这里是关系词，把后面的描述挂到名词上（顺序和中文相反）。</p>
+<p><a href="#grammar-khwam">ความ + 动词/形容词 = 抽象名词</a><br>ความ 把动作或性质变成名词：&quot;…的事/…性&quot;：ความรัก 爱情、ความคิด 想法。（具体活动常用 การ：การบ้าน 作业。）</p>
+<p><a href="#grammar-kan_mutual">动词 + กัน = 互相/一起…</a><br>กัน 表示双方一起做或互相做。和谁：กับ + 人。</p>
 </section>
 </section>
 <section class="episode hub-card" id="pinyin_001" data-collection="pinyin">

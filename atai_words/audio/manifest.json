@@ -2607,6 +2607,122 @@
     "slow": "atai_words/audio/592766c8af9f_s.mp3",
     "normal": "atai_words/audio/592766c8af9f_n.mp3"
   },
+  "กรุณา": {
+    "slow": "atai_words/audio/4a2f47b2cf00_s.mp3",
+    "normal": "atai_words/audio/4a2f47b2cf00_n.mp3"
+  },
+  "กรุณารอสักครู่": {
+    "slow": "atai_words/audio/c85930adfddb_s.mp3",
+    "normal": "atai_words/audio/c85930adfddb_n.mp3"
+  },
+  "กรุณาปิดประตู": {
+    "slow": "atai_words/audio/286652f6911b_s.mp3",
+    "normal": "atai_words/audio/286652f6911b_n.mp3"
+  },
+  "กรุณาอย่าสูบบุหรี่": {
+    "slow": "atai_words/audio/86ba8d116a46_s.mp3",
+    "normal": "atai_words/audio/86ba8d116a46_n.mp3"
+  },
+  "หน้าไม่อาย": {
+    "slow": "atai_words/audio/08b9dc6d8357_s.mp3",
+    "normal": "atai_words/audio/08b9dc6d8357_n.mp3"
+  },
+  "คุณนี่หน้าไม่อายจริง ๆ": {
+    "slow": "atai_words/audio/4039a4301448_s.mp3",
+    "normal": "atai_words/audio/4039a4301448_n.mp3"
+  },
+  "หน้าด้าน": {
+    "slow": "atai_words/audio/22fe1d2b12d5_s.mp3",
+    "normal": "atai_words/audio/22fe1d2b12d5_n.mp3"
+  },
+  "เขาหน้าด้านมาก": {
+    "slow": "atai_words/audio/3baf82d85846_s.mp3",
+    "normal": "atai_words/audio/3baf82d85846_n.mp3"
+  },
+  "กล้าพูดแบบนี้ได้ยังไง หน้าไม่อาย": {
+    "slow": "atai_words/audio/eb9eabd7e9f6_s.mp3",
+    "normal": "atai_words/audio/eb9eabd7e9f6_n.mp3"
+  },
+  "ด้วย": {
+    "slow": "atai_words/audio/ec3c1d66d693_s.mp3",
+    "normal": "atai_words/audio/ec3c1d66d693_n.mp3"
+  },
+  "ฉันไปด้วย": {
+    "slow": "atai_words/audio/3526d75c81f8_s.mp3",
+    "normal": "atai_words/audio/3526d75c81f8_n.mp3"
+  },
+  "จ่ายด้วยเงินสด": {
+    "slow": "atai_words/audio/925b81b9b3b7_s.mp3",
+    "normal": "atai_words/audio/925b81b9b3b7_n.mp3"
+  },
+  "ด้วยเหตุผลนี้": {
+    "slow": "atai_words/audio/e5d190495dcc_s.mp3",
+    "normal": "atai_words/audio/e5d190495dcc_n.mp3"
+  },
+  "ขอด้วย": {
+    "slow": "atai_words/audio/7ec98c5c136e_s.mp3",
+    "normal": "atai_words/audio/7ec98c5c136e_n.mp3"
+  },
+  "ฉันซื้อเสื้อด้วย ซื้อกางเกงด้วย": {
+    "slow": "atai_words/audio/463e7616e2ee_s.mp3",
+    "normal": "atai_words/audio/463e7616e2ee_n.mp3"
+  },
+  "สู้": {
+    "slow": "atai_words/audio/b6e68c20831c_s.mp3",
+    "normal": "atai_words/audio/b6e68c20831c_n.mp3"
+  },
+  "สู้ๆ นะ": {
+    "slow": "atai_words/audio/7142df3d9bdc_s.mp3",
+    "normal": "atai_words/audio/7142df3d9bdc_n.mp3"
+  },
+  "ฉันจะสู้": {
+    "slow": "atai_words/audio/46e9d1037ca3_s.mp3",
+    "normal": "atai_words/audio/46e9d1037ca3_n.mp3"
+  },
+  "สู้กับปัญหา": {
+    "slow": "atai_words/audio/994070a3bd92_s.mp3",
+    "normal": "atai_words/audio/994070a3bd92_n.mp3"
+  },
+  "ใช้": {
+    "slow": "atai_words/audio/71454d49daf0_s.mp3",
+    "normal": "atai_words/audio/71454d49daf0_n.mp3"
+  },
+  "ฉันใช้โทรศัพท์": {
+    "slow": "atai_words/audio/bd22f2a52145_s.mp3",
+    "normal": "atai_words/audio/bd22f2a52145_n.mp3"
+  },
+  "ใช้เงินเยอะ": {
+    "slow": "atai_words/audio/42ed466b06fb_s.mp3",
+    "normal": "atai_words/audio/42ed466b06fb_n.mp3"
+  },
+  "ใช้เวลานาน": {
+    "slow": "atai_words/audio/3e51d2fc8fb0_s.mp3",
+    "normal": "atai_words/audio/3e51d2fc8fb0_n.mp3"
+  },
+  "ใช้อันนี้": {
+    "slow": "atai_words/audio/841cadf9f44e_s.mp3",
+    "normal": "atai_words/audio/841cadf9f44e_n.mp3"
+  },
+  "ใช้ไม่ได้": {
+    "slow": "atai_words/audio/8c4ca4fc2fea_s.mp3",
+    "normal": "atai_words/audio/8c4ca4fc2fea_n.mp3"
+  },
+  "ยาวนาน": {
+    "slow": "atai_words/audio/82ee04f11ed0_s.mp3",
+    "normal": "atai_words/audio/82ee04f11ed0_n.mp3"
+  },
+  "ความรักที่ยาวนาน": {
+    "slow": "atai_words/audio/d2de3441b339_s.mp3",
+    "normal": "atai_words/audio/d2de3441b339_n.mp3"
+  },
+  "เป็นเพื่อนกันมายาวนาน": {
+    "slow": "atai_words/audio/29c59d4a630f_s.mp3",
+    "normal": "atai_words/audio/29c59d4a630f_n.mp3"
+  },
+  "เรารู้จักกันมายาวนาน": {
+    "slow": "atai_words/audio/1b89df45ab6e_s.mp3",
+    "normal": "atai_words/audio/1b89df45ab6e_n.mp3"
+  },
   "นี่คือ": {
     "slow": "atai_words/audio/add3c2184d9f_s.mp3",
     "normal": "atai_words/audio/add3c2184d9f_n.mp3"
@@ -3915,10 +4031,6 @@
     "slow": "atai_words/audio/940419749eb0_s.mp3",
     "normal": "atai_words/audio/940419749eb0_n.mp3"
   },
-  "ใช้": {
-    "slow": "atai_words/audio/71454d49daf0_s.mp3",
-    "normal": "atai_words/audio/71454d49daf0_n.mp3"
-  },
   "คัน": {
     "slow": "atai_words/audio/65babb6c3af3_s.mp3",
     "normal": "atai_words/audio/65babb6c3af3_n.mp3"
@@ -4054,6 +4166,94 @@
   "งาน": {
     "slow": "atai_words/audio/18d2ce007d4c_s.mp3",
     "normal": "atai_words/audio/18d2ce007d4c_n.mp3"
+  },
+  "สักครู่": {
+    "slow": "atai_words/audio/3bc84c7eb6d7_s.mp3",
+    "normal": "atai_words/audio/3bc84c7eb6d7_n.mp3"
+  },
+  "ปิดประตู": {
+    "slow": "atai_words/audio/dc2ae2c07e50_s.mp3",
+    "normal": "atai_words/audio/dc2ae2c07e50_n.mp3"
+  },
+  "สูบบุหรี่": {
+    "slow": "atai_words/audio/95e2aba5677b_s.mp3",
+    "normal": "atai_words/audio/95e2aba5677b_n.mp3"
+  },
+  "สูบ": {
+    "slow": "atai_words/audio/9df243efc633_s.mp3",
+    "normal": "atai_words/audio/9df243efc633_n.mp3"
+  },
+  "บุหรี่": {
+    "slow": "atai_words/audio/65ae8417cfe0_s.mp3",
+    "normal": "atai_words/audio/65ae8417cfe0_n.mp3"
+  },
+  "อาย": {
+    "slow": "atai_words/audio/d01293fdface_s.mp3",
+    "normal": "atai_words/audio/d01293fdface_n.mp3"
+  },
+  "ด้าน": {
+    "slow": "atai_words/audio/7bba451a1f01_s.mp3",
+    "normal": "atai_words/audio/7bba451a1f01_n.mp3"
+  },
+  "คุณนี่": {
+    "slow": "atai_words/audio/0ddc5aa66669_s.mp3",
+    "normal": "atai_words/audio/0ddc5aa66669_n.mp3"
+  },
+  "จริง ๆ": {
+    "slow": "atai_words/audio/9cdcd2fd9572_s.mp3",
+    "normal": "atai_words/audio/9cdcd2fd9572_n.mp3"
+  },
+  "กล้า": {
+    "slow": "atai_words/audio/7537db132177_s.mp3",
+    "normal": "atai_words/audio/7537db132177_n.mp3"
+  },
+  "กล้าพูด": {
+    "slow": "atai_words/audio/ac8c2446289c_s.mp3",
+    "normal": "atai_words/audio/ac8c2446289c_n.mp3"
+  },
+  "แบบนี้": {
+    "slow": "atai_words/audio/b9a71b7155bc_s.mp3",
+    "normal": "atai_words/audio/b9a71b7155bc_n.mp3"
+  },
+  "ได้ยังไง": {
+    "slow": "atai_words/audio/eb74b35b1f62_s.mp3",
+    "normal": "atai_words/audio/eb74b35b1f62_n.mp3"
+  },
+  "กล้าพูดแบบนี้ได้ยังไง": {
+    "slow": "atai_words/audio/3564246ebd7d_s.mp3",
+    "normal": "atai_words/audio/3564246ebd7d_n.mp3"
+  },
+  "จ่าย": {
+    "slow": "atai_words/audio/88a767d659e0_s.mp3",
+    "normal": "atai_words/audio/88a767d659e0_n.mp3"
+  },
+  "เงินสด": {
+    "slow": "atai_words/audio/20352ccd5837_s.mp3",
+    "normal": "atai_words/audio/20352ccd5837_n.mp3"
+  },
+  "เหตุผล": {
+    "slow": "atai_words/audio/0419d57013ed_s.mp3",
+    "normal": "atai_words/audio/0419d57013ed_n.mp3"
+  },
+  "ซื้อเสื้อด้วย": {
+    "slow": "atai_words/audio/294080b3e219_s.mp3",
+    "normal": "atai_words/audio/294080b3e219_n.mp3"
+  },
+  "ใช้โทรศัพท์": {
+    "slow": "atai_words/audio/6eaa5636ebd6_s.mp3",
+    "normal": "atai_words/audio/6eaa5636ebd6_n.mp3"
+  },
+  "ความรัก": {
+    "slow": "atai_words/audio/18b92ed85602_s.mp3",
+    "normal": "atai_words/audio/18b92ed85602_n.mp3"
+  },
+  "เป็นเพื่อน": {
+    "slow": "atai_words/audio/c212938d8f94_s.mp3",
+    "normal": "atai_words/audio/c212938d8f94_n.mp3"
+  },
+  "รู้จักกัน": {
+    "slow": "atai_words/audio/d0fb65b7e4bd_s.mp3",
+    "normal": "atai_words/audio/d0fb65b7e4bd_n.mp3"
   },
   "ชานมสองแก้ว": {
     "slow": "atai_words/audio/d92f26506273_s.mp3",

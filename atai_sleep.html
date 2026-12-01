@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="泰语学习">
+<meta name="theme-color" content="#111522">
+<link rel="manifest" href="manifest.json">
+<title>阿泰的日记 · 睡前一键连播</title>
+<style>:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, "PingFang SC", "Noto Sans SC", sans-serif;
+  --surface: #191e30;
+  --control: #242a40;
+  --edge: #373f58;
+  --text: #eadfd2;
+  --muted: #b9b2bc;
+  --accent: #e6bd8e;
+  background: #111522;
+  color: var(--text);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 520px; margin: auto; padding: 12px 18px max(32px, env(safe-area-inset-bottom)); }
+.back { display: inline-flex; align-items: center; min-height: 48px; color: var(--accent); }
+h1 { margin: 12px 0 8px; font-size: clamp(1.45rem, 5.2vw, 1.85rem); }
+h2 { margin: 0 0 12px; font-size: 1.1rem; }
+p { margin: 0; }
+.intro, .total { line-height: 1.65; color: var(--muted); }
+.total { margin-top: 6px; font-size: .9rem; }
+.player, .panel { margin: 18px 0; padding: 16px; background: var(--surface); border: 1px solid var(--edge); border-radius: 20px; }
+.player { text-align: center; }
+button {
+  min-height: 48px; padding: 7px 10px; font: inherit; cursor: pointer;
+  border: 1px solid var(--edge); border-radius: 10px; color: var(--text);
+  background: var(--control); touch-action: manipulation;
+}
+#play {
+  width: 126px; height: 126px; border-radius: 50%; padding: 18px;
+  background: var(--accent); color: #252032; font-weight: 700; font-size: 1.2rem;
+  margin: 2px 0 15px; border-color: transparent;
+}
+#play[aria-pressed="true"] { background: #34324a; color: var(--accent); border-color: var(--accent); }
+#position-chapter { font-weight: 650; }
+#position-episode { margin-top: 4px; color: var(--muted); }
+#seek { width: 100%; height: 48px; margin: 4px 0 0; appearance: none; background: transparent; cursor: pointer; }
+#seek::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: #4a4c65; }
+#seek::-moz-range-track { height: 6px; border-radius: 3px; background: #4a4c65; }
+#seek::-webkit-slider-thumb {
+  appearance: none; width: 28px; height: 28px; margin-top: -11px;
+  border: 0; border-radius: 50%; background: var(--accent);
+}
+#seek::-moz-range-thumb { width: 28px; height: 28px; border: 0; border-radius: 50%; background: var(--accent); }
+#time, #timer-status { color: var(--muted); font-variant-numeric: tabular-nums; }
+.player-actions { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.choices { display: flex; gap: 6px; }
+.choices button[aria-pressed="true"], .chapters button[aria-current="true"] {
+  background: #332e41; border-color: #a98b6d; color: var(--accent);
+}
+.timer { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.timer button { padding-inline: 4px; }
+#status, #timer-status { margin-top: 10px; font-size: .9rem; }
+#status { color: var(--accent); min-height: 1.4em; }
+#timer-status:empty { display: none; }
+.chapters { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.chapters button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; text-align: left; }
+.chapters span + span { flex-shrink: 0; font-size: .85rem; color: var(--muted); white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+<header><a class="back" href="index.html">← 返回学习入口</a><h1>阿泰的日记 · 睡前一键连播</h1>
+<p class="intro">全部日常交流 158 集，一个音频连续播放，息屏也不会断。</p>
+<p class="total">共 45 分 · 不含拼读</p></header>
+<section class="player" aria-label="播放控制">
+<button type="button" id="play" aria-pressed="false">一键播放全部</button>
+<p id="position-chapter"></p>
+<p id="position-episode"></p>
+<input id="seek" type="range" min="0" max="2730.233991" step="any" value="0" aria-label="播放进度">
+<p id="time"></p>
+<div class="player-actions">
+<button type="button" id="restart">从头开始</button>
+<div class="choices" role="group" aria-label="播放速度">
+<button type="button" data-rate="0.85" aria-pressed="false">0.85×</button>
+<button type="button" data-rate="1" aria-pressed="true">1.0×</button>
+</div></div>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<section class="panel" aria-labelledby="timer-title">
+<h2 id="timer-title">睡眠定时</h2>
+<div class="timer choices" role="group" aria-label="睡眠定时">
+<button type="button" data-timer="15" aria-pressed="false">15 分钟</button>
+<button type="button" data-timer="30" aria-pressed="false">30 分钟</button>
+<button type="button" data-timer="45" aria-pressed="false">45 分钟</button>
+<button type="button" data-timer="60" aria-pressed="false">60 分钟</button>
+<button type="button" data-timer="chapter" aria-pressed="false">播完当前段</button>
+<button type="button" data-timer="off" aria-pressed="true">关闭</button>
+</div><p id="timer-status"></p></section>
+<section aria-labelledby="chapters-title"><h2 id="chapters-title">分段播放</h2>
+<ol class="chapters">
+<li><button type="button" data-chapter="1" aria-current="true"><span>第1段 日常交流 第1–30集</span><span>12分3秒</span></button></li>
+<li><button type="button" data-chapter="2"><span>第2段 日常交流 第31–59集</span><span>5分34秒</span></button></li>
+<li><button type="button" data-chapter="3"><span>第3段 日常交流 2 第1–31集</span><span>7分0秒</span></button></li>
+<li><button type="button" data-chapter="4"><span>第4段 日常交流 2 第32–62集</span><span>7分56秒</span></button></li>
+<li><button type="button" data-chapter="5"><span>第5段 日常交流 2 第63–99集</span><span>12分57秒</span></button></li>
+</ol></section>
+<audio id="sleep-audio" src="atai_sleep/sleep.m4a?v=af70ee2544" preload="metadata" playsinline webkit-playsinline></audio>
+<script id="sleep-chapters" type="application/json" data-version="af70ee2544">{"audio":"atai_sleep/sleep.m4a","duration":2730.233991,"bytes":22525870,"version":"af70ee2544","chapters":[{"id":1,"title":"第1段 日常交流 第1–30集","range":"第1–30集","start":0.0,"end":722.549252,"duration":722.549252,"episodes":[{"seq":1,"lesson":"1","start":0.0,"end":29.745404},{"seq":2,"lesson":"2","start":29.745404,"end":69.081263},{"seq":3,"lesson":"3","start":69.081263,"end":103.122879},{"seq":4,"lesson":"4","start":103.122879,"end":132.706279},{"seq":5,"lesson":"5","start":132.706279,"end":159.108531},{"seq":6,"lesson":"6","start":159.108531,"end":189.318968},{"seq":7,"lesson":"7","start":189.318968,"end":223.732597},{"seq":8,"lesson":"8","start":223.732597,"end":254.756065},{"seq":9,"lesson":"9","start":254.756065,"end":283.735447},{"seq":10,"lesson":"10","start":283.735447,"end":311.553775},{"seq":11,"lesson":"11","start":311.553775,"end":346.106414},{"seq":12,"lesson":"","start":346.106414,"end":354.720814},{"seq":13,"lesson":"12","start":354.720814,"end":390.271504},{"seq":14,"lesson":"13","start":390.271504,"end":410.473462},{"seq":15,"lesson":"15","start":410.473462,"end":424.777134},{"seq":16,"lesson":"22","start":424.777134,"end":453.594511},{"seq":17,"lesson":"23","start":453.594511,"end":472.473413},{"seq":18,"lesson":"24","start":472.473413,"end":489.517215},{"seq":19,"lesson":"25","start":489.517215,"end":503.936902},{"seq":20,"lesson":"25","start":503.936902,"end":518.983626},{"seq":21,"lesson":"26","start":518.983626,"end":537.699526},{"seq":22,"lesson":"28","start":537.699526,"end":549.077073},{"seq":23,"lesson":"29","start":549.077073,"end":578.033459},{"seq":24,"lesson":"30","start":578.033459,"end":605.61978},{"seq":25,"lesson":"31","start":605.61978,"end":633.229096},{"seq":26,"lesson":"32","start":633.229096,"end":651.781972},{"seq":27,"lesson":"33","start":651.781972,"end":665.598638},{"seq":28,"lesson":"34","start":665.598638,"end":685.521579},{"seq":29,"lesson":"35","start":685.521579,"end":707.534619},{"seq":30,"lesson":"37","start":707.534619,"end":721.049252}]},{"id":2,"title":"第2段 日常交流 第31–59集","range":"第31–59集","start":722.549252,"end":1056.094603,"duration":333.545351,"episodes":[{"seq":31,"lesson":"36","start":722.549252,"end":741.800127},{"seq":32,"lesson":"38","start":741.800127,"end":758.380743},{"seq":33,"lesson":"39","start":758.380743,"end":772.89415},{"seq":34,"lesson":"40","start":772.89415,"end":789.149723},{"seq":35,"lesson":"41","start":789.149723,"end":799.970776},{"seq":36,"lesson":"41","start":799.970776,"end":811.186879},{"seq":37,"lesson":"42","start":811.186879,"end":821.775914},{"seq":38,"lesson":"43","start":821.775914,"end":834.083121},{"seq":39,"lesson":"44","start":834.083121,"end":845.531242},{"seq":40,"lesson":"45","start":845.531242,"end":854.936148},{"seq":41,"lesson":"46","start":854.936148,"end":865.548179},{"seq":42,"lesson":"47","start":865.548179,"end":879.202501},{"seq":43,"lesson":"48","start":879.202501,"end":892.856822},{"seq":44,"lesson":"49","start":892.856822,"end":897.524284},{"seq":45,"lesson":"50","start":897.524284,"end":901.843706},{"seq":46,"lesson":"51","start":901.843706,"end":906.72019},{"seq":47,"lesson":"52","start":906.72019,"end":919.538444},{"seq":48,"lesson":"54","start":919.538444,"end":932.681718},{"seq":49,"lesson":"55","start":932.681718,"end":946.220043},{"seq":50,"lesson":"56","start":946.220043,"end":954.207827},{"seq":51,"lesson":"57","start":954.207827,"end":966.353},{"seq":52,"lesson":"58","start":966.353,"end":979.589299},{"seq":53,"lesson":"59","start":979.589299,"end":988.599178},{"seq":54,"lesson":"60","start":988.599178,"end":996.540949},{"seq":55,"lesson":"61","start":996.540949,"end":1002.949577},{"seq":56,"lesson":"63","start":1002.949577,"end":1009.892248},{"seq":57,"lesson":"64","start":1009.892248,"end":1019.204152},{"seq":58,"lesson":"65","start":1019.204152,"end":1028.075015},{"seq":59,"lesson":"66","start":1028.075015,"end":1054.594603}]},{"id":3,"title":"第3段 日常交流 2 第1–31集","range":"第1–31集","start":1056.094603,"end":1476.575465,"duration":420.480862,"episodes":[{"seq":1,"lesson":"67","start":1056.094603,"end":1070.375721},{"seq":2,"lesson":"68","start":1070.375721,"end":1081.219564},{"seq":3,"lesson":"69","start":1081.219564,"end":1096.266751},{"seq":4,"lesson":"70","start":1096.266751,"end":1109.386781},{"seq":5,"lesson":"71","start":1109.386781,"end":1127.174183},{"seq":6,"lesson":"71","start":1127.174183,"end":1135.324821},{"seq":7,"lesson":"73","start":1135.324821,"end":1150.860029},{"seq":8,"lesson":"74","start":1150.860029,"end":1165.28016},{"seq":9,"lesson":"74","start":1165.28016,"end":1178.748222},{"seq":10,"lesson":"77","start":1178.748222,"end":1192.286289},{"seq":11,"lesson":"78","start":1192.286289,"end":1204.036212},{"seq":12,"lesson":"79","start":1204.036212,"end":1213.649958},{"seq":13,"lesson":"80","start":1213.649958,"end":1225.49288},{"seq":14,"lesson":"81","start":1225.49288,"end":1231.971392},{"seq":15,"lesson":"82","start":1231.971392,"end":1242.978263},{"seq":16,"lesson":"83","start":1242.978263,"end":1254.496173},{"seq":17,"lesson":"84","start":1254.496173,"end":1269.334342},{"seq":18,"lesson":"85","start":1269.334342,"end":1282.152353},{"seq":19,"lesson":"86","start":1282.152353,"end":1291.673098},{"seq":20,"lesson":"87","start":1291.673098,"end":1304.584109},{"seq":21,"lesson":"90","start":1304.584109,"end":1318.331195},{"seq":22,"lesson":"90","start":1318.331195,"end":1330.801174},{"seq":23,"lesson":"91","start":1330.801174,"end":1345.802349},{"seq":24,"lesson":"92","start":1345.802349,"end":1365.586891},{"seq":25,"lesson":"95","start":1365.586891,"end":1388.831705},{"seq":26,"lesson":"96","start":1388.831705,"end":1401.254672},{"seq":27,"lesson":"96","start":1401.254672,"end":1416.626874},{"seq":28,"lesson":"97","start":1416.626874,"end":1429.398873},{"seq":29,"lesson":"98","start":1429.398873,"end":1442.63492},{"seq":30,"lesson":"99","start":1442.63492,"end":1466.692813},{"seq":31,"lesson":"100","start":1466.692813,"end":1475.075465}]},{"id":4,"title":"第4段 日常交流 2 第32–62集","range":"第32–62集","start":1476.575465,"end":1952.853878,"duration":476.278413,"episodes":[{"seq":32,"lesson":"101","start":1476.575465,"end":1490.76343},{"seq":33,"lesson":"102","start":1490.76343,"end":1504.765374},{"seq":34,"lesson":"103","start":1504.765374,"end":1520.416431},{"seq":35,"lesson":"104","start":1520.416431,"end":1533.234303},{"seq":36,"lesson":"105","start":1533.234303,"end":1546.052176},{"seq":37,"lesson":"106","start":1546.052176,"end":1556.454874},{"seq":38,"lesson":"107","start":1556.454874,"end":1576.889587},{"seq":39,"lesson":"108","start":1576.889587,"end":1586.526246},{"seq":40,"lesson":"109","start":1586.526246,"end":1594.931825},{"seq":41,"lesson":"111","start":1594.931825,"end":1615.204192},{"seq":42,"lesson":"112","start":1615.204192,"end":1641.792995},{"seq":43,"lesson":"113","start":1641.792995,"end":1662.7384},{"seq":44,"lesson":"115","start":1662.7384,"end":1680.781614},{"seq":45,"lesson":"114","start":1680.781614,"end":1703.654157},{"seq":46,"lesson":"116","start":1703.654157,"end":1717.494093},{"seq":47,"lesson":"117","start":1717.494093,"end":1729.61591},{"seq":48,"lesson":"118","start":1729.61591,"end":1747.589119},{"seq":49,"lesson":"119","start":1747.589119,"end":1761.591062},{"seq":50,"lesson":"120","start":1761.591062,"end":1779.169257},{"seq":51,"lesson":"121","start":1779.169257,"end":1796.492421},{"seq":52,"lesson":"122","start":1796.492421,"end":1806.31508},{"seq":53,"lesson":"123","start":1806.31508,"end":1816.183751},{"seq":54,"lesson":"124","start":1816.183751,"end":1830.371717},{"seq":55,"lesson":"125","start":1830.371717,"end":1844.675676},{"seq":56,"lesson":"126","start":1844.675676,"end":1856.077444},{"seq":57,"lesson":"127","start":1856.077444,"end":1867.455219},{"seq":58,"lesson":"128","start":1867.455219,"end":1891.790853},{"seq":59,"lesson":"129","start":1891.790853,"end":1905.560785},{"seq":60,"lesson":"130","start":1905.560785,"end":1921.16583},{"seq":61,"lesson":"131","start":1921.16583,"end":1936.375859},{"seq":62,"lesson":"132","start":1936.375859,"end":1951.353878}]},{"id":5,"title":"第5段 日常交流 2 第63–99集","range":"第63–99集","start":1952.853878,"end":2730.233991,"duration":777.380113,"episodes":[{"seq":63,"lesson":"133","start":1952.853878,"end":1967.157418},{"seq":64,"lesson":"134","start":1967.157418,"end":1978.000826},{"seq":65,"lesson":"136","start":1978.000826,"end":1989.309264},{"seq":66,"lesson":"137","start":1989.309264,"end":2015.780277},{"seq":67,"lesson":"140","start":2015.780277,"end":2037.3521},{"seq":68,"lesson":"141","start":2037.3521,"end":2054.836761},{"seq":69,"lesson":"142","start":2054.836761,"end":2100.55851},{"seq":70,"lesson":"143","start":2100.55851,"end":2120.737287},{"seq":71,"lesson":"144","start":2120.737287,"end":2147.325312},{"seq":72,"lesson":"145","start":2147.325312,"end":2176.165417},{"seq":73,"lesson":"146","start":2176.165417,"end":2196.01917},{"seq":74,"lesson":"147","start":2196.01917,"end":2210.462716},{"seq":75,"lesson":"148","start":2210.462716,"end":2227.530036},{"seq":76,"lesson":"149","start":2227.530036,"end":2250.797593},{"seq":77,"lesson":"150","start":2250.797593,"end":2264.405121},{"seq":78,"lesson":"151","start":2264.405121,"end":2278.151656},{"seq":79,"lesson":"153","start":2278.151656,"end":2303.763634},{"seq":80,"lesson":"154","start":2303.763634,"end":2328.098556},{"seq":81,"lesson":"136","start":2328.098556,"end":2338.198943},{"seq":82,"lesson":"137","start":2338.198943,"end":2355.637615},{"seq":83,"lesson":"139","start":2355.637615,"end":2372.519259},{"seq":84,"lesson":"140","start":2372.519259,"end":2405.028508},{"seq":85,"lesson":"141","start":2405.028508,"end":2426.414338},{"seq":86,"lesson":"142","start":2426.414338,"end":2453.350379},{"seq":87,"lesson":"143","start":2453.350379,"end":2473.064127},{"seq":88,"lesson":"144","start":2473.064127,"end":2492.313866},{"seq":89,"lesson":"145","start":2492.313866,"end":2515.92876},{"seq":90,"lesson":"146","start":2515.92876,"end":2538.336625},{"seq":91,"lesson":"147","start":2538.336625,"end":2557.67936},{"seq":92,"lesson":"148","start":2557.67936,"end":2576.767097},{"seq":93,"lesson":"149","start":2576.767097,"end":2591.234318},{"seq":94,"lesson":"150","start":2591.234318,"end":2608.67299},{"seq":95,"lesson":"151","start":2608.67299,"end":2635.609032},{"seq":96,"lesson":"152","start":2635.609032,"end":2677.011614},{"seq":97,"lesson":"153","start":2677.011614,"end":2689.690105},{"seq":98,"lesson":"154","start":2689.690105,"end":2711.099926},{"seq":99,"lesson":"155","start":2711.099926,"end":2730.233991}]}]}</script>
+</main>
+<script>"use strict";
+
+function rangeAt(ranges, position) {
+  return ranges.find(range => position < range.end) ?? ranges[ranges.length - 1];
+}
+
+function clockText(seconds) {
+  const whole = Math.max(0, Math.floor(seconds));
+  const minutes = String(Math.floor(whole / 60)).padStart(2, "0");
+  return minutes + ":" + String(whole % 60).padStart(2, "0");
+}
+
+function deadlineRemaining(deadline, now) {
+  return Math.max(0, (deadline - now) / 1000);
+}
+
+function chapterRemaining(end, position, rate) {
+  return Math.max(0, (end - position) / rate);
+}
+
+const byId = id => document.getElementById(id);
+const {chapters, duration} = JSON.parse(byId("sleep-chapters").textContent);
+const audio = byId("sleep-audio");
+const playButton = byId("play");
+const seekBar = byId("seek");
+const status = byId("status");
+const timerStatus = byId("timer-status");
+const chapterButtons = [...document.querySelectorAll("[data-chapter]")];
+const timerButtons = [...document.querySelectorAll("[data-timer]")];
+const rateButtons = [...document.querySelectorAll("[data-rate]")];
+const storageKey = "atai_sleep_v1";
+const media = navigator.mediaSession;
+
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
+let pendingPosition = Number.isFinite(saved.position) && saved.position > 0 && saved.position < duration
+  ? saved.position : null;
+let rate = saved.rate === 0.85 ? 0.85 : 1;
+let lastSaved = 0;
+let lastMediaUpdate = 0;
+let currentLabel = "";
+let timer = {mode: "off"};
+let timerInterval;
+let fade;
+let finished = false;
+
+if ("preservesPitch" in audio) audio.preservesPitch = true;
+if ("webkitPreservesPitch" in audio) audio.webkitPreservesPitch = true;
+try {
+  if (navigator.audioSession) navigator.audioSession.type = "playback";
+} catch {}
+
+const position = () => pendingPosition ?? audio.currentTime;
+
+function save() {
+  lastSaved = Date.now();
+  try {
+    localStorage.setItem(storageKey, JSON.stringify({
+      position: finished || audio.ended ? 0 : position(),
+      rate,
+    }));
+  } catch {}
+}
+
+function applyPendingPosition() {
+  if (audio.readyState < 1 || pendingPosition === null) return;
+  audio.currentTime = Math.min(pendingPosition, audio.duration);
+  pendingPosition = null;
+}
+
+function updateMediaPosition(now, force) {
+  if (!media?.setPositionState || (!force && now - lastMediaUpdate < 3000)) return;
+  lastMediaUpdate = now;
+  try {
+    media.setPositionState({duration, playbackRate: rate, position: Math.min(duration, position())});
+  } catch {}
+}
+
+function renderPosition(force = false) {
+  const current = position();
+  const chapter = rangeAt(chapters, current);
+  const episode = rangeAt(chapter.episodes, current);
+  const episodeText = `第${episode.seq}集` + (episode.lesson ? ` · 第${episode.lesson}课` : "");
+  const label = `${chapter.title} · ${episodeText}`;
+  seekBar.value = current;
+  byId("time").textContent = `${clockText(current)} / ${clockText(duration)}`;
+  seekBar.setAttribute("aria-valuetext", clockText(current));
+  if (label !== currentLabel) {
+    currentLabel = label;
+    byId("position-chapter").textContent = chapter.title;
+    byId("position-episode").textContent = episodeText;
+    for (const button of chapterButtons) {
+      if (Number(button.dataset.chapter) === chapter.id) button.setAttribute("aria-current", "true");
+      else button.removeAttribute("aria-current");
+    }
+    if (media && typeof MediaMetadata === "function") {
+      try {
+        media.metadata = new MediaMetadata({title: label, artist: "阿泰的日记", album: "睡前一键连播"});
+      } catch {}
+    }
+  }
+  updateMediaPosition(Date.now(), force);
+}
+
+function seekTo(seconds) {
+  if (!Number.isFinite(seconds)) return;
+  pendingPosition = Math.max(0, Math.min(duration, seconds));
+  finished = false;
+  status.textContent = "";
+  applyPendingPosition();
+  renderPosition(true);
+  save();
+}
+
+function setRate(nextRate) {
+  rate = nextRate;
+  audio.defaultPlaybackRate = rate;
+  audio.playbackRate = rate;
+  for (const button of rateButtons) button.setAttribute("aria-pressed", Number(button.dataset.rate) === rate);
+  updateMediaPosition(Date.now(), true);
+}
+
+function play() {
+  if (finished || audio.ended) seekTo(0);
+  status.textContent = "";
+  const request = audio.play();
+  request?.catch(error => {
+    if (error.name !== "AbortError") status.textContent = "没声音？检查静音键和音量";
+  });
+}
+
+function renderPlayback() {
+  const playing = !audio.paused && !audio.ended;
+  playButton.textContent = playing ? "暂停" : "一键播放全部";
+  playButton.setAttribute("aria-pressed", playing);
+  if (media) {
+    try { media.playbackState = playing ? "playing" : "paused"; } catch {}
+  }
+}
+
+function clearTimer() {
+  clearInterval(timerInterval);
+  timer = {mode: "off"};
+  timerStatus.textContent = "";
+  for (const button of timerButtons) button.setAttribute("aria-pressed", button.dataset.timer === "off");
+}
+
+function restoreVolume() {
+  if (!fade) return;
+  try { audio.volume = fade.volume; } catch {}
+  fade = null;
+}
+
+function stopForTimer() {
+  audio.pause();
+  restoreVolume();
+  clearTimer();
+  status.textContent = "定时已暂停播放";
+}
+
+function tickFade(now) {
+  const remaining = deadlineRemaining(fade.end, now);
+  if (remaining === 0 || audio.paused) {
+    stopForTimer();
+    return;
+  }
+  const volume = fade.volume * remaining / 3;
+  try {
+    audio.volume = volume;
+    if (Math.abs(audio.volume - volume) < 0.01) return;
+  } catch {}
+  stopForTimer();
+}
+
+function checkTimer() {
+  if (timer.mode === "off") return;
+  const now = Date.now();
+  if (fade) {
+    tickFade(now);
+    return;
+  }
+  if (timer.mode === "chapter") {
+    if (position() >= timer.end - 0.3 && !audio.seeking && !audio.paused) {
+      // A delayed update can arrive after the boundary, especially in the background.
+      if (position() > timer.end) seekTo(timer.end);
+      stopForTimer();
+    } else {
+      timerStatus.textContent = "还剩 " + clockText(Math.ceil(chapterRemaining(timer.end, position(), rate)));
+    }
+    return;
+  }
+  const remaining = deadlineRemaining(timer.deadline, now);
+  if (remaining > 0) {
+    timerStatus.textContent = "还剩 " + clockText(Math.ceil(remaining));
+  } else if (audio.paused) {
+    clearTimer();
+  } else {
+    timerStatus.textContent = "正在暂停";
+    fade = {volume: audio.volume, end: timer.deadline + 3000};
+    tickFade(now);
+  }
+}
+
+function setTimer(mode) {
+  restoreVolume();
+  clearTimer();
+  if (mode === "off") return;
+  timer = mode === "chapter"
+    ? {mode, end: rangeAt(chapters, position()).end}
+    : {mode, deadline: Date.now() + Number(mode) * 60000};
+  for (const button of timerButtons) button.setAttribute("aria-pressed", button.dataset.timer === mode);
+  timerInterval = setInterval(checkTimer, 250);
+  checkTimer();
+}
+
+playButton.addEventListener("click", () => {
+  if (audio.paused || audio.ended) play();
+  else audio.pause();
+});
+byId("restart").addEventListener("click", () => { seekTo(0); play(); });
+seekBar.addEventListener("input", () => seekTo(Number(seekBar.value)));
+for (const button of chapterButtons) {
+  button.addEventListener("click", () => {
+    seekTo(chapters[Number(button.dataset.chapter) - 1].start);
+    play();
+  });
+}
+for (const button of rateButtons) {
+  button.addEventListener("click", () => { setRate(Number(button.dataset.rate)); save(); checkTimer(); });
+}
+for (const button of timerButtons) {
+  button.addEventListener("click", () => setTimer(button.dataset.timer));
+}
+
+audio.addEventListener("loadedmetadata", () => { applyPendingPosition(); renderPosition(true); });
+audio.addEventListener("play", renderPlayback);
+audio.addEventListener("pause", () => {
+  if (fade) { restoreVolume(); clearTimer(); }
+  renderPlayback();
+  updateMediaPosition(Date.now(), true);
+  save();
+});
+audio.addEventListener("timeupdate", () => {
+  renderPosition();
+  if (!audio.ended) checkTimer();
+  if (!audio.paused && Date.now() - lastSaved >= 5000) save();
+});
+audio.addEventListener("ended", () => {
+  finished = true;
+  restoreVolume();
+  clearTimer();
+  renderPlayback();
+  renderPosition(true);
+  save();
+  status.textContent = "全部播完了，晚安";
+});
+window.addEventListener("pagehide", save);
+document.addEventListener("visibilitychange", () => { checkTimer(); save(); });
+
+function jumpChapter(direction) {
+  const index = rangeAt(chapters, position()).id - 1 + direction;
+  if (chapters[index]) seekTo(chapters[index].start);
+}
+
+if (media?.setActionHandler) {
+  const actions = {
+    play,
+    pause: () => audio.pause(),
+    seekbackward: () => seekTo(position() - 15),
+    seekforward: () => seekTo(position() + 15),
+    previoustrack: () => jumpChapter(-1),
+    nexttrack: () => jumpChapter(1),
+    seekto: details => seekTo(details.seekTime),
+  };
+  for (const [action, handler] of Object.entries(actions)) {
+    try { media.setActionHandler(action, handler); } catch {}
+  }
+}
+
+if (pendingPosition !== null) {
+  status.textContent = `上次听到：第${rangeAt(chapters, pendingPosition).id}段 · ${clockText(pendingPosition)}`;
+}
+setRate(rate);
+applyPendingPosition();
+renderPosition(true);
+renderPlayback();
+</script>
+</body></html>
