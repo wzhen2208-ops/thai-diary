@@ -2723,6 +2723,826 @@
     "slow": "atai_words/audio/1b89df45ab6e_s.mp3",
     "normal": "atai_words/audio/1b89df45ab6e_n.mp3"
   },
+  "ขึ้นทางด่วนไหมครับ": {
+    "slow": "atai_words/audio/64dfe1a642e6_s.mp3",
+    "normal": "atai_words/audio/64dfe1a642e6_n.mp3"
+  },
+  "ตอนนี้รถติดไหมคะ": {
+    "slow": "atai_words/audio/0578a18b210e_s.mp3",
+    "normal": "atai_words/audio/0578a18b210e_n.mp3"
+  },
+  "ค่อนข้างติดครับ": {
+    "slow": "atai_words/audio/a147ff1c3ced_s.mp3",
+    "normal": "atai_words/audio/a147ff1c3ced_n.mp3"
+  },
+  "ขึ้นทางด่วนจะดีกว่า": {
+    "slow": "atai_words/audio/957b2bf53c2e_s.mp3",
+    "normal": "atai_words/audio/957b2bf53c2e_n.mp3"
+  },
+  "ได้ค่ะ งั้นขึ้นทางด่วน": {
+    "slow": "atai_words/audio/b5cfd9061a74_s.mp3",
+    "normal": "atai_words/audio/b5cfd9061a74_n.mp3"
+  },
+  "สถานีต่อไปสยาม": {
+    "slow": "atai_words/audio/833cd79cb9f2_s.mp3",
+    "normal": "atai_words/audio/833cd79cb9f2_n.mp3"
+  },
+  "ถึงสยามแล้ว": {
+    "slow": "atai_words/audio/97c1f4fc86bf_s.mp3",
+    "normal": "atai_words/audio/97c1f4fc86bf_n.mp3"
+  },
+  "กี่ที่คะ": {
+    "slow": "atai_words/audio/0d284d315dce_s.mp3",
+    "normal": "atai_words/audio/0d284d315dce_n.mp3"
+  },
+  "4 ที่ค่ะ": {
+    "slow": "atai_words/audio/09092e3fcfdf_s.mp3",
+    "normal": "atai_words/audio/09092e3fcfdf_n.mp3"
+  },
+  "เชิญด้านนี้เลยค่ะ": {
+    "slow": "atai_words/audio/224497651d51_s.mp3",
+    "normal": "atai_words/audio/224497651d51_n.mp3"
+  },
+  "ขอตะเกียบ 4 ค่ะ": {
+    "slow": "atai_words/audio/b7c65eecee30_s.mp3",
+    "normal": "atai_words/audio/b7c65eecee30_n.mp3"
+  },
+  "พี่คะพี่คะ": {
+    "slow": "atai_words/audio/4fea10d6a5f8_s.mp3",
+    "normal": "atai_words/audio/4fea10d6a5f8_n.mp3"
+  },
+  "เช็คบิลค่ะ": {
+    "slow": "atai_words/audio/209100f034a1_s.mp3",
+    "normal": "atai_words/audio/209100f034a1_n.mp3"
+  },
+  "โอเคค่ะ": {
+    "slow": "atai_words/audio/262c3dbcb4e9_s.mp3",
+    "normal": "atai_words/audio/262c3dbcb4e9_n.mp3"
+  },
+  "ทั้งหมด 900 บาทค่ะ": {
+    "slow": "atai_words/audio/85a2529487ce_s.mp3",
+    "normal": "atai_words/audio/85a2529487ce_n.mp3"
+  },
+  "ไม่ต้องทอนค่ะ": {
+    "slow": "atai_words/audio/0d7ea733cae0_s.mp3",
+    "normal": "atai_words/audio/0d7ea733cae0_n.mp3"
+  },
+  "โอกาสหน้าเชิญใหม่นะคะ": {
+    "slow": "atai_words/audio/5c3c2b9b6cb4_s.mp3",
+    "normal": "atai_words/audio/5c3c2b9b6cb4_n.mp3"
+  },
+  "นวดเบาๆหน่อยค่ะ": {
+    "slow": "atai_words/audio/deebcdcffab5_s.mp3",
+    "normal": "atai_words/audio/deebcdcffab5_n.mp3"
+  },
+  "โอเคไหมคะ": {
+    "slow": "atai_words/audio/d424718ef63e_s.mp3",
+    "normal": "atai_words/audio/d424718ef63e_n.mp3"
+  },
+  "กำลังดี": {
+    "slow": "atai_words/audio/bf934e93e2a9_s.mp3",
+    "normal": "atai_words/audio/bf934e93e2a9_n.mp3"
+  },
+  "นวดแรงๆได้นะคะ": {
+    "slow": "atai_words/audio/4553f79eedff_s.mp3",
+    "normal": "atai_words/audio/4553f79eedff_n.mp3"
+  },
+  "ฮัลโหลค่ะ": {
+    "slow": "atai_words/audio/57aa5907544a_s.mp3",
+    "normal": "atai_words/audio/57aa5907544a_n.mp3"
+  },
+  "ฮัลโหลครับ": {
+    "slow": "atai_words/audio/ba4723fb5ea3_s.mp3",
+    "normal": "atai_words/audio/ba4723fb5ea3_n.mp3"
+  },
+  "ผมถึงแล้วครับ": {
+    "slow": "atai_words/audio/2e0d5c7a9b7e_s.mp3",
+    "normal": "atai_words/audio/2e0d5c7a9b7e_n.mp3"
+  },
+  "คุณอยู่ตรงไหน": {
+    "slow": "atai_words/audio/ffb0f567af01_s.mp3",
+    "normal": "atai_words/audio/ffb0f567af01_n.mp3"
+  },
+  "รอสักครู่นะคะ": {
+    "slow": "atai_words/audio/4a5135a02aaa_s.mp3",
+    "normal": "atai_words/audio/4a5135a02aaa_n.mp3"
+  },
+  "ฉันใกล้จะถึงแล้วค่ะ": {
+    "slow": "atai_words/audio/bb6a44fbe405_s.mp3",
+    "normal": "atai_words/audio/bb6a44fbe405_n.mp3"
+  },
+  "มีออลเมมเบอร์ไหมคะ": {
+    "slow": "atai_words/audio/9e4555d38965_s.mp3",
+    "normal": "atai_words/audio/9e4555d38965_n.mp3"
+  },
+  "ไม่มีค่ะ": {
+    "slow": "atai_words/audio/3930050af643_s.mp3",
+    "normal": "atai_words/audio/3930050af643_n.mp3"
+  },
+  "ขอถุงด้วยนะคะ": {
+    "slow": "atai_words/audio/5c930475d3d2_s.mp3",
+    "normal": "atai_words/audio/5c930475d3d2_n.mp3"
+  },
+  "ถุง 1 บาทนะคะ": {
+    "slow": "atai_words/audio/cd1e224441e5_s.mp3",
+    "normal": "atai_words/audio/cd1e224441e5_n.mp3"
+  },
+  "เมืองไทยร้อนมาก": {
+    "slow": "atai_words/audio/427358fca5ad_s.mp3",
+    "normal": "atai_words/audio/427358fca5ad_n.mp3"
+  },
+  "ไปซื้อไอติมกินกันไหม": {
+    "slow": "atai_words/audio/2b63e0ff1dad_s.mp3",
+    "normal": "atai_words/audio/2b63e0ff1dad_n.mp3"
+  },
+  "ก็ดีเหมือนกันนะ": {
+    "slow": "atai_words/audio/bee92cd68a17_s.mp3",
+    "normal": "atai_words/audio/bee92cd68a17_n.mp3"
+  },
+  "ร้อนจะตายอยู่แล้ว": {
+    "slow": "atai_words/audio/485bf7fed038_s.mp3",
+    "normal": "atai_words/audio/485bf7fed038_n.mp3"
+  },
+  "พี่ครับ": {
+    "slow": "atai_words/audio/f65e0911dd14_s.mp3",
+    "normal": "atai_words/audio/f65e0911dd14_n.mp3"
+  },
+  "ขอเบียร์สิงห์ 3 ขวดครับ": {
+    "slow": "atai_words/audio/4f76d4ef40cd_s.mp3",
+    "normal": "atai_words/audio/4f76d4ef40cd_n.mp3"
+  },
+  "ชนแก้ว": {
+    "slow": "atai_words/audio/a199904a494e_s.mp3",
+    "normal": "atai_words/audio/a199904a494e_n.mp3"
+  },
+  "ไม่เมาไม่กลับ": {
+    "slow": "atai_words/audio/bad66d9facbf_s.mp3",
+    "normal": "atai_words/audio/bad66d9facbf_n.mp3"
+  },
+  "มีห้องว่างมั้ยคะ": {
+    "slow": "atai_words/audio/27e01be58fe6_s.mp3",
+    "normal": "atai_words/audio/27e01be58fe6_n.mp3"
+  },
+  "มีค่ะ": {
+    "slow": "atai_words/audio/cde9894f148e_s.mp3",
+    "normal": "atai_words/audio/cde9894f148e_n.mp3"
+  },
+  "ตอนนี้จะเหลือห้องเตียงคู่นะคะ": {
+    "slow": "atai_words/audio/a0d6d99fa69b_s.mp3",
+    "normal": "atai_words/audio/a0d6d99fa69b_n.mp3"
+  },
+  "คืนละ 1500": {
+    "slow": "atai_words/audio/1990fe24be22_s.mp3",
+    "normal": "atai_words/audio/1990fe24be22_n.mp3"
+  },
+  "โอเคค่ะ พัก 1 คืนค่ะ": {
+    "slow": "atai_words/audio/b6eb31e8802f_s.mp3",
+    "normal": "atai_words/audio/b6eb31e8802f_n.mp3"
+  },
+  "ราคานี้รวมอาหารเช้ามั้ยคะ": {
+    "slow": "atai_words/audio/3ef8b68333b6_s.mp3",
+    "normal": "atai_words/audio/3ef8b68333b6_n.mp3"
+  },
+  "รวมแล้วค่ะ": {
+    "slow": "atai_words/audio/6f8173305862_s.mp3",
+    "normal": "atai_words/audio/6f8173305862_n.mp3"
+  },
+  "ทานอาหารเช้าตอน 6 โมงถึง 10 โมงนะคะ": {
+    "slow": "atai_words/audio/5e221259d3e2_s.mp3",
+    "normal": "atai_words/audio/5e221259d3e2_n.mp3"
+  },
+  "ไปห้วยขวางเท่าไหร่คะ": {
+    "slow": "atai_words/audio/87c7600fc711_s.mp3",
+    "normal": "atai_words/audio/87c7600fc711_n.mp3"
+  },
+  "500 บาท": {
+    "slow": "atai_words/audio/998c843fd088_s.mp3",
+    "normal": "atai_words/audio/998c843fd088_n.mp3"
+  },
+  "โอ้โห! แพงมาก": {
+    "slow": "atai_words/audio/97c14d162d32_s.mp3",
+    "normal": "atai_words/audio/97c14d162d32_n.mp3"
+  },
+  "200 ได้ไหม": {
+    "slow": "atai_words/audio/2dbeb7a1a5ed_s.mp3",
+    "normal": "atai_words/audio/2dbeb7a1a5ed_n.mp3"
+  },
+  "ถ้าไม่ได้ก็ไม่ไป": {
+    "slow": "atai_words/audio/f2fa2de89ed7_s.mp3",
+    "normal": "atai_words/audio/f2fa2de89ed7_n.mp3"
+  },
+  "ก็ได้ก็ได้": {
+    "slow": "atai_words/audio/c18b47e74059_s.mp3",
+    "normal": "atai_words/audio/c18b47e74059_n.mp3"
+  },
+  "ขอโทษค่ะ": {
+    "slow": "atai_words/audio/af1d0a2fd7f2_s.mp3",
+    "normal": "atai_words/audio/af1d0a2fd7f2_n.mp3"
+  },
+  "มะม่วงอบแห้งอยู่ตรงไหนคะ": {
+    "slow": "atai_words/audio/9bc079a871b8_s.mp3",
+    "normal": "atai_words/audio/9bc079a871b8_n.mp3"
+  },
+  "เดินตามมานะคะ": {
+    "slow": "atai_words/audio/bc9fdd4432c4_s.mp3",
+    "normal": "atai_words/audio/bc9fdd4432c4_n.mp3"
+  },
+  "จะพาไปค่ะ": {
+    "slow": "atai_words/audio/8c41501af4b6_s.mp3",
+    "normal": "atai_words/audio/8c41501af4b6_n.mp3"
+  },
+  "ขอบคุณมากนะคะ": {
+    "slow": "atai_words/audio/56a385668ed2_s.mp3",
+    "normal": "atai_words/audio/56a385668ed2_n.mp3"
+  },
+  "ทุเรียนโลละเท่าไหร่คะ": {
+    "slow": "atai_words/audio/234955efe449_s.mp3",
+    "normal": "atai_words/audio/234955efe449_n.mp3"
+  },
+  "โลละ 100 ค่ะ": {
+    "slow": "atai_words/audio/3ab3ef01e2f4_s.mp3",
+    "normal": "atai_words/audio/3ab3ef01e2f4_n.mp3"
+  },
+  "อยากได้เนื้อกรอบนอกนุ่มในค่ะ": {
+    "slow": "atai_words/audio/1e86c8b558d5_s.mp3",
+    "normal": "atai_words/audio/1e86c8b558d5_n.mp3"
+  },
+  "งั้นลูกนี้เลยค่ะ": {
+    "slow": "atai_words/audio/a742b3f8b09b_s.mp3",
+    "normal": "atai_words/audio/a742b3f8b09b_n.mp3"
+  },
+  "ปอกให้ด้วยได้ไหมคะ": {
+    "slow": "atai_words/audio/e2f54231d7e2_s.mp3",
+    "normal": "atai_words/audio/e2f54231d7e2_n.mp3"
+  },
+  "ได้ค่ะ": {
+    "slow": "atai_words/audio/91b3c02e1ce1_s.mp3",
+    "normal": "atai_words/audio/91b3c02e1ce1_n.mp3"
+  },
+  "ไปไหนคะ": {
+    "slow": "atai_words/audio/ff75740679e2_s.mp3",
+    "normal": "atai_words/audio/ff75740679e2_n.mp3"
+  },
+  "ไปไอคอนสยามค่ะ": {
+    "slow": "atai_words/audio/0f08e505ab3e_s.mp3",
+    "normal": "atai_words/audio/0f08e505ab3e_n.mp3"
+  },
+  "ไอคอนสยาม 10 บาทค่ะ": {
+    "slow": "atai_words/audio/be4895e6f9e8_s.mp3",
+    "normal": "atai_words/audio/be4895e6f9e8_n.mp3"
+  },
+  "รอด้านนี้นะคะ": {
+    "slow": "atai_words/audio/5d5dd21fdfaf_s.mp3",
+    "normal": "atai_words/audio/5d5dd21fdfaf_n.mp3"
+  },
+  "คุณชอบกินข้าวเหนียวมะม่วงไหมคะ": {
+    "slow": "atai_words/audio/a39110a82661_s.mp3",
+    "normal": "atai_words/audio/a39110a82661_n.mp3"
+  },
+  "ชอบกินมากค่ะ": {
+    "slow": "atai_words/audio/e99c3e4367f7_s.mp3",
+    "normal": "atai_words/audio/e99c3e4367f7_n.mp3"
+  },
+  "ฉันซื้อข้าวเหนียวมะม่วงให้คุณ": {
+    "slow": "atai_words/audio/a239f964e5e6_s.mp3",
+    "normal": "atai_words/audio/a239f964e5e6_n.mp3"
+  },
+  "ชอบกินอาหารบุฟเฟ่ต์ไหม": {
+    "slow": "atai_words/audio/37586a59a3b7_s.mp3",
+    "normal": "atai_words/audio/37586a59a3b7_n.mp3"
+  },
+  "ชอบมาก": {
+    "slow": "atai_words/audio/3140ab365628_s.mp3",
+    "normal": "atai_words/audio/3140ab365628_n.mp3"
+  },
+  "ดูนั่นสิ": {
+    "slow": "atai_words/audio/b10ffd44953d_s.mp3",
+    "normal": "atai_words/audio/b10ffd44953d_n.mp3"
+  },
+  "บนเรือนี้มีการแสดงให้ดูด้วย": {
+    "slow": "atai_words/audio/72255132a4bf_s.mp3",
+    "normal": "atai_words/audio/72255132a4bf_n.mp3"
+  },
+  "น้ำมะพร้าวแก้วละเท่าไหร่คะ": {
+    "slow": "atai_words/audio/a31ff3081f2d_s.mp3",
+    "normal": "atai_words/audio/a31ff3081f2d_n.mp3"
+  },
+  "แก้วละ 30 บาทค่ะ": {
+    "slow": "atai_words/audio/0caa9295e852_s.mp3",
+    "normal": "atai_words/audio/0caa9295e852_n.mp3"
+  },
+  "เอา 4 แก้วค่ะ": {
+    "slow": "atai_words/audio/2e1d71463673_s.mp3",
+    "normal": "atai_words/audio/2e1d71463673_n.mp3"
+  },
+  "ตลาดห้วยขวางไปยังไงคะ": {
+    "slow": "atai_words/audio/b73b359f9f5a_s.mp3",
+    "normal": "atai_words/audio/b73b359f9f5a_n.mp3"
+  },
+  "นั่งเอ็มอาร์ทีไป 2 สถานีก็ถึงแล้ว": {
+    "slow": "atai_words/audio/39c524d4f913_s.mp3",
+    "normal": "atai_words/audio/39c524d4f913_n.mp3"
+  },
+  "ขอบคุณมากค่ะ": {
+    "slow": "atai_words/audio/88ea83d42792_s.mp3",
+    "normal": "atai_words/audio/88ea83d42792_n.mp3"
+  },
+  "ขอลีโอ 3": {
+    "slow": "atai_words/audio/ea569fa9535a_s.mp3",
+    "normal": "atai_words/audio/ea569fa9535a_n.mp3"
+  },
+  "แล้วก็น้ำแข็ง 1 ครับ": {
+    "slow": "atai_words/audio/e46079e06ee0_s.mp3",
+    "normal": "atai_words/audio/e46079e06ee0_n.mp3"
+  },
+  "เอาข้าวมันไก่ 1 ค่ะ": {
+    "slow": "atai_words/audio/51e106d6ef76_s.mp3",
+    "normal": "atai_words/audio/51e106d6ef76_n.mp3"
+  },
+  "ข้าวมันไก่ต้ม": {
+    "slow": "atai_words/audio/9dbd5855b7f0_s.mp3",
+    "normal": "atai_words/audio/9dbd5855b7f0_n.mp3"
+  },
+  "หรือข้าวมันไก่ทอด": {
+    "slow": "atai_words/audio/ebc87f6c8928_s.mp3",
+    "normal": "atai_words/audio/ebc87f6c8928_n.mp3"
+  },
+  "เอาผสมค่ะ": {
+    "slow": "atai_words/audio/fb3d799dd21b_s.mp3",
+    "normal": "atai_words/audio/fb3d799dd21b_n.mp3"
+  },
+  "กินที่นี่นะคะ": {
+    "slow": "atai_words/audio/ab950e051812_s.mp3",
+    "normal": "atai_words/audio/ab950e051812_n.mp3"
+  },
+  "นั่งรอสักครู่นะครับ": {
+    "slow": "atai_words/audio/f3ae6d87ad4a_s.mp3",
+    "normal": "atai_words/audio/f3ae6d87ad4a_n.mp3"
+  },
+  "เป็นอะไรมาคะ": {
+    "slow": "atai_words/audio/2e1d812b3a5d_s.mp3",
+    "normal": "atai_words/audio/2e1d812b3a5d_n.mp3"
+  },
+  "ท้องเสียค่ะ": {
+    "slow": "atai_words/audio/d955d02ae75e_s.mp3",
+    "normal": "atai_words/audio/d955d02ae75e_n.mp3"
+  },
+  "อันนี้เป็นยาแก้ท้องเสียนะคะ": {
+    "slow": "atai_words/audio/622acc1cab56_s.mp3",
+    "normal": "atai_words/audio/622acc1cab56_n.mp3"
+  },
+  "ทานหลังอาหาร": {
+    "slow": "atai_words/audio/ae21c1fac43e_s.mp3",
+    "normal": "atai_words/audio/ae21c1fac43e_n.mp3"
+  },
+  "วันละ3ครั้ง": {
+    "slow": "atai_words/audio/3ae94d8643f9_s.mp3",
+    "normal": "atai_words/audio/3ae94d8643f9_n.mp3"
+  },
+  "ครั้งละ3เม็ดค่ะ": {
+    "slow": "atai_words/audio/50b8e3e15b4d_s.mp3",
+    "normal": "atai_words/audio/50b8e3e15b4d_n.mp3"
+  },
+  "กินข้าวหรือยังครับ": {
+    "slow": "atai_words/audio/7f8141a03e99_s.mp3",
+    "normal": "atai_words/audio/7f8141a03e99_n.mp3"
+  },
+  "ยังค่ะ": {
+    "slow": "atai_words/audio/8900ba281c51_s.mp3",
+    "normal": "atai_words/audio/8900ba281c51_n.mp3"
+  },
+  "ไปกินข้าวด้วยกันไหมครับ": {
+    "slow": "atai_words/audio/1d4ed1338519_s.mp3",
+    "normal": "atai_words/audio/1d4ed1338519_n.mp3"
+  },
+  "กินอะไรคะ": {
+    "slow": "atai_words/audio/2d716af62cd8_s.mp3",
+    "normal": "atai_words/audio/2d716af62cd8_n.mp3"
+  },
+  "กินอาหารจีนครับ": {
+    "slow": "atai_words/audio/83cf168e7560_s.mp3",
+    "normal": "atai_words/audio/83cf168e7560_n.mp3"
+  },
+  "ปูที่ร้านนี้เป็นปูเป็นๆไหมคะ": {
+    "slow": "atai_words/audio/9fa61d2ccb4c_s.mp3",
+    "normal": "atai_words/audio/9fa61d2ccb4c_n.mp3"
+  },
+  "ร้านเราใช้ปูเป็นๆครับ": {
+    "slow": "atai_words/audio/50ea7a128a42_s.mp3",
+    "normal": "atai_words/audio/50ea7a128a42_n.mp3"
+  },
+  "งั้นเอาปูนึ่ง 1 กิโลค่ะ": {
+    "slow": "atai_words/audio/f23530e99b84_s.mp3",
+    "normal": "atai_words/audio/f23530e99b84_n.mp3"
+  },
+  "แล้วก็เอาปูผัดผงกะหรี่ 1 ที่ค่ะ": {
+    "slow": "atai_words/audio/1019906e1430_s.mp3",
+    "normal": "atai_words/audio/1019906e1430_n.mp3"
+  },
+  "ได้ครับ": {
+    "slow": "atai_words/audio/fde8fa492d0a_s.mp3",
+    "normal": "atai_words/audio/fde8fa492d0a_n.mp3"
+  },
+  "แย่แล้ว": {
+    "slow": "atai_words/audio/975e0f4aee40_s.mp3",
+    "normal": "atai_words/audio/975e0f4aee40_n.mp3"
+  },
+  "ลืมพาสปอร์ตไว้ที่บ้าน": {
+    "slow": "atai_words/audio/b66d4832ef09_s.mp3",
+    "normal": "atai_words/audio/b66d4832ef09_n.mp3"
+  },
+  "ทำไงดี": {
+    "slow": "atai_words/audio/91e8a480a963_s.mp3",
+    "normal": "atai_words/audio/91e8a480a963_n.mp3"
+  },
+  "ลองโทรให้น้องสาวเอามาให้ไหม": {
+    "slow": "atai_words/audio/38cc918e812c_s.mp3",
+    "normal": "atai_words/audio/38cc918e812c_n.mp3"
+  },
+  "เอาพาสปอร์ตมาให้หน่อย": {
+    "slow": "atai_words/audio/4bf180bea844_s.mp3",
+    "normal": "atai_words/audio/4bf180bea844_n.mp3"
+  },
+  "ขอบคุณมากๆเลย": {
+    "slow": "atai_words/audio/66a7c5b9a50d_s.mp3",
+    "normal": "atai_words/audio/66a7c5b9a50d_n.mp3"
+  },
+  "น่ารักที่สุด": {
+    "slow": "atai_words/audio/126ed1a740d4_s.mp3",
+    "normal": "atai_words/audio/126ed1a740d4_n.mp3"
+  },
+  "คุณชอบแมวหรอ": {
+    "slow": "atai_words/audio/3604b68db09a_s.mp3",
+    "normal": "atai_words/audio/3604b68db09a_n.mp3"
+  },
+  "ใช่ ชอบมาก": {
+    "slow": "atai_words/audio/de95f9cd3003_s.mp3",
+    "normal": "atai_words/audio/de95f9cd3003_n.mp3"
+  },
+  "ห้องเรามีแมวนะ": {
+    "slow": "atai_words/audio/8dfb5e7511ea_s.mp3",
+    "normal": "atai_words/audio/8dfb5e7511ea_n.mp3"
+  },
+  "มาดูแมวที่ห้องเราไหม": {
+    "slow": "atai_words/audio/6274da0a3715_s.mp3",
+    "normal": "atai_words/audio/6274da0a3715_n.mp3"
+  },
+  "เย็นนี้คุณว่างไหม": {
+    "slow": "atai_words/audio/0847ab2df8b9_s.mp3",
+    "normal": "atai_words/audio/0847ab2df8b9_n.mp3"
+  },
+  "ว่าง ทำไมหรอ": {
+    "slow": "atai_words/audio/da9e4256b957_s.mp3",
+    "normal": "atai_words/audio/da9e4256b957_n.mp3"
+  },
+  "ไปดูหนังด้วยกันไหม": {
+    "slow": "atai_words/audio/e730ef6f1bdc_s.mp3",
+    "normal": "atai_words/audio/e730ef6f1bdc_n.mp3"
+  },
+  "ได้สิ": {
+    "slow": "atai_words/audio/75d6ed383621_s.mp3",
+    "normal": "atai_words/audio/75d6ed383621_n.mp3"
+  },
+  "เจอกันวันนี้ตอน 6 โมงเย็นนะ": {
+    "slow": "atai_words/audio/198ca77ac491_s.mp3",
+    "normal": "atai_words/audio/198ca77ac491_n.mp3"
+  },
+  "โอเค เจอกัน": {
+    "slow": "atai_words/audio/fe53e6d0aa70_s.mp3",
+    "normal": "atai_words/audio/fe53e6d0aa70_n.mp3"
+  },
+  "ทำอะไรดีคะ": {
+    "slow": "atai_words/audio/681699f050d3_s.mp3",
+    "normal": "atai_words/audio/681699f050d3_n.mp3"
+  },
+  "ตัดผมแล้วก็ทำสีผมด้วยค่ะ": {
+    "slow": "atai_words/audio/8ba08c338003_s.mp3",
+    "normal": "atai_words/audio/8ba08c338003_n.mp3"
+  },
+  "ตัดทรงอะไรคะ": {
+    "slow": "atai_words/audio/b5f26d34ae6d_s.mp3",
+    "normal": "atai_words/audio/b5f26d34ae6d_n.mp3"
+  },
+  "ทรงนี้ค่ะ": {
+    "slow": "atai_words/audio/db2d1513e34a_s.mp3",
+    "normal": "atai_words/audio/db2d1513e34a_n.mp3"
+  },
+  "ย้อมผมสีน้ำตาลค่ะ": {
+    "slow": "atai_words/audio/ec919a02cafa_s.mp3",
+    "normal": "atai_words/audio/ec919a02cafa_n.mp3"
+  },
+  "ย้อมสีน้ำตาลได้ค่ะ": {
+    "slow": "atai_words/audio/780bf5b9c11e_s.mp3",
+    "normal": "atai_words/audio/780bf5b9c11e_n.mp3"
+  },
+  "แอปเปิ้ลสดสดเลยนะคะ": {
+    "slow": "atai_words/audio/e715d4c95c43_s.mp3",
+    "normal": "atai_words/audio/e715d4c95c43_n.mp3"
+  },
+  "แอปเปิ้ลขายยังไงคะ": {
+    "slow": "atai_words/audio/2f86fbb9efcc_s.mp3",
+    "normal": "atai_words/audio/2f86fbb9efcc_n.mp3"
+  },
+  "เอาแอปเปิ้ล 2 โลค่ะ": {
+    "slow": "atai_words/audio/b728c93740aa_s.mp3",
+    "normal": "atai_words/audio/b728c93740aa_n.mp3"
+  },
+  "ได้เลยค่ะ": {
+    "slow": "atai_words/audio/453f54d81f4e_s.mp3",
+    "normal": "atai_words/audio/453f54d81f4e_n.mp3"
+  },
+  "แถมแอปเปิ้ลไปให้อีก 2 ลูกนะคะ": {
+    "slow": "atai_words/audio/1df19c095841_s.mp3",
+    "normal": "atai_words/audio/1df19c095841_n.mp3"
+  },
+  "ขอบคุณมากๆเลยค่ะ": {
+    "slow": "atai_words/audio/fb7b44e1e071_s.mp3",
+    "normal": "atai_words/audio/fb7b44e1e071_n.mp3"
+  },
+  "ตอนนี้ไปเที่ยวเมืองไทยต้องทำวีซ่าไหม": {
+    "slow": "atai_words/audio/6e3d6d1131e4_s.mp3",
+    "normal": "atai_words/audio/6e3d6d1131e4_n.mp3"
+  },
+  "ไม่ต้องทำวีซ่าแล้ว": {
+    "slow": "atai_words/audio/d391af95e25d_s.mp3",
+    "normal": "atai_words/audio/d391af95e25d_n.mp3"
+  },
+  "ฟรีวีซ่านะ": {
+    "slow": "atai_words/audio/09eaca3584f1_s.mp3",
+    "normal": "atai_words/audio/09eaca3584f1_n.mp3"
+  },
+  "มากที่สุด 60 วัน": {
+    "slow": "atai_words/audio/09303b7a4a7e_s.mp3",
+    "normal": "atai_words/audio/09303b7a4a7e_n.mp3"
+  },
+  "ต้องเตรียมอะไรบ้าง": {
+    "slow": "atai_words/audio/3e283c354fa4_s.mp3",
+    "normal": "atai_words/audio/3e283c354fa4_n.mp3"
+  },
+  "พาสปอร์ต": {
+    "slow": "atai_words/audio/b245eae60638_s.mp3",
+    "normal": "atai_words/audio/b245eae60638_n.mp3"
+  },
+  "เงิน 4000 หยวน": {
+    "slow": "atai_words/audio/0962f4e57c0c_s.mp3",
+    "normal": "atai_words/audio/0962f4e57c0c_n.mp3"
+  },
+  "และตั๋วเครื่องบินไปกลับ": {
+    "slow": "atai_words/audio/7ebf9bbde8bd_s.mp3",
+    "normal": "atai_words/audio/7ebf9bbde8bd_n.mp3"
+  },
+  "ข้าวกะเพราไก่": {
+    "slow": "atai_words/audio/6f4e16c0dd58_s.mp3",
+    "normal": "atai_words/audio/6f4e16c0dd58_n.mp3"
+  },
+  "หรือผัดไทยคะ": {
+    "slow": "atai_words/audio/52b3ba6d30b1_s.mp3",
+    "normal": "atai_words/audio/52b3ba6d30b1_n.mp3"
+  },
+  "ผัดไทยค่ะ": {
+    "slow": "atai_words/audio/5f9c209e22c0_s.mp3",
+    "normal": "atai_words/audio/5f9c209e22c0_n.mp3"
+  },
+  "รับเครื่องดื่มอะไรดีคะ": {
+    "slow": "atai_words/audio/72fa03ef6f6f_s.mp3",
+    "normal": "atai_words/audio/72fa03ef6f6f_n.mp3"
+  },
+  "โค้กไม่ใส่น้ำแข็งค่ะ": {
+    "slow": "atai_words/audio/7aceb6a8e6b9_s.mp3",
+    "normal": "atai_words/audio/7aceb6a8e6b9_n.mp3"
+  },
+  "ช่วยกดลิฟต์ให้หน่อยได้ไหมคะ": {
+    "slow": "atai_words/audio/47d7bec5122e_s.mp3",
+    "normal": "atai_words/audio/47d7bec5122e_n.mp3"
+  },
+  "ชั้นไหนครับ": {
+    "slow": "atai_words/audio/9cb857f84ad3_s.mp3",
+    "normal": "atai_words/audio/9cb857f84ad3_n.mp3"
+  },
+  "ชั้น 12 ค่ะ": {
+    "slow": "atai_words/audio/4b2d7eab7e51_s.mp3",
+    "normal": "atai_words/audio/4b2d7eab7e51_n.mp3"
+  },
+  "ขอบคุณค่ะ": {
+    "slow": "atai_words/audio/319fdb565247_s.mp3",
+    "normal": "atai_words/audio/319fdb565247_n.mp3"
+  },
+  "ต้องการจองโต๊ะ 4 ที่": {
+    "slow": "atai_words/audio/bc891e04d83c_s.mp3",
+    "normal": "atai_words/audio/bc891e04d83c_n.mp3"
+  },
+  "วันพรุ่งนี้": {
+    "slow": "atai_words/audio/570ac06f8c12_s.mp3",
+    "normal": "atai_words/audio/570ac06f8c12_n.mp3"
+  },
+  "เวลา 5 โมงเย็นค่ะ": {
+    "slow": "atai_words/audio/d17227fb0853_s.mp3",
+    "normal": "atai_words/audio/d17227fb0853_n.mp3"
+  },
+  "จองชื่อคุณอะไรคะ": {
+    "slow": "atai_words/audio/601529575082_s.mp3",
+    "normal": "atai_words/audio/601529575082_n.mp3"
+  },
+  "เฟยเฟยค่ะ": {
+    "slow": "atai_words/audio/ac9acba4162c_s.mp3",
+    "normal": "atai_words/audio/ac9acba4162c_n.mp3"
+  },
+  "โอเคค่ะ จองเรียบร้อยแล้วค่ะ": {
+    "slow": "atai_words/audio/1f516c25db46_s.mp3",
+    "normal": "atai_words/audio/1f516c25db46_n.mp3"
+  },
+  "หั่นเป็นชิ้นเล็กๆให้ด้วยนะคะ": {
+    "slow": "atai_words/audio/742b710b1a80_s.mp3",
+    "normal": "atai_words/audio/742b710b1a80_n.mp3"
+  },
+  "ทั้งหมด 100 บาทครับ": {
+    "slow": "atai_words/audio/1c7254aa90d7_s.mp3",
+    "normal": "atai_words/audio/1c7254aa90d7_n.mp3"
+  },
+  "เติม 95 เต็มถังค่ะ": {
+    "slow": "atai_words/audio/0cf10cd117bb_s.mp3",
+    "normal": "atai_words/audio/0cf10cd117bb_n.mp3"
+  },
+  "เจ็ดร้อยบาทครับ": {
+    "slow": "atai_words/audio/cf17094f42da_s.mp3",
+    "normal": "atai_words/audio/cf17094f42da_n.mp3"
+  },
+  "จ่ายบัตรเครดิตค่ะ": {
+    "slow": "atai_words/audio/9788225f2134_s.mp3",
+    "normal": "atai_words/audio/9788225f2134_n.mp3"
+  },
+  "ขอโทษนะคะ": {
+    "slow": "atai_words/audio/156043a75f33_s.mp3",
+    "normal": "atai_words/audio/156043a75f33_n.mp3"
+  },
+  "ช่วยถ่ายรูปให้หน่อยได้ไหมคะ": {
+    "slow": "atai_words/audio/3634f4a14b36_s.mp3",
+    "normal": "atai_words/audio/3634f4a14b36_n.mp3"
+  },
+  "ดูก่อนนะคะว่าได้ไหม": {
+    "slow": "atai_words/audio/c7acc7ca849d_s.mp3",
+    "normal": "atai_words/audio/c7acc7ca849d_n.mp3"
+  },
+  "สวยมากค่ะ": {
+    "slow": "atai_words/audio/e3c71e3a5d0e_s.mp3",
+    "normal": "atai_words/audio/e3c71e3a5d0e_n.mp3"
+  },
+  "สวัสดีครับ": {
+    "slow": "atai_words/audio/8ab6d7aa5798_s.mp3",
+    "normal": "atai_words/audio/8ab6d7aa5798_n.mp3"
+  },
+  "ขอตรวจแอลกอฮอล์หน่อยนะครับ": {
+    "slow": "atai_words/audio/8870f786a3d9_s.mp3",
+    "normal": "atai_words/audio/8870f786a3d9_n.mp3"
+  },
+  "เชิญครับ": {
+    "slow": "atai_words/audio/79d6a5874a96_s.mp3",
+    "normal": "atai_words/audio/79d6a5874a96_n.mp3"
+  },
+  "ขอบคุณครับ": {
+    "slow": "atai_words/audio/a1dc6a926588_s.mp3",
+    "normal": "atai_words/audio/a1dc6a926588_n.mp3"
+  },
+  "ที่รัก": {
+    "slow": "atai_words/audio/3ea44316922c_s.mp3",
+    "normal": "atai_words/audio/3ea44316922c_n.mp3"
+  },
+  "เค้าขอไปดูบอลบ้านเพื่อนนะ": {
+    "slow": "atai_words/audio/4a996ca19eaa_s.mp3",
+    "normal": "atai_words/audio/4a996ca19eaa_n.mp3"
+  },
+  "ถ้า 5 ทุ่มยังกลับไม่ถึงบ้าน": {
+    "slow": "atai_words/audio/b56d280fe91d_s.mp3",
+    "normal": "atai_words/audio/b56d280fe91d_n.mp3"
+  },
+  "นอนข้างนอกบ้าน": {
+    "slow": "atai_words/audio/2a2e269e61de_s.mp3",
+    "normal": "atai_words/audio/2a2e269e61de_n.mp3"
+  },
+  "เย็นนี้อยากกินอะไร": {
+    "slow": "atai_words/audio/36cb0adc13e9_s.mp3",
+    "normal": "atai_words/audio/36cb0adc13e9_n.mp3"
+  },
+  "อะไรก็ได้": {
+    "slow": "atai_words/audio/13e4cd4a1c97_s.mp3",
+    "normal": "atai_words/audio/13e4cd4a1c97_n.mp3"
+  },
+  "หมูกระทะไหม": {
+    "slow": "atai_words/audio/02d63e0a7425_s.mp3",
+    "normal": "atai_words/audio/02d63e0a7425_n.mp3"
+  },
+  "ไม่เอาอะ กลัวอ้วน": {
+    "slow": "atai_words/audio/afc92a79196f_s.mp3",
+    "normal": "atai_words/audio/afc92a79196f_n.mp3"
+  },
+  "งั้นข้าวกะเพรา": {
+    "slow": "atai_words/audio/bae58aef7c19_s.mp3",
+    "normal": "atai_words/audio/bae58aef7c19_n.mp3"
+  },
+  "เมื่อวานเพิ่งกิน": {
+    "slow": "atai_words/audio/caf8230faf2a_s.mp3",
+    "normal": "atai_words/audio/caf8230faf2a_n.mp3"
+  },
+  "ไหนบอกอะไรก็ได้": {
+    "slow": "atai_words/audio/a9cf3592147d_s.mp3",
+    "normal": "atai_words/audio/a9cf3592147d_n.mp3"
+  },
+  "เมืองไทยมีกี่ฤดู": {
+    "slow": "atai_words/audio/e431ecda1933_s.mp3",
+    "normal": "atai_words/audio/e431ecda1933_n.mp3"
+  },
+  "มีสามฤดูค่ะ": {
+    "slow": "atai_words/audio/544c0368ec29_s.mp3",
+    "normal": "atai_words/audio/544c0368ec29_n.mp3"
+  },
+  "คือฤดูร้อน": {
+    "slow": "atai_words/audio/5b61d9143c26_s.mp3",
+    "normal": "atai_words/audio/5b61d9143c26_n.mp3"
+  },
+  "ฤดูร้อนมาก": {
+    "slow": "atai_words/audio/504cb1bd5645_s.mp3",
+    "normal": "atai_words/audio/504cb1bd5645_n.mp3"
+  },
+  "และฤดูร้อนจะตายอยู่แล้ว": {
+    "slow": "atai_words/audio/3772e3cdab97_s.mp3",
+    "normal": "atai_words/audio/3772e3cdab97_n.mp3"
+  },
+  "บีทีเอสนานาไปยังไงหรอคะ": {
+    "slow": "atai_words/audio/95552971800a_s.mp3",
+    "normal": "atai_words/audio/95552971800a_n.mp3"
+  },
+  "เดินตรงไป 500 เมตรครับ": {
+    "slow": "atai_words/audio/7054c4d98d50_s.mp3",
+    "normal": "atai_words/audio/7054c4d98d50_n.mp3"
+  },
+  "อ๋อค่ะ": {
+    "slow": "atai_words/audio/7eb0de6a4362_s.mp3",
+    "normal": "atai_words/audio/7eb0de6a4362_n.mp3"
+  },
+  "ขอไอจีได้ไหมคะ": {
+    "slow": "atai_words/audio/edeb3f9e3c48_s.mp3",
+    "normal": "atai_words/audio/edeb3f9e3c48_n.mp3"
+  },
+  "ผมมีแฟนแล้วครับ": {
+    "slow": "atai_words/audio/7088cf203b72_s.mp3",
+    "normal": "atai_words/audio/7088cf203b72_n.mp3"
+  },
+  "ค่ะ": {
+    "slow": "atai_words/audio/fbd3f12059e6_s.mp3",
+    "normal": "atai_words/audio/fbd3f12059e6_n.mp3"
+  },
+  "ตรงนี้สูบบุหรี่ไม่ได้นะคะ": {
+    "slow": "atai_words/audio/de5451666630_s.mp3",
+    "normal": "atai_words/audio/de5451666630_n.mp3"
+  },
+  "ถ้าจะสูบบุหรี่ต้องไปสูบตรงนั้นนะคะ": {
+    "slow": "atai_words/audio/cf6a4fae8849_s.mp3",
+    "normal": "atai_words/audio/cf6a4fae8849_n.mp3"
+  },
+  "อ๋อครับๆ": {
+    "slow": "atai_words/audio/7ff0c463afa9_s.mp3",
+    "normal": "atai_words/audio/7ff0c463afa9_n.mp3"
+  },
+  "ไฟดับหรอ": {
+    "slow": "atai_words/audio/b9844e594af7_s.mp3",
+    "normal": "atai_words/audio/b9844e594af7_n.mp3"
+  },
+  "ใช่ เค้าลืมจ่ายค่าไฟ": {
+    "slow": "atai_words/audio/3d19d29d3c91_s.mp3",
+    "normal": "atai_words/audio/3d19d29d3c91_n.mp3"
+  },
+  "โอ๊ย รีบจ่ายเลย": {
+    "slow": "atai_words/audio/ad1af1044960_s.mp3",
+    "normal": "atai_words/audio/ad1af1044960_n.mp3"
+  },
+  "เอาก๋วยเตี๋ยวน้ำใส 1 ค่ะ": {
+    "slow": "atai_words/audio/6b839aea775b_s.mp3",
+    "normal": "atai_words/audio/6b839aea775b_n.mp3"
+  },
+  "เส้นอะไรคะ": {
+    "slow": "atai_words/audio/f250f487bc52_s.mp3",
+    "normal": "atai_words/audio/f250f487bc52_n.mp3"
+  },
+  "มีเส้นอะไรบ้างคะ": {
+    "slow": "atai_words/audio/70b258c6c050_s.mp3",
+    "normal": "atai_words/audio/70b258c6c050_n.mp3"
+  },
+  "มีเส้นหมี่ เส้นเล็ก เส้นใหญ่ วุ้นเส้น แล้วก็บะหมี่": {
+    "slow": "atai_words/audio/84948b1e2f42_s.mp3",
+    "normal": "atai_words/audio/84948b1e2f42_n.mp3"
+  },
+  "เอาวุ้นเส้นค่ะ": {
+    "slow": "atai_words/audio/55fbf5793661_s.mp3",
+    "normal": "atai_words/audio/55fbf5793661_n.mp3"
+  },
+  "พิเศษไหมคะ": {
+    "slow": "atai_words/audio/70f1a93b16d3_s.mp3",
+    "normal": "atai_words/audio/70f1a93b16d3_n.mp3"
+  },
+  "เอาธรรมดาค่ะ": {
+    "slow": "atai_words/audio/65f0c3816747_s.mp3",
+    "normal": "atai_words/audio/65f0c3816747_n.mp3"
+  },
   "นี่คือ": {
     "slow": "atai_words/audio/add3c2184d9f_s.mp3",
     "normal": "atai_words/audio/add3c2184d9f_n.mp3"
@@ -3446,10 +4266,6 @@
   "รัก": {
     "slow": "atai_words/audio/f21ddef41523_s.mp3",
     "normal": "atai_words/audio/f21ddef41523_n.mp3"
-  },
-  "ค่ะ": {
-    "slow": "atai_words/audio/fbd3f12059e6_s.mp3",
-    "normal": "atai_words/audio/fbd3f12059e6_n.mp3"
   },
   "สัตว์เลี้ยง": {
     "slow": "atai_words/audio/018b634ebe77_s.mp3",
@@ -4255,6 +5071,870 @@
     "slow": "atai_words/audio/d0fb65b7e4bd_s.mp3",
     "normal": "atai_words/audio/d0fb65b7e4bd_n.mp3"
   },
+  "ขึ้นทางด่วน": {
+    "slow": "atai_words/audio/3af8ee5c4bfe_s.mp3",
+    "normal": "atai_words/audio/3af8ee5c4bfe_n.mp3"
+  },
+  "ทางด่วน": {
+    "slow": "atai_words/audio/f786428e0039_s.mp3",
+    "normal": "atai_words/audio/f786428e0039_n.mp3"
+  },
+  "รถติด": {
+    "slow": "atai_words/audio/3c5160b7eb1b_s.mp3",
+    "normal": "atai_words/audio/3c5160b7eb1b_n.mp3"
+  },
+  "ค่อนข้าง": {
+    "slow": "atai_words/audio/f4292ab9c206_s.mp3",
+    "normal": "atai_words/audio/f4292ab9c206_n.mp3"
+  },
+  "ดีกว่า": {
+    "slow": "atai_words/audio/8c78351cf8e3_s.mp3",
+    "normal": "atai_words/audio/8c78351cf8e3_n.mp3"
+  },
+  "งั้น": {
+    "slow": "atai_words/audio/ac8ae2874ab4_s.mp3",
+    "normal": "atai_words/audio/ac8ae2874ab4_n.mp3"
+  },
+  "สถานี": {
+    "slow": "atai_words/audio/69c0dcc02ba7_s.mp3",
+    "normal": "atai_words/audio/69c0dcc02ba7_n.mp3"
+  },
+  "สถานีต่อไป": {
+    "slow": "atai_words/audio/66450ae369b8_s.mp3",
+    "normal": "atai_words/audio/66450ae369b8_n.mp3"
+  },
+  "ต่อไป": {
+    "slow": "atai_words/audio/31a7e2c6cf6c_s.mp3",
+    "normal": "atai_words/audio/31a7e2c6cf6c_n.mp3"
+  },
+  "สยาม": {
+    "slow": "atai_words/audio/cedeb606b0e9_s.mp3",
+    "normal": "atai_words/audio/cedeb606b0e9_n.mp3"
+  },
+  "ถึง": {
+    "slow": "atai_words/audio/d0ea986e4117_s.mp3",
+    "normal": "atai_words/audio/d0ea986e4117_n.mp3"
+  },
+  "ที่": {
+    "slow": "atai_words/audio/2bcfc8ec12f0_s.mp3",
+    "normal": "atai_words/audio/2bcfc8ec12f0_n.mp3"
+  },
+  "กี่ที่": {
+    "slow": "atai_words/audio/587f8b7fa4b4_s.mp3",
+    "normal": "atai_words/audio/587f8b7fa4b4_n.mp3"
+  },
+  "เชิญ": {
+    "slow": "atai_words/audio/9ec60790b5d8_s.mp3",
+    "normal": "atai_words/audio/9ec60790b5d8_n.mp3"
+  },
+  "ด้านนี้": {
+    "slow": "atai_words/audio/e706982e72ef_s.mp3",
+    "normal": "atai_words/audio/e706982e72ef_n.mp3"
+  },
+  "เช็คบิล": {
+    "slow": "atai_words/audio/d86fa474c386_s.mp3",
+    "normal": "atai_words/audio/d86fa474c386_n.mp3"
+  },
+  "ทั้งหมด": {
+    "slow": "atai_words/audio/56effdba63b3_s.mp3",
+    "normal": "atai_words/audio/56effdba63b3_n.mp3"
+  },
+  "ทอน": {
+    "slow": "atai_words/audio/6e1d95867593_s.mp3",
+    "normal": "atai_words/audio/6e1d95867593_n.mp3"
+  },
+  "ไม่ต้องทอน": {
+    "slow": "atai_words/audio/db902c3ead84_s.mp3",
+    "normal": "atai_words/audio/db902c3ead84_n.mp3"
+  },
+  "โอกาสหน้า": {
+    "slow": "atai_words/audio/8eb72375b02b_s.mp3",
+    "normal": "atai_words/audio/8eb72375b02b_n.mp3"
+  },
+  "เชิญใหม่": {
+    "slow": "atai_words/audio/2cce2ec0aa8e_s.mp3",
+    "normal": "atai_words/audio/2cce2ec0aa8e_n.mp3"
+  },
+  "นวด": {
+    "slow": "atai_words/audio/245826a5e842_s.mp3",
+    "normal": "atai_words/audio/245826a5e842_n.mp3"
+  },
+  "เบาๆ": {
+    "slow": "atai_words/audio/66189a077dd9_s.mp3",
+    "normal": "atai_words/audio/66189a077dd9_n.mp3"
+  },
+  "เบา": {
+    "slow": "atai_words/audio/22b04b9345b1_s.mp3",
+    "normal": "atai_words/audio/22b04b9345b1_n.mp3"
+  },
+  "โอเค": {
+    "slow": "atai_words/audio/6eb7c6baf2d5_s.mp3",
+    "normal": "atai_words/audio/6eb7c6baf2d5_n.mp3"
+  },
+  "แรงๆ": {
+    "slow": "atai_words/audio/d272486c2d9f_s.mp3",
+    "normal": "atai_words/audio/d272486c2d9f_n.mp3"
+  },
+  "นวดแรงๆ": {
+    "slow": "atai_words/audio/5bcfe9399961_s.mp3",
+    "normal": "atai_words/audio/5bcfe9399961_n.mp3"
+  },
+  "ฮัลโหล": {
+    "slow": "atai_words/audio/9dbe879bd8de_s.mp3",
+    "normal": "atai_words/audio/9dbe879bd8de_n.mp3"
+  },
+  "อยู่ตรงไหน": {
+    "slow": "atai_words/audio/d77f71393ea6_s.mp3",
+    "normal": "atai_words/audio/d77f71393ea6_n.mp3"
+  },
+  "ใกล้จะถึง": {
+    "slow": "atai_words/audio/3abe6af4a099_s.mp3",
+    "normal": "atai_words/audio/3abe6af4a099_n.mp3"
+  },
+  "รอสักครู่": {
+    "slow": "atai_words/audio/3f461a7e8851_s.mp3",
+    "normal": "atai_words/audio/3f461a7e8851_n.mp3"
+  },
+  "ออลเมมเบอร์": {
+    "slow": "atai_words/audio/a8145007aefd_s.mp3",
+    "normal": "atai_words/audio/a8145007aefd_n.mp3"
+  },
+  "ขอถุง": {
+    "slow": "atai_words/audio/36ffd6766ae0_s.mp3",
+    "normal": "atai_words/audio/36ffd6766ae0_n.mp3"
+  },
+  "ไม่มี": {
+    "slow": "atai_words/audio/82b7cd9adb0b_s.mp3",
+    "normal": "atai_words/audio/82b7cd9adb0b_n.mp3"
+  },
+  "ร้อน": {
+    "slow": "atai_words/audio/06a82846fd8b_s.mp3",
+    "normal": "atai_words/audio/06a82846fd8b_n.mp3"
+  },
+  "ไอติม": {
+    "slow": "atai_words/audio/8f6a5c275332_s.mp3",
+    "normal": "atai_words/audio/8f6a5c275332_n.mp3"
+  },
+  "ก็ดีเหมือนกัน": {
+    "slow": "atai_words/audio/7127aee377d3_s.mp3",
+    "normal": "atai_words/audio/7127aee377d3_n.mp3"
+  },
+  "เบียร์": {
+    "slow": "atai_words/audio/b77dc15b189d_s.mp3",
+    "normal": "atai_words/audio/b77dc15b189d_n.mp3"
+  },
+  "เบียร์สิงห์": {
+    "slow": "atai_words/audio/9a273b13a510_s.mp3",
+    "normal": "atai_words/audio/9a273b13a510_n.mp3"
+  },
+  "ขวด": {
+    "slow": "atai_words/audio/4403490c2d9b_s.mp3",
+    "normal": "atai_words/audio/4403490c2d9b_n.mp3"
+  },
+  "เมา": {
+    "slow": "atai_words/audio/f6ff6972022c_s.mp3",
+    "normal": "atai_words/audio/f6ff6972022c_n.mp3"
+  },
+  "กลับ": {
+    "slow": "atai_words/audio/9722e75dc37d_s.mp3",
+    "normal": "atai_words/audio/9722e75dc37d_n.mp3"
+  },
+  "ห้องว่าง": {
+    "slow": "atai_words/audio/6c936ca75bae_s.mp3",
+    "normal": "atai_words/audio/6c936ca75bae_n.mp3"
+  },
+  "เหลือ": {
+    "slow": "atai_words/audio/c9fef015f1fd_s.mp3",
+    "normal": "atai_words/audio/c9fef015f1fd_n.mp3"
+  },
+  "เตียงคู่": {
+    "slow": "atai_words/audio/28389d5e79e2_s.mp3",
+    "normal": "atai_words/audio/28389d5e79e2_n.mp3"
+  },
+  "พัก": {
+    "slow": "atai_words/audio/b6ffb4b32adf_s.mp3",
+    "normal": "atai_words/audio/b6ffb4b32adf_n.mp3"
+  },
+  "คืน": {
+    "slow": "atai_words/audio/48bce98fed25_s.mp3",
+    "normal": "atai_words/audio/48bce98fed25_n.mp3"
+  },
+  "คืนละ": {
+    "slow": "atai_words/audio/727ca80c2679_s.mp3",
+    "normal": "atai_words/audio/727ca80c2679_n.mp3"
+  },
+  "รวมอาหารเช้า": {
+    "slow": "atai_words/audio/8f3fcd2c55c8_s.mp3",
+    "normal": "atai_words/audio/8f3fcd2c55c8_n.mp3"
+  },
+  "อาหารเช้า": {
+    "slow": "atai_words/audio/a529753f179e_s.mp3",
+    "normal": "atai_words/audio/a529753f179e_n.mp3"
+  },
+  "ทาน": {
+    "slow": "atai_words/audio/b085ea1e8011_s.mp3",
+    "normal": "atai_words/audio/b085ea1e8011_n.mp3"
+  },
+  "โอ้โห": {
+    "slow": "atai_words/audio/de7ade10706f_s.mp3",
+    "normal": "atai_words/audio/de7ade10706f_n.mp3"
+  },
+  "ห้วยขวาง": {
+    "slow": "atai_words/audio/9d2f64b51b29_s.mp3",
+    "normal": "atai_words/audio/9d2f64b51b29_n.mp3"
+  },
+  "มะม่วงอบแห้ง": {
+    "slow": "atai_words/audio/b29cc4d0fc7f_s.mp3",
+    "normal": "atai_words/audio/b29cc4d0fc7f_n.mp3"
+  },
+  "อบแห้ง": {
+    "slow": "atai_words/audio/a29e148c0d2a_s.mp3",
+    "normal": "atai_words/audio/a29e148c0d2a_n.mp3"
+  },
+  "เดินตามมา": {
+    "slow": "atai_words/audio/89050f7d9847_s.mp3",
+    "normal": "atai_words/audio/89050f7d9847_n.mp3"
+  },
+  "ตาม": {
+    "slow": "atai_words/audio/215e6d1de7f8_s.mp3",
+    "normal": "atai_words/audio/215e6d1de7f8_n.mp3"
+  },
+  "พา": {
+    "slow": "atai_words/audio/5655ad8798af_s.mp3",
+    "normal": "atai_words/audio/5655ad8798af_n.mp3"
+  },
+  "จะพาไป": {
+    "slow": "atai_words/audio/35b65f8c0b01_s.mp3",
+    "normal": "atai_words/audio/35b65f8c0b01_n.mp3"
+  },
+  "ทุเรียน": {
+    "slow": "atai_words/audio/f371fb83149b_s.mp3",
+    "normal": "atai_words/audio/f371fb83149b_n.mp3"
+  },
+  "โล": {
+    "slow": "atai_words/audio/5ceb8131104a_s.mp3",
+    "normal": "atai_words/audio/5ceb8131104a_n.mp3"
+  },
+  "เนื้อ": {
+    "slow": "atai_words/audio/2a9aa587b0ab_s.mp3",
+    "normal": "atai_words/audio/2a9aa587b0ab_n.mp3"
+  },
+  "กรอบนอกนุ่มใน": {
+    "slow": "atai_words/audio/5c22601331d8_s.mp3",
+    "normal": "atai_words/audio/5c22601331d8_n.mp3"
+  },
+  "ปอก": {
+    "slow": "atai_words/audio/54434999a845_s.mp3",
+    "normal": "atai_words/audio/54434999a845_n.mp3"
+  },
+  "ปอกให้": {
+    "slow": "atai_words/audio/947d20df3466_s.mp3",
+    "normal": "atai_words/audio/947d20df3466_n.mp3"
+  },
+  "อยากได้": {
+    "slow": "atai_words/audio/2f8990447824_s.mp3",
+    "normal": "atai_words/audio/2f8990447824_n.mp3"
+  },
+  "ไปไหน": {
+    "slow": "atai_words/audio/d6c654b0cfc7_s.mp3",
+    "normal": "atai_words/audio/d6c654b0cfc7_n.mp3"
+  },
+  "ไอคอนสยาม": {
+    "slow": "atai_words/audio/3eb1ce11196b_s.mp3",
+    "normal": "atai_words/audio/3eb1ce11196b_n.mp3"
+  },
+  "ข้าวเหนียวมะม่วง": {
+    "slow": "atai_words/audio/604549d4e11e_s.mp3",
+    "normal": "atai_words/audio/604549d4e11e_n.mp3"
+  },
+  "ข้าวเหนียว": {
+    "slow": "atai_words/audio/abe43fef589e_s.mp3",
+    "normal": "atai_words/audio/abe43fef589e_n.mp3"
+  },
+  "ชอบกิน": {
+    "slow": "atai_words/audio/52cce3a4c5e6_s.mp3",
+    "normal": "atai_words/audio/52cce3a4c5e6_n.mp3"
+  },
+  "ซื้อให้": {
+    "slow": "atai_words/audio/7a01f95e4eef_s.mp3",
+    "normal": "atai_words/audio/7a01f95e4eef_n.mp3"
+  },
+  "จริงหรอ": {
+    "slow": "atai_words/audio/c53ff2de11bc_s.mp3",
+    "normal": "atai_words/audio/c53ff2de11bc_n.mp3"
+  },
+  "บุฟเฟ่ต์": {
+    "slow": "atai_words/audio/bf716788b5c2_s.mp3",
+    "normal": "atai_words/audio/bf716788b5c2_n.mp3"
+  },
+  "อาหารบุฟเฟ่ต์": {
+    "slow": "atai_words/audio/e06735514ab5_s.mp3",
+    "normal": "atai_words/audio/e06735514ab5_n.mp3"
+  },
+  "เรือ": {
+    "slow": "atai_words/audio/c20c6214e0b9_s.mp3",
+    "normal": "atai_words/audio/c20c6214e0b9_n.mp3"
+  },
+  "บนเรือ": {
+    "slow": "atai_words/audio/b860cbd3b882_s.mp3",
+    "normal": "atai_words/audio/b860cbd3b882_n.mp3"
+  },
+  "การแสดง": {
+    "slow": "atai_words/audio/b5a4aa082104_s.mp3",
+    "normal": "atai_words/audio/b5a4aa082104_n.mp3"
+  },
+  "ให้ดู": {
+    "slow": "atai_words/audio/cbfb759a3108_s.mp3",
+    "normal": "atai_words/audio/cbfb759a3108_n.mp3"
+  },
+  "น้ำมะพร้าว": {
+    "slow": "atai_words/audio/2e2c739db4de_s.mp3",
+    "normal": "atai_words/audio/2e2c739db4de_n.mp3"
+  },
+  "มะพร้าว": {
+    "slow": "atai_words/audio/0fd0b4a6e3c6_s.mp3",
+    "normal": "atai_words/audio/0fd0b4a6e3c6_n.mp3"
+  },
+  "แก้วละ": {
+    "slow": "atai_words/audio/5dbdc4d3e96f_s.mp3",
+    "normal": "atai_words/audio/5dbdc4d3e96f_n.mp3"
+  },
+  "ตลาด": {
+    "slow": "atai_words/audio/90c56fb66f37_s.mp3",
+    "normal": "atai_words/audio/90c56fb66f37_n.mp3"
+  },
+  "นั่งเอ็มอาร์ที": {
+    "slow": "atai_words/audio/3d31a6bdad9d_s.mp3",
+    "normal": "atai_words/audio/3d31a6bdad9d_n.mp3"
+  },
+  "เอ็มอาร์ที": {
+    "slow": "atai_words/audio/4a5e8cf55ea2_s.mp3",
+    "normal": "atai_words/audio/4a5e8cf55ea2_n.mp3"
+  },
+  "ไปยังไง": {
+    "slow": "atai_words/audio/9fbf7764a0f4_s.mp3",
+    "normal": "atai_words/audio/9fbf7764a0f4_n.mp3"
+  },
+  "ก็ถึงแล้ว": {
+    "slow": "atai_words/audio/9b873ade48ce_s.mp3",
+    "normal": "atai_words/audio/9b873ade48ce_n.mp3"
+  },
+  "ลีโอ": {
+    "slow": "atai_words/audio/1d8a90e92df1_s.mp3",
+    "normal": "atai_words/audio/1d8a90e92df1_n.mp3"
+  },
+  "น้ำแข็ง": {
+    "slow": "atai_words/audio/386efb7f9e8f_s.mp3",
+    "normal": "atai_words/audio/386efb7f9e8f_n.mp3"
+  },
+  "ข้าวมันไก่": {
+    "slow": "atai_words/audio/13dc8d6b4887_s.mp3",
+    "normal": "atai_words/audio/13dc8d6b4887_n.mp3"
+  },
+  "ข้าวมันไก่ทอด": {
+    "slow": "atai_words/audio/9197eb65f969_s.mp3",
+    "normal": "atai_words/audio/9197eb65f969_n.mp3"
+  },
+  "ต้ม": {
+    "slow": "atai_words/audio/7a7790862a3d_s.mp3",
+    "normal": "atai_words/audio/7a7790862a3d_n.mp3"
+  },
+  "ทอด": {
+    "slow": "atai_words/audio/479e3b140e9d_s.mp3",
+    "normal": "atai_words/audio/479e3b140e9d_n.mp3"
+  },
+  "ผสม": {
+    "slow": "atai_words/audio/43fdca20018d_s.mp3",
+    "normal": "atai_words/audio/43fdca20018d_n.mp3"
+  },
+  "กินที่นี่": {
+    "slow": "atai_words/audio/ff67f4321ddf_s.mp3",
+    "normal": "atai_words/audio/ff67f4321ddf_n.mp3"
+  },
+  "นั่งรอ": {
+    "slow": "atai_words/audio/bb831caf6085_s.mp3",
+    "normal": "atai_words/audio/bb831caf6085_n.mp3"
+  },
+  "ท้องเสีย": {
+    "slow": "atai_words/audio/8b6e091c53bc_s.mp3",
+    "normal": "atai_words/audio/8b6e091c53bc_n.mp3"
+  },
+  "ท้อง": {
+    "slow": "atai_words/audio/74ac079fdd54_s.mp3",
+    "normal": "atai_words/audio/74ac079fdd54_n.mp3"
+  },
+  "แก้": {
+    "slow": "atai_words/audio/a4e88fa703bb_s.mp3",
+    "normal": "atai_words/audio/a4e88fa703bb_n.mp3"
+  },
+  "ยาแก้ท้องเสีย": {
+    "slow": "atai_words/audio/a524232cc27a_s.mp3",
+    "normal": "atai_words/audio/a524232cc27a_n.mp3"
+  },
+  "เป็นอะไร": {
+    "slow": "atai_words/audio/399f3984cfff_s.mp3",
+    "normal": "atai_words/audio/399f3984cfff_n.mp3"
+  },
+  "หลังอาหาร": {
+    "slow": "atai_words/audio/ff5c9fc8a377_s.mp3",
+    "normal": "atai_words/audio/ff5c9fc8a377_n.mp3"
+  },
+  "วันละ": {
+    "slow": "atai_words/audio/cc0bf13d2415_s.mp3",
+    "normal": "atai_words/audio/cc0bf13d2415_n.mp3"
+  },
+  "ครั้ง": {
+    "slow": "atai_words/audio/e39c722e7b06_s.mp3",
+    "normal": "atai_words/audio/e39c722e7b06_n.mp3"
+  },
+  "เม็ด": {
+    "slow": "atai_words/audio/1bcb703eb7cf_s.mp3",
+    "normal": "atai_words/audio/1bcb703eb7cf_n.mp3"
+  },
+  "ไปกินข้าวด้วยกัน": {
+    "slow": "atai_words/audio/2e83f847749d_s.mp3",
+    "normal": "atai_words/audio/2e83f847749d_n.mp3"
+  },
+  "อาหารจีน": {
+    "slow": "atai_words/audio/574358016732_s.mp3",
+    "normal": "atai_words/audio/574358016732_n.mp3"
+  },
+  "ยัง": {
+    "slow": "atai_words/audio/567945c6ad4f_s.mp3",
+    "normal": "atai_words/audio/567945c6ad4f_n.mp3"
+  },
+  "ปูเป็นๆ": {
+    "slow": "atai_words/audio/b526a8c7cbf4_s.mp3",
+    "normal": "atai_words/audio/b526a8c7cbf4_n.mp3"
+  },
+  "ปูนึ่ง": {
+    "slow": "atai_words/audio/ff0b2d1afab2_s.mp3",
+    "normal": "atai_words/audio/ff0b2d1afab2_n.mp3"
+  },
+  "นึ่ง": {
+    "slow": "atai_words/audio/9a6b23263890_s.mp3",
+    "normal": "atai_words/audio/9a6b23263890_n.mp3"
+  },
+  "ปูผัดผงกะหรี่": {
+    "slow": "atai_words/audio/83707da554fa_s.mp3",
+    "normal": "atai_words/audio/83707da554fa_n.mp3"
+  },
+  "ผัด": {
+    "slow": "atai_words/audio/4f47155bbf92_s.mp3",
+    "normal": "atai_words/audio/4f47155bbf92_n.mp3"
+  },
+  "ผงกะหรี่": {
+    "slow": "atai_words/audio/bd077e9e4669_s.mp3",
+    "normal": "atai_words/audio/bd077e9e4669_n.mp3"
+  },
+  "กิโล": {
+    "slow": "atai_words/audio/9b9b9939cd8c_s.mp3",
+    "normal": "atai_words/audio/9b9b9939cd8c_n.mp3"
+  },
+  "ร้านเรา": {
+    "slow": "atai_words/audio/87c2bb8e5697_s.mp3",
+    "normal": "atai_words/audio/87c2bb8e5697_n.mp3"
+  },
+  "ไว้": {
+    "slow": "atai_words/audio/59f2ed4182cf_s.mp3",
+    "normal": "atai_words/audio/59f2ed4182cf_n.mp3"
+  },
+  "โทร": {
+    "slow": "atai_words/audio/cf0900aad2f2_s.mp3",
+    "normal": "atai_words/audio/cf0900aad2f2_n.mp3"
+  },
+  "เอามาให้": {
+    "slow": "atai_words/audio/de9a49dbd648_s.mp3",
+    "normal": "atai_words/audio/de9a49dbd648_n.mp3"
+  },
+  "มาดูแมว": {
+    "slow": "atai_words/audio/793c37ad8c0e_s.mp3",
+    "normal": "atai_words/audio/793c37ad8c0e_n.mp3"
+  },
+  "ห้องเรา": {
+    "slow": "atai_words/audio/f320a9f48a1a_s.mp3",
+    "normal": "atai_words/audio/f320a9f48a1a_n.mp3"
+  },
+  "ทำไมหรอ": {
+    "slow": "atai_words/audio/b850b3bfbb04_s.mp3",
+    "normal": "atai_words/audio/b850b3bfbb04_n.mp3"
+  },
+  "ไปดูหนัง": {
+    "slow": "atai_words/audio/b8bc54f12b4b_s.mp3",
+    "normal": "atai_words/audio/b8bc54f12b4b_n.mp3"
+  },
+  "หนัง": {
+    "slow": "atai_words/audio/504a2093ade8_s.mp3",
+    "normal": "atai_words/audio/504a2093ade8_n.mp3"
+  },
+  "เจอกัน": {
+    "slow": "atai_words/audio/6fce138ac5b3_s.mp3",
+    "normal": "atai_words/audio/6fce138ac5b3_n.mp3"
+  },
+  "6 โมงเย็น": {
+    "slow": "atai_words/audio/728a6ebf52e3_s.mp3",
+    "normal": "atai_words/audio/728a6ebf52e3_n.mp3"
+  },
+  "ตัดผม": {
+    "slow": "atai_words/audio/c6baf72eab3b_s.mp3",
+    "normal": "atai_words/audio/c6baf72eab3b_n.mp3"
+  },
+  "ย้อมผม": {
+    "slow": "atai_words/audio/fedc8c39f5dd_s.mp3",
+    "normal": "atai_words/audio/fedc8c39f5dd_n.mp3"
+  },
+  "ทำสีผม": {
+    "slow": "atai_words/audio/6880e5a5e74d_s.mp3",
+    "normal": "atai_words/audio/6880e5a5e74d_n.mp3"
+  },
+  "สีน้ำตาล": {
+    "slow": "atai_words/audio/98271f13bc7c_s.mp3",
+    "normal": "atai_words/audio/98271f13bc7c_n.mp3"
+  },
+  "ทรง": {
+    "slow": "atai_words/audio/e6db55d18ceb_s.mp3",
+    "normal": "atai_words/audio/e6db55d18ceb_n.mp3"
+  },
+  "แอปเปิ้ล": {
+    "slow": "atai_words/audio/52c3b6c9808a_s.mp3",
+    "normal": "atai_words/audio/52c3b6c9808a_n.mp3"
+  },
+  "สด": {
+    "slow": "atai_words/audio/96ff2cdb9a53_s.mp3",
+    "normal": "atai_words/audio/96ff2cdb9a53_n.mp3"
+  },
+  "ขายยังไง": {
+    "slow": "atai_words/audio/53899366d3be_s.mp3",
+    "normal": "atai_words/audio/53899366d3be_n.mp3"
+  },
+  "แถม": {
+    "slow": "atai_words/audio/b6ac018a468c_s.mp3",
+    "normal": "atai_words/audio/b6ac018a468c_n.mp3"
+  },
+  "แถมไปให้": {
+    "slow": "atai_words/audio/c0234ff91a82_s.mp3",
+    "normal": "atai_words/audio/c0234ff91a82_n.mp3"
+  },
+  "วีซ่า": {
+    "slow": "atai_words/audio/af0fdb93ef14_s.mp3",
+    "normal": "atai_words/audio/af0fdb93ef14_n.mp3"
+  },
+  "ฟรีวีซ่า": {
+    "slow": "atai_words/audio/fc99471bd5e7_s.mp3",
+    "normal": "atai_words/audio/fc99471bd5e7_n.mp3"
+  },
+  "ฟรี": {
+    "slow": "atai_words/audio/ae26bd84054e_s.mp3",
+    "normal": "atai_words/audio/ae26bd84054e_n.mp3"
+  },
+  "เตรียม": {
+    "slow": "atai_words/audio/8e5b66d96ac6_s.mp3",
+    "normal": "atai_words/audio/8e5b66d96ac6_n.mp3"
+  },
+  "หยวน": {
+    "slow": "atai_words/audio/850bb26734af_s.mp3",
+    "normal": "atai_words/audio/850bb26734af_n.mp3"
+  },
+  "ตั๋วเครื่องบิน": {
+    "slow": "atai_words/audio/589123423ffa_s.mp3",
+    "normal": "atai_words/audio/589123423ffa_n.mp3"
+  },
+  "เครื่องบิน": {
+    "slow": "atai_words/audio/8d10b4510d49_s.mp3",
+    "normal": "atai_words/audio/8d10b4510d49_n.mp3"
+  },
+  "ไปกลับ": {
+    "slow": "atai_words/audio/fd371974c2de_s.mp3",
+    "normal": "atai_words/audio/fd371974c2de_n.mp3"
+  },
+  "กะเพรา": {
+    "slow": "atai_words/audio/48cea1e71dd0_s.mp3",
+    "normal": "atai_words/audio/48cea1e71dd0_n.mp3"
+  },
+  "ผัดไทย": {
+    "slow": "atai_words/audio/49f552655e1c_s.mp3",
+    "normal": "atai_words/audio/49f552655e1c_n.mp3"
+  },
+  "เครื่องดื่ม": {
+    "slow": "atai_words/audio/36478c4c2ab6_s.mp3",
+    "normal": "atai_words/audio/36478c4c2ab6_n.mp3"
+  },
+  "โค้ก": {
+    "slow": "atai_words/audio/75b8c79da8b1_s.mp3",
+    "normal": "atai_words/audio/75b8c79da8b1_n.mp3"
+  },
+  "ไม่ใส่น้ำแข็ง": {
+    "slow": "atai_words/audio/1887b79aba1c_s.mp3",
+    "normal": "atai_words/audio/1887b79aba1c_n.mp3"
+  },
+  "กด": {
+    "slow": "atai_words/audio/fce20a28f14d_s.mp3",
+    "normal": "atai_words/audio/fce20a28f14d_n.mp3"
+  },
+  "ลิฟต์": {
+    "slow": "atai_words/audio/bb21c88f2343_s.mp3",
+    "normal": "atai_words/audio/bb21c88f2343_n.mp3"
+  },
+  "กดลิฟต์": {
+    "slow": "atai_words/audio/6326ed57dfba_s.mp3",
+    "normal": "atai_words/audio/6326ed57dfba_n.mp3"
+  },
+  "ชั้น": {
+    "slow": "atai_words/audio/326638925c4b_s.mp3",
+    "normal": "atai_words/audio/326638925c4b_n.mp3"
+  },
+  "ชั้นไหน": {
+    "slow": "atai_words/audio/9ace51687430_s.mp3",
+    "normal": "atai_words/audio/9ace51687430_n.mp3"
+  },
+  "ช่วยกดลิฟต์ให้": {
+    "slow": "atai_words/audio/929c296b9f66_s.mp3",
+    "normal": "atai_words/audio/929c296b9f66_n.mp3"
+  },
+  "จอง": {
+    "slow": "atai_words/audio/74e3a9d360a6_s.mp3",
+    "normal": "atai_words/audio/74e3a9d360a6_n.mp3"
+  },
+  "จองโต๊ะ": {
+    "slow": "atai_words/audio/630b65617a1a_s.mp3",
+    "normal": "atai_words/audio/630b65617a1a_n.mp3"
+  },
+  "จองชื่อ": {
+    "slow": "atai_words/audio/7a86a87b4c75_s.mp3",
+    "normal": "atai_words/audio/7a86a87b4c75_n.mp3"
+  },
+  "เรียบร้อย": {
+    "slow": "atai_words/audio/6a876c3a26bc_s.mp3",
+    "normal": "atai_words/audio/6a876c3a26bc_n.mp3"
+  },
+  "หั่น": {
+    "slow": "atai_words/audio/b1ea6ff85584_s.mp3",
+    "normal": "atai_words/audio/b1ea6ff85584_n.mp3"
+  },
+  "ชิ้น": {
+    "slow": "atai_words/audio/408d45922e5d_s.mp3",
+    "normal": "atai_words/audio/408d45922e5d_n.mp3"
+  },
+  "เล็กๆ": {
+    "slow": "atai_words/audio/da6a9731c52b_s.mp3",
+    "normal": "atai_words/audio/da6a9731c52b_n.mp3"
+  },
+  "หั่นเป็นชิ้นเล็กๆ": {
+    "slow": "atai_words/audio/f65ebafcc2f2_s.mp3",
+    "normal": "atai_words/audio/f65ebafcc2f2_n.mp3"
+  },
+  "เติม": {
+    "slow": "atai_words/audio/fb5f71edbb90_s.mp3",
+    "normal": "atai_words/audio/fb5f71edbb90_n.mp3"
+  },
+  "เต็มถัง": {
+    "slow": "atai_words/audio/60feb949ea7c_s.mp3",
+    "normal": "atai_words/audio/60feb949ea7c_n.mp3"
+  },
+  "เต็ม": {
+    "slow": "atai_words/audio/3b709c9d0c72_s.mp3",
+    "normal": "atai_words/audio/3b709c9d0c72_n.mp3"
+  },
+  "ถัง": {
+    "slow": "atai_words/audio/8c74d5f78edd_s.mp3",
+    "normal": "atai_words/audio/8c74d5f78edd_n.mp3"
+  },
+  "บัตร": {
+    "slow": "atai_words/audio/645939ac6de5_s.mp3",
+    "normal": "atai_words/audio/645939ac6de5_n.mp3"
+  },
+  "ถ่ายรูป": {
+    "slow": "atai_words/audio/3c2b34f9e8c7_s.mp3",
+    "normal": "atai_words/audio/3c2b34f9e8c7_n.mp3"
+  },
+  "ช่วยถ่ายรูปให้": {
+    "slow": "atai_words/audio/61872e63d630_s.mp3",
+    "normal": "atai_words/audio/61872e63d630_n.mp3"
+  },
+  "ดูก่อน": {
+    "slow": "atai_words/audio/3104c1b0649a_s.mp3",
+    "normal": "atai_words/audio/3104c1b0649a_n.mp3"
+  },
+  "ตรวจ": {
+    "slow": "atai_words/audio/1f4361a46fa0_s.mp3",
+    "normal": "atai_words/audio/1f4361a46fa0_n.mp3"
+  },
+  "แอลกอฮอล์": {
+    "slow": "atai_words/audio/b0d04a756285_s.mp3",
+    "normal": "atai_words/audio/b0d04a756285_n.mp3"
+  },
+  "ตรวจแอลกอฮอล์": {
+    "slow": "atai_words/audio/9a669ffed030_s.mp3",
+    "normal": "atai_words/audio/9a669ffed030_n.mp3"
+  },
+  "เค้า": {
+    "slow": "atai_words/audio/53816a26728d_s.mp3",
+    "normal": "atai_words/audio/53816a26728d_n.mp3"
+  },
+  "บอล": {
+    "slow": "atai_words/audio/2bfc35590f65_s.mp3",
+    "normal": "atai_words/audio/2bfc35590f65_n.mp3"
+  },
+  "ไปดูบอล": {
+    "slow": "atai_words/audio/b35299ff71c3_s.mp3",
+    "normal": "atai_words/audio/b35299ff71c3_n.mp3"
+  },
+  "บ้านเพื่อน": {
+    "slow": "atai_words/audio/a32ae064b746_s.mp3",
+    "normal": "atai_words/audio/a32ae064b746_n.mp3"
+  },
+  "5 ทุ่ม": {
+    "slow": "atai_words/audio/690819cb61fc_s.mp3",
+    "normal": "atai_words/audio/690819cb61fc_n.mp3"
+  },
+  "ถึงบ้าน": {
+    "slow": "atai_words/audio/2282dd9f85a2_s.mp3",
+    "normal": "atai_words/audio/2282dd9f85a2_n.mp3"
+  },
+  "นอนข้างนอก": {
+    "slow": "atai_words/audio/88d19465662c_s.mp3",
+    "normal": "atai_words/audio/88d19465662c_n.mp3"
+  },
+  "หมูกระทะ": {
+    "slow": "atai_words/audio/819ed606cf26_s.mp3",
+    "normal": "atai_words/audio/819ed606cf26_n.mp3"
+  },
+  "กระทะ": {
+    "slow": "atai_words/audio/13a70b6fce31_s.mp3",
+    "normal": "atai_words/audio/13a70b6fce31_n.mp3"
+  },
+  "อ้วน": {
+    "slow": "atai_words/audio/0414be465900_s.mp3",
+    "normal": "atai_words/audio/0414be465900_n.mp3"
+  },
+  "กลัวอ้วน": {
+    "slow": "atai_words/audio/0157daf0fe5f_s.mp3",
+    "normal": "atai_words/audio/0157daf0fe5f_n.mp3"
+  },
+  "เมื่อวาน": {
+    "slow": "atai_words/audio/1a824977009d_s.mp3",
+    "normal": "atai_words/audio/1a824977009d_n.mp3"
+  },
+  "เพิ่ง": {
+    "slow": "atai_words/audio/70904c060d86_s.mp3",
+    "normal": "atai_words/audio/70904c060d86_n.mp3"
+  },
+  "เพิ่งกิน": {
+    "slow": "atai_words/audio/c038758fbd02_s.mp3",
+    "normal": "atai_words/audio/c038758fbd02_n.mp3"
+  },
+  "ไหนบอก": {
+    "slow": "atai_words/audio/23ca662e30f4_s.mp3",
+    "normal": "atai_words/audio/23ca662e30f4_n.mp3"
+  },
+  "กี่ฤดู": {
+    "slow": "atai_words/audio/6380245f393c_s.mp3",
+    "normal": "atai_words/audio/6380245f393c_n.mp3"
+  },
+  "สามฤดู": {
+    "slow": "atai_words/audio/077dbad7ec4c_s.mp3",
+    "normal": "atai_words/audio/077dbad7ec4c_n.mp3"
+  },
+  "ร้อนมาก": {
+    "slow": "atai_words/audio/b4a4450330c1_s.mp3",
+    "normal": "atai_words/audio/b4a4450330c1_n.mp3"
+  },
+  "บีทีเอส": {
+    "slow": "atai_words/audio/067902259a69_s.mp3",
+    "normal": "atai_words/audio/067902259a69_n.mp3"
+  },
+  "เดินตรงไป": {
+    "slow": "atai_words/audio/7766b1600bff_s.mp3",
+    "normal": "atai_words/audio/7766b1600bff_n.mp3"
+  },
+  "เมตร": {
+    "slow": "atai_words/audio/ae8bfc1e5d0a_s.mp3",
+    "normal": "atai_words/audio/ae8bfc1e5d0a_n.mp3"
+  },
+  "ไอจี": {
+    "slow": "atai_words/audio/57247bc512d0_s.mp3",
+    "normal": "atai_words/audio/57247bc512d0_n.mp3"
+  },
+  "ขอไอจี": {
+    "slow": "atai_words/audio/b51f88736ffd_s.mp3",
+    "normal": "atai_words/audio/b51f88736ffd_n.mp3"
+  },
+  "มีแฟนแล้ว": {
+    "slow": "atai_words/audio/b41cacc8d665_s.mp3",
+    "normal": "atai_words/audio/b41cacc8d665_n.mp3"
+  },
+  "ตรงนั้น": {
+    "slow": "atai_words/audio/bec1f45f72a1_s.mp3",
+    "normal": "atai_words/audio/bec1f45f72a1_n.mp3"
+  },
+  "สูบบุหรี่ไม่ได้": {
+    "slow": "atai_words/audio/fb97239dcd5c_s.mp3",
+    "normal": "atai_words/audio/fb97239dcd5c_n.mp3"
+  },
+  "อ๋อ": {
+    "slow": "atai_words/audio/bf8d60ed54b0_s.mp3",
+    "normal": "atai_words/audio/bf8d60ed54b0_n.mp3"
+  },
+  "ไฟดับ": {
+    "slow": "atai_words/audio/029beef32c66_s.mp3",
+    "normal": "atai_words/audio/029beef32c66_n.mp3"
+  },
+  "ลืมจ่ายค่าไฟ": {
+    "slow": "atai_words/audio/9bb5c07d76df_s.mp3",
+    "normal": "atai_words/audio/9bb5c07d76df_n.mp3"
+  },
+  "รีบ": {
+    "slow": "atai_words/audio/d2428a701eb4_s.mp3",
+    "normal": "atai_words/audio/d2428a701eb4_n.mp3"
+  },
+  "รีบจ่าย": {
+    "slow": "atai_words/audio/41e72b9b7374_s.mp3",
+    "normal": "atai_words/audio/41e72b9b7374_n.mp3"
+  },
+  "ก๋วยเตี๋ยวน้ำใส": {
+    "slow": "atai_words/audio/dca2d57cb3d5_s.mp3",
+    "normal": "atai_words/audio/dca2d57cb3d5_n.mp3"
+  },
+  "ก๋วยเตี๋ยว": {
+    "slow": "atai_words/audio/64c177311f85_s.mp3",
+    "normal": "atai_words/audio/64c177311f85_n.mp3"
+  },
+  "น้ำใส": {
+    "slow": "atai_words/audio/fa689646260b_s.mp3",
+    "normal": "atai_words/audio/fa689646260b_n.mp3"
+  },
+  "เส้น": {
+    "slow": "atai_words/audio/43e5b26b5cb6_s.mp3",
+    "normal": "atai_words/audio/43e5b26b5cb6_n.mp3"
+  },
+  "เส้นหมี่": {
+    "slow": "atai_words/audio/36e8f02fa749_s.mp3",
+    "normal": "atai_words/audio/36e8f02fa749_n.mp3"
+  },
+  "เส้นเล็ก": {
+    "slow": "atai_words/audio/0615b309aa9a_s.mp3",
+    "normal": "atai_words/audio/0615b309aa9a_n.mp3"
+  },
+  "เส้นใหญ่": {
+    "slow": "atai_words/audio/988eac32a559_s.mp3",
+    "normal": "atai_words/audio/988eac32a559_n.mp3"
+  },
+  "วุ้นเส้น": {
+    "slow": "atai_words/audio/0f167071899b_s.mp3",
+    "normal": "atai_words/audio/0f167071899b_n.mp3"
+  },
+  "บะหมี่": {
+    "slow": "atai_words/audio/9c75469cd05d_s.mp3",
+    "normal": "atai_words/audio/9c75469cd05d_n.mp3"
+  },
+  "พิเศษ": {
+    "slow": "atai_words/audio/2a5dd4250fdb_s.mp3",
+    "normal": "atai_words/audio/2a5dd4250fdb_n.mp3"
+  },
+  "ธรรมดา": {
+    "slow": "atai_words/audio/7987b84d719a_s.mp3",
+    "normal": "atai_words/audio/7987b84d719a_n.mp3"
+  },
   "ชานมสองแก้ว": {
     "slow": "atai_words/audio/d92f26506273_s.mp3",
     "normal": "atai_words/audio/d92f26506273_n.mp3"
@@ -4282,5 +5962,41 @@
   "ห้องนี้": {
     "slow": "atai_words/audio/30767fccdcad_s.mp3",
     "normal": "atai_words/audio/30767fccdcad_n.mp3"
+  },
+  "งั้นขึ้นทางด่วน": {
+    "slow": "atai_words/audio/d28f42f8eb9a_s.mp3",
+    "normal": "atai_words/audio/d28f42f8eb9a_n.mp3"
+  },
+  "ฉันเพิ่งมาถึง": {
+    "slow": "atai_words/audio/7a0609006ea3_s.mp3",
+    "normal": "atai_words/audio/7a0609006ea3_n.mp3"
+  },
+  "หิวจะตายอยู่แล้ว": {
+    "slow": "atai_words/audio/7ea30419fae0_s.mp3",
+    "normal": "atai_words/audio/7ea30419fae0_n.mp3"
+  },
+  "ข้าวกะเพราไก่หรือผัดไทยคะ": {
+    "slow": "atai_words/audio/ccf2bd3fb5bf_s.mp3",
+    "normal": "atai_words/audio/ccf2bd3fb5bf_n.mp3"
+  },
+  "ชาร้อนหรือชาเย็นคะ": {
+    "slow": "atai_words/audio/e6612f5c7f69_s.mp3",
+    "normal": "atai_words/audio/e6612f5c7f69_n.mp3"
+  },
+  "เค้าลืมจ่ายค่าไฟ": {
+    "slow": "atai_words/audio/acc8d7b40d17_s.mp3",
+    "normal": "atai_words/audio/acc8d7b40d17_n.mp3"
+  },
+  "ไม่ต้องรีบ": {
+    "slow": "atai_words/audio/5f4c442ce0e4_s.mp3",
+    "normal": "atai_words/audio/5f4c442ce0e4_n.mp3"
+  },
+  "ตรงนี้สูบบุหรี่ไม่ได้": {
+    "slow": "atai_words/audio/14368b0f4b79_s.mp3",
+    "normal": "atai_words/audio/14368b0f4b79_n.mp3"
+  },
+  "ที่ไหนก็ได้": {
+    "slow": "atai_words/audio/f363a0654b2b_s.mp3",
+    "normal": "atai_words/audio/f363a0654b2b_n.mp3"
   }
 }
